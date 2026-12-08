@@ -1,0 +1,30 @@
+family,m,contrast,definition,p_type,source
+primary,7,H1,1*E2_mnv3s_V100 + -1*E2_mnv3s_V000,Holm,results_v2/aggregate/contrasts.csv:2
+primary,7,H2,1*E2_mnv3s_V100 + -1*E3_mnv3s_V000x3,Holm,results_v2/aggregate/contrasts.csv:3
+primary,7,H3,0.5*E2_mnv3s_V110 + 0.5*E2_mnv3s_V111 + -0.5*E2_mnv3s_V100 + -0.5*E2_mnv3s_V101,Holm,results_v2/aggregate/contrasts.csv:4
+primary,7,H4,0.5*E2_mnv3s_V101 + 0.5*E2_mnv3s_V111 + -0.5*E2_mnv3s_V100 + -0.5*E2_mnv3s_V110,Holm,results_v2/aggregate/contrasts.csv:5
+primary,7,H5,1*E2_mnv3s_V111 + -1*E2_mnv3s_V110 + -1*E2_mnv3s_V101 + 1*E2_mnv3s_V100,Holm,results_v2/aggregate/contrasts.csv:6
+primary,7,H6,1*E2_mnv3s_V111 + -1*E2_mnv3s_V100,Holm,results_v2/aggregate/contrasts.csv:7
+primary,7,H7,1*E2_mnv3s_V111 + -1*E2_mnv3s_V100,Holm,results_v2/aggregate/contrasts.csv:8
+aug_decomp,4,A_R1,1*E10_mnv3s_R1 + -1*E2_mnv3s_V100,Holm,results_v2/aggregate/contrasts.csv:9
+aug_decomp,4,A_R2,1*E10_mnv3s_R2 + -1*E2_mnv3s_V100,Holm,results_v2/aggregate/contrasts.csv:10
+aug_decomp,4,A_R4,1*E10_mnv3s_R4 + -1*E2_mnv3s_V100,Holm,results_v2/aggregate/contrasts.csv:11
+aug_decomp,4,A_R5,1*E10_mnv3s_R5 + -1*E2_mnv3s_V100,Holm,results_v2/aggregate/contrasts.csv:12
+cross_backbone_resnet18,2,resnet18_P,1*E11_resnet18_V100 + -1*E11_resnet18_V000,Holm,results_v2/aggregate/contrasts.csv:13
+cross_backbone_resnet18,2,resnet18_AB,1*E4_resnet18_V111 + -1*E11_resnet18_V100,Holm,results_v2/aggregate/contrasts.csv:14
+cross_backbone_mobilenet_v2,2,mobilenet_v2_P,1*E11_mobilenet_v2_V100 + -1*E11_mobilenet_v2_V000,Holm,results_v2/aggregate/contrasts.csv:15
+cross_backbone_mobilenet_v2,2,mobilenet_v2_AB,1*E4_mobilenet_v2_V111 + -1*E11_mobilenet_v2_V100,Holm,results_v2/aggregate/contrasts.csv:16
+btsc,1,BT_AB,1*E13_btsc_mnv3s_V111 + -1*E13_btsc_mnv3s_V100,Holm,results_v2/aggregate/contrasts.csv:17
+followup,4,FU1,E19 V100x3 minus E3 V000x3,Holm,results_v2/followup/contrasts_followup.csv:2
+followup,4,FU2,E19 V111x3 minus E3 V011x3,Holm,results_v2/followup/contrasts_followup.csv:3
+followup,4,FU3,(E19 V100x3 minus E3 V000x3) minus (E19 V111x3 minus E3 V011x3),Holm,results_v2/followup/contrasts_followup.csv:6
+followup,4,FU4,"E2/E16 V111 minus E3/E20 V011x3, paired by seed",Holm,results_v2/followup/contrasts_followup.csv:7
+followup_descriptive,0,D1,E19 V100x3 minus E2 V100,unadjusted,results_v2/followup/contrasts_followup.csv:4
+followup_descriptive,0,D2,E19 V111x3 minus E2 V111,unadjusted,results_v2/followup/contrasts_followup.csv:5
+followup_descriptive,0,D3,Original five-seed subset of FU4,unadjusted,results_v2/followup/contrasts_followup.csv:8
+RV,6,RV1,g-by-b interaction with pretraining minus g-by-b interaction without pretraining,Holm,docs/exp_plan/09_revision2_astra_prompt.md
+RV,6,RV2,g-by-b interaction without pretraining,Holm,docs/exp_plan/09_revision2_astra_prompt.md
+RV,6,RV3,E19 V100x3 minus selected V000x3,Holm,docs/exp_plan/09_revision2_astra_prompt.md
+RV,6,RV4,E19 V111x3 minus selected V011x3,Holm,docs/exp_plan/09_revision2_astra_prompt.md
+RV,6,RV5,blur RD: V111 minus V100,Holm,docs/exp_plan/09_revision2_astra_prompt.md
+RV,6,RV6,noise RD: V111 minus V100,Holm,docs/exp_plan/09_revision2_astra_prompt.md
