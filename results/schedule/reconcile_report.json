@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-11-07T09:07:29.031781+00:00",
+  "allowlist": {
+    "valid": true,
+    "pair_count": 8,
+    "overlap_hash_count": 8,
+    "classes": [
+      14
+    ],
+    "allowlist_sha256": "07135cfee38cd472d60282391146e2380154bb7f8ed14485812168c55f95143d"
+  },
+  "changes": [],
+  "unchanged_protected": [
+    "V000_s42",
+    "V100_s42",
+    "V111_s42"
+  ],
+  "remaining_blocked": []
+}

@@ -1,0 +1,1 @@
+[2026-11-07T16:29:43.990079+00:00] command=['/root/experiments/traffic_signs/resume_pipeline.sh', '--phase', '1', '--variant', 'V111', '--seed', '2026', '--resume', '--max-tasks-per-batch', '1', '--overlap-allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json']

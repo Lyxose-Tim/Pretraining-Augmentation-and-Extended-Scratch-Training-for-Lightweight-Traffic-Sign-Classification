@@ -1,0 +1,35 @@
+{
+  "started_at_utc": "2026-11-18T12:01:05.176278+00:00",
+  "status": "COMPLETE",
+  "authorization": "User requested moving non-core files to the data disk.",
+  "root_free_bytes_before": 12539457536,
+  "data_free_bytes_before": 51674501120,
+  "files": [
+    {
+      "source": "/root/experiments/traffic_signs/traffic_signs_all_20261111.zip",
+      "destination": "/root/rivermind-data/archives/traffic_signs/traffic_signs_all_20261111.zip",
+      "size_bytes": 5559177012,
+      "started_at_utc": "2026-11-18T12:01:05.177243+00:00",
+      "status": "MOVED_VERIFIED",
+      "sha256_source": "ae8623af57e1b88acf64c3b479622dc2c12cbf17ff8b9258f6f0cb9c5d8c177e",
+      "sha256_destination": "ae8623af57e1b88acf64c3b479622dc2c12cbf17ff8b9258f6f0cb9c5d8c177e",
+      "original_path": "SYMLINK",
+      "finished_at_utc": "2026-11-18T12:01:33.263176+00:00"
+    },
+    {
+      "source": "/root/archive.zip",
+      "destination": "/root/rivermind-data/archives/traffic_signs/archive.zip",
+      "size_bytes": 641568792,
+      "started_at_utc": "2026-11-18T12:01:33.264901+00:00",
+      "status": "MOVED_VERIFIED",
+      "sha256_source": "32d8d84a4862f3a5c4b3a231f15e6a35dd6a671903339a0c41306ae0105a8e05",
+      "sha256_destination": "32d8d84a4862f3a5c4b3a231f15e6a35dd6a671903339a0c41306ae0105a8e05",
+      "original_path": "SYMLINK",
+      "finished_at_utc": "2026-11-18T12:01:36.793282+00:00"
+    }
+  ],
+  "finished_at_utc": "2026-11-18T12:01:36.794260+00:00",
+  "root_free_bytes_after": 18739867648,
+  "data_free_bytes_after": 45473742848,
+  "root_bytes_freed": 6200410112
+}

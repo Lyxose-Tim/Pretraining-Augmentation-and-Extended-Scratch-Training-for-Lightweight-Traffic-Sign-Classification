@@ -1,0 +1,33 @@
+{
+  "status": "MATCH",
+  "checks": [
+    {
+      "variant": "V000",
+      "old_accuracy": 0.8679334916864608,
+      "new_accuracy": 0.8679334916864608,
+      "old_macro_f1": 0.8102103311810163,
+      "new_macro_f1": 0.8102103311810163,
+      "accuracy_match": true,
+      "macro_f1_match": true
+    },
+    {
+      "variant": "V100",
+      "old_accuracy": 0.9536817102137767,
+      "new_accuracy": 0.9536817102137767,
+      "old_macro_f1": 0.9360709672872732,
+      "new_macro_f1": 0.9360709672872732,
+      "accuracy_match": true,
+      "macro_f1_match": true
+    },
+    {
+      "variant": "V111",
+      "old_accuracy": 0.9737925574030087,
+      "new_accuracy": 0.9737925574030087,
+      "old_macro_f1": 0.9564176792419512,
+      "new_macro_f1": 0.9564176792419512,
+      "accuracy_match": true,
+      "macro_f1_match": true
+    }
+  ],
+  "historical_test_exposure": true
+}

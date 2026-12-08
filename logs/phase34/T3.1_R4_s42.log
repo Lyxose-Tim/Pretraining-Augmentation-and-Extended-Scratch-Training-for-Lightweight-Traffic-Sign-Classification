@@ -1,0 +1,64 @@
+[2026-11-09T10:51:00.895681+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'R4', '--seed', '42', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/config_T3.1_R4_s42.yaml']
+Traceback (most recent call last):
+  File "/root/experiments/traffic_signs/scripts/train.py", line 51, in <module>
+    ap=argparse.ArgumentParser(); ap.add_argument('--config',required=True); ap.add_argument('--variant',default='V111'); ap.add_argument('--seed',type=int,default=42); ap.add_argument('--data-dir',required=True); ap.add_argument('--out-root',required=True); ap.add_argument('--model',default='mobilenet_v3_small'); a=ap.parse_args(); cfg=yaml.safe_load(open(a.config)); run(cfg,a.variant,a.seed,a.data_dir,a.out_root,a.model)
+                                                                                                                                                                                                                                                                                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/experiments/traffic_signs/scripts/train.py", line 25, in run
+    train_ds=GTSRB(Path(data_dir)/'train.csv',cfg,True); val_ds=GTSRB(Path(data_dir)/'val.csv',cfg,False)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/experiments/traffic_signs/datasets/gtsrb.py", line 55, in __init__
+    ops.append(transforms.RandomApply([transforms.ColorJitter(brightness=brightness, contrast=contrast)], p=.5))
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torchvision/transforms/transforms.py", line 1209, in __init__
+    self.contrast = self._check_input(contrast, "contrast")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torchvision/transforms/transforms.py", line 1224, in _check_input
+    raise TypeError(f"{name} should be a single number or a list/tuple with length 2.")
+TypeError: contrast should be a single number or a list/tuple with length 2.
+running R4 42
+[2026-11-09T10:54:15.876273+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'R4', '--seed', '42', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/config_T3.1_R4_s42.yaml']
+running R4 42
+[2026-11-09T12:17:46.235743+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/scripts/evaluate_legacy.py', '--allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json', '--variants', 'R4', '--seeds', '42', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/eval_config_T3.1_R4_s42.yaml']
+{
+  "output": "/root/experiments/traffic_signs/results/aggregate/test_results_extended.csv",
+  "runs": [
+    {
+      "run_id": "R4_s42",
+      "variant": "R4",
+      "seed": 42,
+      "checkpoint_hash": "867e0716dd618939709e445f7deac36ed71ec14de7ac72e68e5267799ebc2613",
+      "code_fingerprint": "118d9ba7b38ffc67db3959f301ec7053b120eb18d2867b1d3eae42ce1de4892a",
+      "prediction_file": "/root/experiments/traffic_signs/results/aggregate/predictions/R4_s42.jsonl",
+      "dataset_views": {
+        "test_official_full": {
+          "accuracy": 0.9755344418052256,
+          "macro_f1": 0.9642460211653815,
+          "class14_recall": 1.0,
+          "class14_f1": 0.9981515711645101,
+          "class14_support": 270,
+          "n": 12630
+        },
+        "test_nonoverlap_sensitivity": {
+          "accuracy": 0.975518935192521,
+          "macro_f1": 0.964244711094003,
+          "class14_recall": 1.0,
+          "class14_f1": 0.9980952380952381,
+          "class14_support": 262,
+          "n": 12622
+        }
+      },
+      "excluded_test_sample_ids": [
+        "00666",
+        "02291",
+        "03546",
+        "03594",
+        "04548",
+        "09384",
+        "09575",
+        "11906"
+      ],
+      "excluded_count": 8,
+      "elapsed_seconds": 3.878314733505249
+    }
+  ]
+}

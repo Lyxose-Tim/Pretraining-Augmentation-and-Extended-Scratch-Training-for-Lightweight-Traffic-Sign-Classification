@@ -1,0 +1,46 @@
+[2026-11-09T08:13:02.802223+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'R2', '--seed', '2026', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/config_T3.1_R2_s2026.yaml']
+running R2 2026
+[2026-11-09T08:19:11.817028+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/scripts/evaluate_legacy.py', '--allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json', '--variants', 'R2', '--seeds', '2026', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/eval_config_T3.1_R2_s2026.yaml']
+{
+  "output": "/root/experiments/traffic_signs/results/aggregate/test_results_extended.csv",
+  "runs": [
+    {
+      "run_id": "R2_s2026",
+      "variant": "R2",
+      "seed": 2026,
+      "checkpoint_hash": "2ebbff2f051d8083f971d00bebe460c32612141f4f70655d5faad0a9ab0436fb",
+      "code_fingerprint": "58a9593d6bd5a5d25ed5cd761c3036c8b31395fede4703849b5fc949957e5ff0",
+      "prediction_file": "/root/experiments/traffic_signs/results/aggregate/predictions/R2_s2026.jsonl",
+      "dataset_views": {
+        "test_official_full": {
+          "accuracy": 0.9684085510688836,
+          "macro_f1": 0.9516121458762747,
+          "class14_recall": 0.9925925925925926,
+          "class14_f1": 0.9962825278810409,
+          "class14_support": 270,
+          "n": 12630
+        },
+        "test_nonoverlap_sensitivity": {
+          "accuracy": 0.9683885279670417,
+          "macro_f1": 0.9516094959807966,
+          "class14_recall": 0.9923664122137404,
+          "class14_f1": 0.9961685823754789,
+          "class14_support": 262,
+          "n": 12622
+        }
+      },
+      "excluded_test_sample_ids": [
+        "00666",
+        "02291",
+        "03546",
+        "03594",
+        "04548",
+        "09384",
+        "09575",
+        "11906"
+      ],
+      "excluded_count": 8,
+      "elapsed_seconds": 3.9909353256225586
+    }
+  ]
+}

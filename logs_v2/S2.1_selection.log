@@ -1,0 +1,300 @@
+{
+  "stage": "S1",
+  "candidates": [
+    {
+      "name": "P_S1_const_lr3e-4",
+      "config": {
+        "arch": "mobilenet_v3_small",
+        "aug_p": 0.5,
+        "batch_size": 64,
+        "bn_momentum": null,
+        "brightness_enabled": true,
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "cbs_power": 0.5,
+        "class_balanced_sampling": false,
+        "contrast_enabled": true,
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "dataset": "gtsrb",
+        "epochs": 30,
+        "freeze_backbone": false,
+        "geometric": true,
+        "input_size": 128,
+        "label_shuffle": false,
+        "label_smoothing": 0.0,
+        "lr": 0.0003,
+        "ls_stem": false,
+        "msf_head": false,
+        "num_classes": 43,
+        "num_workers": 8,
+        "photometric": true,
+        "pretrained": true,
+        "rotation_degrees": 8,
+        "rotation_enabled": true,
+        "schedule": "constant",
+        "test_manifest": "data/manifests_v2/test.csv",
+        "train_manifest": "data/manifests_v2/train_v2.csv",
+        "translate_enabled": true,
+        "translate_fraction": 0.05,
+        "val_manifest": "data/manifests_v2/val.csv",
+        "warmup_epochs": 0,
+        "weight_decay": 0.0001
+      },
+      "runs": [
+        {
+          "run_id": "P_S1_const_lr3e-4_s101",
+          "seed": 101,
+          "status": "SUCCEEDED",
+          "value": 0.9737858980496876
+        },
+        {
+          "run_id": "P_S1_const_lr3e-4_s202",
+          "seed": 202,
+          "status": "SUCCEEDED",
+          "value": 0.96682435845737
+        }
+      ],
+      "mean": 0.9703051282535289,
+      "valid": true
+    },
+    {
+      "name": "P_S1_cos_lr3e-4",
+      "config": {
+        "arch": "mobilenet_v3_small",
+        "aug_p": 0.5,
+        "batch_size": 64,
+        "bn_momentum": null,
+        "brightness_enabled": true,
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "cbs_power": 0.5,
+        "class_balanced_sampling": false,
+        "contrast_enabled": true,
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "dataset": "gtsrb",
+        "epochs": 30,
+        "freeze_backbone": false,
+        "geometric": true,
+        "input_size": 128,
+        "label_shuffle": false,
+        "label_smoothing": 0.0,
+        "lr": 0.0003,
+        "ls_stem": false,
+        "msf_head": false,
+        "num_classes": 43,
+        "num_workers": 8,
+        "photometric": true,
+        "pretrained": true,
+        "rotation_degrees": 8,
+        "rotation_enabled": true,
+        "schedule": "cosine",
+        "test_manifest": "data/manifests_v2/test.csv",
+        "train_manifest": "data/manifests_v2/train_v2.csv",
+        "translate_enabled": true,
+        "translate_fraction": 0.05,
+        "val_manifest": "data/manifests_v2/val.csv",
+        "warmup_epochs": 1,
+        "weight_decay": 0.0001
+      },
+      "runs": [
+        {
+          "run_id": "P_S1_cos_lr3e-4_s101",
+          "seed": 101,
+          "status": "SUCCEEDED",
+          "value": 0.9628626741811077
+        },
+        {
+          "run_id": "P_S1_cos_lr3e-4_s202",
+          "seed": 202,
+          "status": "SUCCEEDED",
+          "value": 0.9652430135090124
+        }
+      ],
+      "mean": 0.9640528438450601,
+      "valid": true
+    },
+    {
+      "name": "P_S1_cos_lr1e-3",
+      "config": {
+        "arch": "mobilenet_v3_small",
+        "aug_p": 0.5,
+        "batch_size": 64,
+        "bn_momentum": null,
+        "brightness_enabled": true,
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "cbs_power": 0.5,
+        "class_balanced_sampling": false,
+        "contrast_enabled": true,
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "dataset": "gtsrb",
+        "epochs": 30,
+        "freeze_backbone": false,
+        "geometric": true,
+        "input_size": 128,
+        "label_shuffle": false,
+        "label_smoothing": 0.0,
+        "lr": 0.001,
+        "ls_stem": false,
+        "msf_head": false,
+        "num_classes": 43,
+        "num_workers": 8,
+        "photometric": true,
+        "pretrained": true,
+        "rotation_degrees": 8,
+        "rotation_enabled": true,
+        "schedule": "cosine",
+        "test_manifest": "data/manifests_v2/test.csv",
+        "train_manifest": "data/manifests_v2/train_v2.csv",
+        "translate_enabled": true,
+        "translate_fraction": 0.05,
+        "val_manifest": "data/manifests_v2/val.csv",
+        "warmup_epochs": 1,
+        "weight_decay": 0.0001
+      },
+      "runs": [
+        {
+          "run_id": "P_S1_cos_lr1e-3_s101",
+          "seed": 101,
+          "status": "SUCCEEDED",
+          "value": 0.973023332878263
+        },
+        {
+          "run_id": "P_S1_cos_lr1e-3_s202",
+          "seed": 202,
+          "status": "SUCCEEDED",
+          "value": 0.9714294162021224
+        }
+      ],
+      "mean": 0.9722263745401927,
+      "valid": true
+    },
+    {
+      "name": "P_S1_cos_lr2e-3",
+      "config": {
+        "arch": "mobilenet_v3_small",
+        "aug_p": 0.5,
+        "batch_size": 64,
+        "bn_momentum": null,
+        "brightness_enabled": true,
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "cbs_power": 0.5,
+        "class_balanced_sampling": false,
+        "contrast_enabled": true,
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "dataset": "gtsrb",
+        "epochs": 30,
+        "freeze_backbone": false,
+        "geometric": true,
+        "input_size": 128,
+        "label_shuffle": false,
+        "label_smoothing": 0.0,
+        "lr": 0.002,
+        "ls_stem": false,
+        "msf_head": false,
+        "num_classes": 43,
+        "num_workers": 8,
+        "photometric": true,
+        "pretrained": true,
+        "rotation_degrees": 8,
+        "rotation_enabled": true,
+        "schedule": "cosine",
+        "test_manifest": "data/manifests_v2/test.csv",
+        "train_manifest": "data/manifests_v2/train_v2.csv",
+        "translate_enabled": true,
+        "translate_fraction": 0.05,
+        "val_manifest": "data/manifests_v2/val.csv",
+        "warmup_epochs": 1,
+        "weight_decay": 0.0001
+      },
+      "runs": [
+        {
+          "run_id": "P_S1_cos_lr2e-3_s101",
+          "seed": 101,
+          "status": "SUCCEEDED",
+          "value": 0.9817211209783495
+        },
+        {
+          "run_id": "P_S1_cos_lr2e-3_s202",
+          "seed": 202,
+          "status": "SUCCEEDED",
+          "value": 0.9878329263478858
+        }
+      ],
+      "mean": 0.9847770236631177,
+      "valid": true
+    }
+  ],
+  "checked_at_utc": "2026-11-18T14:14:42.951347+00:00",
+  "conclusion": "CONTINUE",
+  "rule": "F05: all within <0.001 of maximum; cosine first, then lowest lr.",
+  "selected": "P_S1_cos_lr2e-3",
+  "reference_pilot_runs": [
+    "P_S1_cos_lr2e-3_s101",
+    "P_S1_cos_lr2e-3_s202"
+  ],
+  "config": {
+    "arch": "mobilenet_v3_small",
+    "aug_p": 0.5,
+    "batch_size": 64,
+    "bn_momentum": null,
+    "brightness_enabled": true,
+    "brightness_range": [
+      0.8,
+      1.2
+    ],
+    "cbs_power": 0.5,
+    "class_balanced_sampling": false,
+    "contrast_enabled": true,
+    "contrast_range": [
+      0.8,
+      1.2
+    ],
+    "dataset": "gtsrb",
+    "epochs": 30,
+    "freeze_backbone": false,
+    "geometric": true,
+    "input_size": 128,
+    "label_shuffle": false,
+    "label_smoothing": 0.0,
+    "lr": 0.002,
+    "ls_stem": false,
+    "msf_head": false,
+    "num_classes": 43,
+    "num_workers": 8,
+    "photometric": true,
+    "pretrained": true,
+    "rotation_degrees": 8,
+    "rotation_enabled": true,
+    "schedule": "cosine",
+    "test_manifest": "data/manifests_v2/test.csv",
+    "train_manifest": "data/manifests_v2/train_v2.csv",
+    "translate_enabled": true,
+    "translate_fraction": 0.05,
+    "val_manifest": "data/manifests_v2/val.csv",
+    "warmup_epochs": 1,
+    "weight_decay": 0.0001
+  },
+  "selected_mean": 0.9847770236631177
+}

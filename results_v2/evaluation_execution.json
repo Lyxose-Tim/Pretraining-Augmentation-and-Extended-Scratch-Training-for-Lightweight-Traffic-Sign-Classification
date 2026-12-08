@@ -1,0 +1,20 @@
+{
+  "status": "PASS_G5",
+  "stage": "S8.1",
+  "started_at_utc": "2026-11-20T05:12:34.948169+00:00",
+  "pid": 339369,
+  "scope": "E2/E3/E4/E16 clean test evaluation, aggregate, G5; stop on failed gate",
+  "action": "g5",
+  "command": [
+    "/opt/conda/bin/python",
+    "-B",
+    "-m",
+    "v2.select",
+    "--stage",
+    "g5"
+  ],
+  "updated_at_utc": "2026-11-20T05:18:31.582770+00:00",
+  "child_pid": null,
+  "last_exit_code": 0,
+  "finished_at_utc": "2026-11-20T05:18:31.699671+00:00"
+}

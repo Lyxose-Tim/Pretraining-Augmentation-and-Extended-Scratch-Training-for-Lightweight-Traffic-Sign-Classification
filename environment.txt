@@ -1,0 +1,11 @@
+python: 3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]
+platform: Linux-5.15.0-161-generic-x86_64-with-glibc2.35
+torch: 2.12.1+cu130
+torchvision: 0.27.1+cu130
+numpy: 2.4.4
+cuda: 13.0
+cuda_available: True
+gpu_count: 1
+cpu_count: 256
+disk_free_bytes: 29378818048
+gpus: [{'name': 'NVIDIA GeForce RTX 3090', 'memory': 25296044032}]

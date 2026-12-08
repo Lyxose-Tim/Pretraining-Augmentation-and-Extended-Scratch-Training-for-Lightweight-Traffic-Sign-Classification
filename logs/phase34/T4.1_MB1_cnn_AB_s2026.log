@@ -1,0 +1,46 @@
+[2026-11-10T02:05:39.909902+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'MB1_cnn_AB', '--seed', '2026', '--model', 'cnn', '--config', '/root/experiments/traffic_signs/results/schedule/config_T4.1_MB1_cnn_AB_s2026.yaml']
+running MB1_cnn_AB 2026
+[2026-11-10T02:10:03.178578+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/scripts/evaluate_legacy.py', '--allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json', '--variants', 'MB1_cnn_AB', '--seeds', '2026', '--model', 'cnn', '--config', '/root/experiments/traffic_signs/results/schedule/eval_config_T4.1_MB1_cnn_AB_s2026.yaml']
+{
+  "output": "/root/experiments/traffic_signs/results/aggregate/test_results_extended.csv",
+  "runs": [
+    {
+      "run_id": "MB1_cnn_AB_s2026",
+      "variant": "MB1_cnn_AB",
+      "seed": 2026,
+      "checkpoint_hash": "8aa83d8b01cf890ec11e32bcc7633a8b084e3476ee808a78291e38b6fb603aa0",
+      "code_fingerprint": "118d9ba7b38ffc67db3959f301ec7053b120eb18d2867b1d3eae42ce1de4892a",
+      "prediction_file": "/root/experiments/traffic_signs/results/aggregate/predictions/MB1_cnn_AB_s2026.jsonl",
+      "dataset_views": {
+        "test_official_full": {
+          "accuracy": 0.43064133016627076,
+          "macro_f1": 0.2761794088988301,
+          "class14_recall": 0.7481481481481481,
+          "class14_f1": 0.8523206751054853,
+          "class14_support": 270,
+          "n": 12630
+        },
+        "test_nonoverlap_sensitivity": {
+          "accuracy": 0.4308350499128506,
+          "macro_f1": 0.27653183793279895,
+          "class14_recall": 0.767175572519084,
+          "class14_f1": 0.864516129032258,
+          "class14_support": 262,
+          "n": 12622
+        }
+      },
+      "excluded_test_sample_ids": [
+        "00666",
+        "02291",
+        "03546",
+        "03594",
+        "04548",
+        "09384",
+        "09575",
+        "11906"
+      ],
+      "excluded_count": 8,
+      "elapsed_seconds": 3.729735851287842
+    }
+  ]
+}

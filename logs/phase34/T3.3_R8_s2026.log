@@ -1,0 +1,46 @@
+[2026-11-09T15:45:54.508456+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'R8', '--seed', '2026', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/config_T3.3_R8_s2026.yaml']
+running R8 2026
+[2026-11-09T15:54:11.903800+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/scripts/evaluate_legacy.py', '--allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json', '--variants', 'R8', '--seeds', '2026', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/eval_config_T3.3_R8_s2026.yaml']
+{
+  "output": "/root/experiments/traffic_signs/results/aggregate/test_results_extended.csv",
+  "runs": [
+    {
+      "run_id": "R8_s2026",
+      "variant": "R8",
+      "seed": 2026,
+      "checkpoint_hash": "cb4a277a4940c50fb4d7d8b297faef06ceba63a51293f111f728f1235b7a9045",
+      "code_fingerprint": "118d9ba7b38ffc67db3959f301ec7053b120eb18d2867b1d3eae42ce1de4892a",
+      "prediction_file": "/root/experiments/traffic_signs/results/aggregate/predictions/R8_s2026.jsonl",
+      "dataset_views": {
+        "test_official_full": {
+          "accuracy": 0.9744259699129058,
+          "macro_f1": 0.956033374141834,
+          "class14_recall": 1.0,
+          "class14_f1": 0.996309963099631,
+          "class14_support": 270,
+          "n": 12630
+        },
+        "test_nonoverlap_sensitivity": {
+          "accuracy": 0.9744097607352242,
+          "macro_f1": 0.9560307638053583,
+          "class14_recall": 1.0,
+          "class14_f1": 0.9961977186311787,
+          "class14_support": 262,
+          "n": 12622
+        }
+      },
+      "excluded_test_sample_ids": [
+        "00666",
+        "02291",
+        "03546",
+        "03594",
+        "04548",
+        "09384",
+        "09575",
+        "11906"
+      ],
+      "excluded_count": 8,
+      "elapsed_seconds": 4.10295033454895
+    }
+  ]
+}

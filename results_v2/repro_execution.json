@@ -1,0 +1,27 @@
+{
+  "step_id": "S0.3",
+  "started_at_utc": "2026-11-18T12:18:44.668805+00:00",
+  "git_commit": "cb7eeb051b47782de2fb426262d91527693de6e3",
+  "command": [
+    "timeout",
+    "1200",
+    "/opt/conda/bin/python",
+    "-B",
+    "scripts/train.py",
+    "--config",
+    "results/schedule/config_T4.2_PS1_G2_s42.yaml",
+    "--variant",
+    "V111",
+    "--seed",
+    "42",
+    "--data-dir",
+    "data/manifests",
+    "--out-root",
+    "results_v2/repro_v1"
+  ],
+  "status": "FINISHED",
+  "pid": 15302,
+  "returncode": 0,
+  "finished_at_utc": "2026-11-18T12:23:52.602255+00:00",
+  "elapsed_seconds": 307.9334615590051
+}

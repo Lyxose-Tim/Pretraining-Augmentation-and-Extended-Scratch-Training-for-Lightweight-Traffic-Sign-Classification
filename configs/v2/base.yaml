@@ -1,0 +1,34 @@
+dataset: gtsrb
+num_classes: 43
+train_manifest: data/manifests_v2/train_v2.csv
+val_manifest: data/manifests_v2/val.csv
+test_manifest: data/manifests_v2/test.csv
+arch: mobilenet_v3_small
+pretrained: true
+input_size: 128
+geometric: true
+photometric: true
+rotation_enabled: true
+translate_enabled: true
+brightness_enabled: true
+contrast_enabled: true
+rotation_degrees: 8
+translate_fraction: 0.05
+brightness_range: [0.8, 1.2]
+contrast_range: [0.8, 1.2]
+aug_p: 0.5
+batch_size: 64
+num_workers: 8
+epochs: 30
+lr: 0.0003
+weight_decay: 0.0001
+schedule: cosine
+warmup_epochs: 1
+bn_momentum: null
+label_smoothing: 0.0
+ls_stem: false
+msf_head: false
+class_balanced_sampling: false
+cbs_power: 0.5
+freeze_backbone: false
+label_shuffle: false

@@ -1,0 +1,12 @@
+{
+  "frozen_at_utc": "2026-11-18T15:03:43.903142+00:00",
+  "protocol_sha256": "737358a52ae997c2a7a1231369109f6426dfa0b36bdf9b580f693d0351a86341",
+  "git_commit": "d7a30db1cb1bf76f0f8b55559822764f4f2c52fa",
+  "reference_pilot_runs": [
+    "P_S1_cos_lr2e-3_s101",
+    "P_S1_cos_lr2e-3_s202"
+  ],
+  "pilot_val_mean": 0.9847770236631177,
+  "plan_sha256": "61665ac591b3837c0d8c7833190282c2c52bd8cd7fc651951bce493a76698ce7",
+  "rulings_sha256": "4d0e3ad411f4a74960abc9cc8589e96367e9cb79fa60bbbbaba6fb2cf7f7bd77"
+}

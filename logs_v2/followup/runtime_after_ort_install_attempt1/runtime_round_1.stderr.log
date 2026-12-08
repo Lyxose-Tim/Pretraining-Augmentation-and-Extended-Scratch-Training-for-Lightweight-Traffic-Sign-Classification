@@ -1,0 +1,20 @@
+/root/experiments/traffic_signs/v2/followup.py:295: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(export_model, sample_cpu, str(model_path), opset_version=17,
+[1;31m2026-12-06 05:17:46.403608345 [E:onnxruntime:Default, provider_bridge_ort.cc:2422 operator()] /onnxruntime_src/onnxruntime/core/session/provider_bridge_ort.cc:2059 onnxruntime::Provider& onnxruntime::ProviderLibrary::Get() [ONNXRuntimeError] : 1 : FAIL : Failed to load library /opt/conda/lib/python3.12/site-packages/onnxruntime/capi/libonnxruntime_providers_tensorrt.so with error: libnvinfer.so.10: cannot open shared object file: No such file or directory
+[m
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/experiments/traffic_signs/v2/followup.py", line 592, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/experiments/traffic_signs/v2/followup.py", line 552, in main
+    return runtime_round(args.runtime_round)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/experiments/traffic_signs/v2/followup.py", line 456, in runtime_round
+    row = runtime_measure_variant(arch, device_name, variant, round_number, shuffle_seed)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/experiments/traffic_signs/v2/followup.py", line 403, in runtime_measure_variant
+    'median_ms': median, 'iqr_ms': iqr, 'ips_b256': ips, 'compile_s': compile_seconds,
+                 ^^^^^^
+UnboundLocalError: cannot access local variable 'median' where it is not associated with a value

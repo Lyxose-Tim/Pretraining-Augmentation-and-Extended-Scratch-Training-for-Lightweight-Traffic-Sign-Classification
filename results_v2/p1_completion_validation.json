@@ -1,0 +1,63 @@
+{
+  "formal_runs": 85,
+  "test_rows": 150,
+  "efficiency_rows": 11,
+  "P1_confirmatory_contrasts": 9,
+  "P1_seeds": [
+    42,
+    2026,
+    3407,
+    1337,
+    9001
+  ],
+  "g4_skipped_formal_runs": 40,
+  "validated_outputs": 12,
+  "E13_train_images": 4575,
+  "E13_test_images": 2520,
+  "E13_train_nonempty_classes": 62,
+  "E13_test_nonempty_classes": 53,
+  "E13_missing_test_classes": [
+    9,
+    11,
+    15,
+    26,
+    33,
+    36,
+    48,
+    50,
+    52
+  ],
+  "checked_at_utc": "2026-11-23T17:46:18.634540+00:00",
+  "P0_primary_results_unchanged": true,
+  "final_checkpoint_hashes_verified": 85,
+  "E13_confusion_matrices": {
+    "confusion_E13_btsc_resnet18_V111.npy": {
+      "shape": [
+        62,
+        62
+      ],
+      "samples": 12600
+    },
+    "confusion_E13_btsc_shufflenet_v2_x1_0_V111.npy": {
+      "shape": [
+        62,
+        62
+      ],
+      "samples": 12600
+    },
+    "confusion_E13_btsc_mnv3s_V100.npy": {
+      "shape": [
+        62,
+        62
+      ],
+      "samples": 12600
+    },
+    "confusion_E13_btsc_mnv3s_V111.npy": {
+      "shape": [
+        62,
+        62
+      ],
+      "samples": 12600
+    }
+  }
+}

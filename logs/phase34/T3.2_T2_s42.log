@@ -1,0 +1,46 @@
+[2026-11-09T15:16:21.899834+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'T2', '--seed', '42', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/config_T3.2_T2_s42.yaml']
+running T2 42
+[2026-11-09T15:20:25.845830+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/scripts/evaluate_legacy.py', '--allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json', '--variants', 'T2', '--seeds', '42', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/eval_config_T3.2_T2_s42.yaml']
+{
+  "output": "/root/experiments/traffic_signs/results/aggregate/test_results_extended.csv",
+  "runs": [
+    {
+      "run_id": "T2_s42",
+      "variant": "T2",
+      "seed": 42,
+      "checkpoint_hash": "6a486484d8c57c7b9f5fdaab894ee6f66b191e879c1befabaacb6677bdf5bc6c",
+      "code_fingerprint": "118d9ba7b38ffc67db3959f301ec7053b120eb18d2867b1d3eae42ce1de4892a",
+      "prediction_file": "/root/experiments/traffic_signs/results/aggregate/predictions/T2_s42.jsonl",
+      "dataset_views": {
+        "test_official_full": {
+          "accuracy": 0.7770387965162312,
+          "macro_f1": 0.7168803678615961,
+          "class14_recall": 1.0,
+          "class14_f1": 0.9591474245115453,
+          "class14_support": 270,
+          "n": 12630
+        },
+        "test_nonoverlap_sensitivity": {
+          "accuracy": 0.776897480589447,
+          "macro_f1": 0.7168525781754513,
+          "class14_recall": 1.0,
+          "class14_f1": 0.9579524680073126,
+          "class14_support": 262,
+          "n": 12622
+        }
+      },
+      "excluded_test_sample_ids": [
+        "00666",
+        "02291",
+        "03546",
+        "03594",
+        "04548",
+        "09384",
+        "09575",
+        "11906"
+      ],
+      "excluded_count": 8,
+      "elapsed_seconds": 4.065958261489868
+    }
+  ]
+}

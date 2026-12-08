@@ -1,0 +1,25 @@
+variant,seed,dependency,priority,estimated
+V000,42,none,core,15 epochs
+V000,2026,none,core,15 epochs
+V000,3407,none,core,15 epochs
+V001,42,none,core,15 epochs
+V001,2026,none,core,15 epochs
+V001,3407,none,core,15 epochs
+V010,42,none,core,15 epochs
+V010,2026,none,core,15 epochs
+V010,3407,none,core,15 epochs
+V011,42,none,core,15 epochs
+V011,2026,none,core,15 epochs
+V011,3407,none,core,15 epochs
+V100,42,none,core,15 epochs
+V100,2026,none,core,15 epochs
+V100,3407,none,core,15 epochs
+V101,42,none,core,15 epochs
+V101,2026,none,core,15 epochs
+V101,3407,none,core,15 epochs
+V110,42,none,core,15 epochs
+V110,2026,none,core,15 epochs
+V110,3407,none,core,15 epochs
+V111,42,none,core,15 epochs
+V111,2026,none,core,15 epochs
+V111,3407,none,core,15 epochs

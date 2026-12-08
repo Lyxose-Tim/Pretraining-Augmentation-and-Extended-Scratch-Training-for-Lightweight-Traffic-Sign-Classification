@@ -1,0 +1,25 @@
+run_id,variant,seed,train_status,eval_status,reason
+V000_s42,V000,42,SUCCEEDED,EVAL_PENDING,protected legacy run
+V000_s2026,V000,2026,SUCCEEDED,PENDING,recovered successfully in foreground after detached daemon was reaped
+V000_s3407,V000,3407,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V001_s42,V001,42,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V001_s2026,V001,2026,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V001_s3407,V001,3407,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V010_s42,V010,42,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V010_s2026,V010,2026,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V010_s3407,V010,3407,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V011_s42,V011,42,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V011_s2026,V011,2026,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V011_s3407,V011,3407,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V100_s42,V100,42,SUCCEEDED,EVAL_PENDING,protected legacy run
+V100_s2026,V100,2026,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V100_s3407,V100,3407,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V101_s42,V101,42,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V101_s2026,V101,2026,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V101_s3407,V101,3407,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V110_s42,V110,42,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V110_s2026,V110,2026,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V110_s3407,V110,3407,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V111_s42,V111,42,SUCCEEDED,EVAL_PENDING,protected legacy run
+V111_s2026,V111,2026,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed
+V111_s3407,V111,3407,READY,PENDING,exact overlap covered by frozen allowlist; overlap disclosed

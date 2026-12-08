@@ -1,0 +1,8 @@
+cf1a672c0e0f12552e61238bca1decb7d1c252d1 followup: fix fixed-weight runtime consistency checks
+312e2aa139b7133be2d830f293c9ff76fce40e09 followup: fix runtime CUDA device selection
+c9781f3f90153da39c3f570aab3fcad00d47e98d followup: add isolated runtime ablation workflow
+9b45ccf69d0d4294212e210818db6caa0eac8b4d followup: record continuation ruling and evaluation workflow
+a446ed35212d14601e154f37c40fa1b6948ffa08 followup: add isolated training runner and matrix
+91a4b0dcbab8d067efd66ddcc279e1d937a4a45d followup: freeze post hoc analysis plan
+35629cce6460ff33d76dc91cbff39d312e4cfa87 Fix cross-dataset bootstrap and formal-seed P1 reporting
+a43344788f971f6bf919c7bf59d26ff16258a66b [S14.1] download official BelgiumTSC and validate manifests

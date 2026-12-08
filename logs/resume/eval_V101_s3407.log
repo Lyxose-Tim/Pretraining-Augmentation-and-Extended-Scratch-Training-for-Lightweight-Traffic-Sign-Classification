@@ -1,0 +1,44 @@
+{
+  "output": "/root/experiments/traffic_signs/results/aggregate/test_results_extended.csv",
+  "runs": [
+    {
+      "run_id": "V101_s3407",
+      "variant": "V101",
+      "seed": 3407,
+      "checkpoint_hash": "842cc8bae7d1a4f7da3527a37a9caa42d7e78cede1602f743d3a7b19f8beac18",
+      "code_fingerprint": "416ad9340b71bc340c6b9a3deb926f95d1e24e6d5e77710326a8a909cfb32d64",
+      "prediction_file": "/root/experiments/traffic_signs/results/aggregate/predictions/V101_s3407.jsonl",
+      "dataset_views": {
+        "test_official_full": {
+          "accuracy": 0.9676167854315123,
+          "macro_f1": 0.955180577903624,
+          "class14_recall": 1.0,
+          "class14_f1": 1.0,
+          "class14_support": 270,
+          "n": 12630
+        },
+        "test_nonoverlap_sensitivity": {
+          "accuracy": 0.967596260497544,
+          "macro_f1": 0.955180577903624,
+          "class14_recall": 1.0,
+          "class14_f1": 1.0,
+          "class14_support": 262,
+          "n": 12622
+        }
+      },
+      "excluded_test_sample_ids": [
+        "00666",
+        "02291",
+        "03546",
+        "03594",
+        "04548",
+        "09384",
+        "09575",
+        "11906"
+      ],
+      "excluded_count": 8,
+      "elapsed_seconds": 3.8212499618530273
+    }
+  ]
+}
+[2026-11-07T16:07:31.559334+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/scripts/evaluate_legacy.py', '--allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json', '--variants', 'V101', '--seeds', '3407']

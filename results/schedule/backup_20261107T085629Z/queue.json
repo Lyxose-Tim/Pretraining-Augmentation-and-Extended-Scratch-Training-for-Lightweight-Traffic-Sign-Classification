@@ -1,0 +1,225 @@
+{
+  "updated_at": "2026-11-07T08:42:37.057663",
+  "blocked_by_data_audit": true,
+  "tasks": [
+    {
+      "run_id": "V000_s42",
+      "variant": "V000",
+      "seed": 42,
+      "train_status": "SUCCEEDED",
+      "eval_status": "EVAL_PENDING",
+      "protected": true,
+      "reason": "protected legacy run",
+      "eval_reason": "historical aggregate metric exists, but no per-sample predictions; test exposure recorded"
+    },
+    {
+      "run_id": "V000_s2026",
+      "variant": "V000",
+      "seed": 2026,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V000_s3407",
+      "variant": "V000",
+      "seed": 3407,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V001_s42",
+      "variant": "V001",
+      "seed": 42,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V001_s2026",
+      "variant": "V001",
+      "seed": 2026,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V001_s3407",
+      "variant": "V001",
+      "seed": 3407,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V010_s42",
+      "variant": "V010",
+      "seed": 42,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V010_s2026",
+      "variant": "V010",
+      "seed": 2026,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V010_s3407",
+      "variant": "V010",
+      "seed": 3407,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V011_s42",
+      "variant": "V011",
+      "seed": 42,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V011_s2026",
+      "variant": "V011",
+      "seed": 2026,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V011_s3407",
+      "variant": "V011",
+      "seed": 3407,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V100_s42",
+      "variant": "V100",
+      "seed": 42,
+      "train_status": "SUCCEEDED",
+      "eval_status": "EVAL_PENDING",
+      "protected": true,
+      "reason": "protected legacy run",
+      "eval_reason": "historical aggregate metric exists, but no per-sample predictions; test exposure recorded"
+    },
+    {
+      "run_id": "V100_s2026",
+      "variant": "V100",
+      "seed": 2026,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V100_s3407",
+      "variant": "V100",
+      "seed": 3407,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V101_s42",
+      "variant": "V101",
+      "seed": 42,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V101_s2026",
+      "variant": "V101",
+      "seed": 2026,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V101_s3407",
+      "variant": "V101",
+      "seed": 3407,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V110_s42",
+      "variant": "V110",
+      "seed": 42,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V110_s2026",
+      "variant": "V110",
+      "seed": 2026,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V110_s3407",
+      "variant": "V110",
+      "seed": 3407,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V111_s42",
+      "variant": "V111",
+      "seed": 42,
+      "train_status": "SUCCEEDED",
+      "eval_status": "EVAL_PENDING",
+      "protected": true,
+      "reason": "protected legacy run",
+      "eval_reason": "historical aggregate metric exists, but no per-sample predictions; test exposure recorded"
+    },
+    {
+      "run_id": "V111_s2026",
+      "variant": "V111",
+      "seed": 2026,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    },
+    {
+      "run_id": "V111_s3407",
+      "variant": "V111",
+      "seed": 3407,
+      "train_status": "BLOCKED_PROTECTED_ASSET",
+      "eval_status": "BLOCKED",
+      "protected": false,
+      "reason": "exact train/test hash overlap; formal continuation paused"
+    }
+  ]
+}

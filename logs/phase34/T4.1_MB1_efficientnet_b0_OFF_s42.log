@@ -1,0 +1,48 @@
+[2026-11-10T03:45:12.949795+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'MB1_efficientnet_b0_OFF', '--seed', '42', '--model', 'efficientnet_b0', '--config', '/root/experiments/traffic_signs/results/schedule/config_T4.1_MB1_efficientnet_b0_OFF_s42.yaml']
+Downloading: "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b0_rwightman-7f5810bc.pth
+  0%|          | 0.00/20.5M [00:00<?, ?B/s]  1%|          | 128k/20.5M [00:01<02:57, 120kB/s]  1%|          | 256k/20.5M [00:01<01:57, 180kB/s]  2%|▏         | 384k/20.5M [00:02<01:47, 195kB/s]  4%|▎         | 768k/20.5M [00:02<00:48, 422kB/s]  5%|▍         | 1.00M/20.5M [00:02<00:36, 555kB/s]  6%|▌         | 1.25M/20.5M [00:03<00:34, 576kB/s]  8%|▊         | 1.62M/20.5M [00:03<00:24, 812kB/s] 10%|█         | 2.12M/20.5M [00:04<00:24, 775kB/s] 16%|█▌        | 3.25M/20.5M [00:04<00:10, 1.72MB/s] 18%|█▊        | 3.75M/20.5M [00:04<00:11, 1.46MB/s] 23%|██▎       | 4.75M/20.5M [00:05<00:10, 1.53MB/s] 28%|██▊       | 5.75M/20.5M [00:05<00:07, 2.11MB/s] 32%|███▏      | 6.62M/20.5M [00:05<00:05, 2.64MB/s] 35%|███▍      | 7.12M/20.5M [00:07<00:12, 1.16MB/s] 45%|████▍     | 9.12M/20.5M [00:07<00:05, 2.26MB/s] 48%|████▊     | 9.75M/20.5M [00:08<00:07, 1.57MB/s] 51%|█████▏    | 10.5M/20.5M [00:08<00:05, 1.86MB/s] 54%|█████▍    | 11.0M/20.5M [00:08<00:05, 1.71MB/s] 57%|█████▋    | 11.6M/20.5M [00:09<00:04, 2.00MB/s] 59%|█████▊    | 12.0M/20.5M [00:09<00:04, 1.98MB/s] 61%|██████    | 12.4M/20.5M [00:09<00:04, 1.79MB/s] 65%|██████▍   | 13.2M/20.5M [00:09<00:03, 2.03MB/s] 68%|██████▊   | 13.9M/20.5M [00:10<00:03, 2.08MB/s] 69%|██████▉   | 14.1M/20.5M [00:10<00:03, 2.03MB/s] 71%|███████   | 14.5M/20.5M [00:10<00:03, 1.95MB/s] 73%|███████▎  | 14.9M/20.5M [00:10<00:02, 2.07MB/s] 74%|███████▍  | 15.1M/20.5M [00:11<00:03, 1.40MB/s] 76%|███████▌  | 15.5M/20.5M [00:11<00:03, 1.50MB/s] 77%|███████▋  | 15.8M/20.5M [00:11<00:03, 1.58MB/s] 84%|████████▎ | 17.1M/20.5M [00:11<00:00, 3.58MB/s] 87%|████████▋ | 17.8M/20.5M [00:12<00:01, 1.71MB/s] 90%|█████████ | 18.5M/20.5M [00:12<00:00, 2.23MB/s] 95%|█████████▍| 19.4M/20.5M [00:13<00:00, 2.16MB/s] 98%|█████████▊| 20.0M/20.5M [00:13<00:00, 2.31MB/s]100%|█████████▉| 20.4M/20.5M [00:13<00:00, 2.35MB/s]100%|██████████| 20.5M/20.5M [00:13<00:00, 1.59MB/s]
+running MB1_efficientnet_b0_OFF 42
+[2026-11-10T04:25:53.200162+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/scripts/evaluate_legacy.py', '--allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json', '--variants', 'MB1_efficientnet_b0_OFF', '--seeds', '42', '--model', 'efficientnet_b0', '--config', '/root/experiments/traffic_signs/results/schedule/eval_config_T4.1_MB1_efficientnet_b0_OFF_s42.yaml']
+{
+  "output": "/root/experiments/traffic_signs/results/aggregate/test_results_extended.csv",
+  "runs": [
+    {
+      "run_id": "MB1_efficientnet_b0_OFF_s42",
+      "variant": "MB1_efficientnet_b0_OFF",
+      "seed": 42,
+      "checkpoint_hash": "4658a345a48b0a2d8889abfa2ab92a0fff83208567bb20fe2bc034fd0470cd94",
+      "code_fingerprint": "118d9ba7b38ffc67db3959f301ec7053b120eb18d2867b1d3eae42ce1de4892a",
+      "prediction_file": "/root/experiments/traffic_signs/results/aggregate/predictions/MB1_efficientnet_b0_OFF_s42.jsonl",
+      "dataset_views": {
+        "test_official_full": {
+          "accuracy": 0.9798099762470309,
+          "macro_f1": 0.9693004656149768,
+          "class14_recall": 1.0,
+          "class14_f1": 0.994475138121547,
+          "class14_support": 270,
+          "n": 12630
+        },
+        "test_nonoverlap_sensitivity": {
+          "accuracy": 0.9797971795278085,
+          "macro_f1": 0.9692965647372549,
+          "class14_recall": 1.0,
+          "class14_f1": 0.9943074003795066,
+          "class14_support": 262,
+          "n": 12622
+        }
+      },
+      "excluded_test_sample_ids": [
+        "00666",
+        "02291",
+        "03546",
+        "03594",
+        "04548",
+        "09384",
+        "09575",
+        "11906"
+      ],
+      "excluded_count": 8,
+      "elapsed_seconds": 4.215630769729614
+    }
+  ]
+}

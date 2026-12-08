@@ -1,0 +1,12 @@
+{
+  "phase": "ALL_P1",
+  "stop_all_training": false,
+  "drop_order": [
+    "E12",
+    "E11",
+    "E13",
+    "E10",
+    "E9"
+  ],
+  "checked_at_utc": "2026-11-23T21:14:43.658480+00:00"
+}

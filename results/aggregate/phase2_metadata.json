@@ -1,0 +1,26 @@
+{
+  "allowlist_sha256": "bcaab3b02c98f86f507fe9da88f722b6c5d3e2df942351df44053cc33adc3f47",
+  "assets": 24,
+  "bad_assets": [],
+  "cuda": "13.0",
+  "data_manifest_sha256": {
+    "test": "54491bfcf664678091a087da25539737907bad2367ceb277d9b2cd66ea4186e8",
+    "train": "ff2d653332f954e2879c418188b4079385a111fd331a0cd395d184684a4bd5db",
+    "val": "a89d185f06eb6160cc8a049c916414509f57a709d5a7e823958772e6cd251dea"
+  },
+  "generation_id": "phase2-analysis-20261108",
+  "gpu": [
+    {
+      "memory": 25296044032,
+      "name": "NVIDIA GeForce RTX 3090"
+    }
+  ],
+  "nonoverlap_sample_count": 12622,
+  "official_sample_count": 12630,
+  "protocol_id": "gtsrb_phase2_analysis_v1",
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]",
+  "test_exposure_history": "Phase 1 test results were viewed before Phase 2; later analyses are exploratory.",
+  "torch": "2.12.1+cu130",
+  "torchvision": "0.27.1+cu130",
+  "updated_at_utc": "2026-11-08T10:22:18.528654+00:00"
+}

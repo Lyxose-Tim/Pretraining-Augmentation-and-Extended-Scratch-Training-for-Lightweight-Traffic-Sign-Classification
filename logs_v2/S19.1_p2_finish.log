@@ -1,0 +1,18 @@
+RUN E17_tsrd_mnv3s_V100_s42
+RUN E17_tsrd_mnv3s_V100_s2026
+RUN E17_tsrd_mnv3s_V100_s3407
+RUN E17_tsrd_mnv3s_V100_s1337
+RUN E17_tsrd_mnv3s_V100_s9001
+next_action=CONTINUE
+RUN E17_tsrd_mnv3s_V111_s42
+RUN E17_tsrd_mnv3s_V111_s2026
+RUN E17_tsrd_mnv3s_V111_s3407
+RUN E17_tsrd_mnv3s_V111_s1337
+RUN E17_tsrd_mnv3s_V111_s9001
+next_action=CONTINUE
+RUN E17_tsrd_resnet18_V111_s42
+RUN E17_tsrd_resnet18_V111_s2026
+RUN E17_tsrd_resnet18_V111_s3407
+RUN E17_tsrd_resnet18_V111_s1337
+RUN E17_tsrd_resnet18_V111_s9001
+STEP_COMPLETE S19.1

@@ -1,0 +1,654 @@
+{
+  "rows_file": "results_v2/followup/runtime_latency.csv",
+  "summary": [
+    {
+      "arch": "efficientnet_b0",
+      "device": "cpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 17.24684545615067,
+      "round_range_ms": 1.2756363845740744,
+      "round_medians_ms": [
+        18.450356260873377,
+        17.24684545615067,
+        17.174719876299303
+      ]
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "cpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 20.049892825384934,
+      "round_range_ms": 1.7611669345448426,
+      "round_medians_ms": [
+        19.920943815571565,
+        20.049892825384934,
+        21.682110750116408
+      ]
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "median_of_round_medians_ms": 8.159215150711438,
+      "round_range_ms": 0.24194995096574257,
+      "round_medians_ms": [
+        7.920943807500104,
+        8.162893758465847,
+        8.159215150711438
+      ]
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 0.9049600580086311,
+      "round_range_ms": 0.11678522297491634,
+      "round_medians_ms": [
+        0.8529394833991925,
+        0.9697247063741088,
+        0.9049600580086311
+      ]
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "compile_fp32_default",
+      "median_of_round_medians_ms": 10.842953875350455,
+      "round_range_ms": 2.2768661550556626,
+      "round_medians_ms": [
+        8.754440971339742,
+        10.842953875350455,
+        11.031307126395404
+      ]
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "eager_fp16",
+      "median_of_round_medians_ms": 8.174896996157864,
+      "round_range_ms": 1.5581254831825682,
+      "round_medians_ms": [
+        8.058552395862838,
+        8.174896996157864,
+        9.616677879045406
+      ]
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 8.438799198095998,
+      "round_range_ms": 1.307770960653822,
+      "round_medians_ms": [
+        7.319976164338489,
+        8.627747124992311,
+        8.438799198095998
+      ]
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "median_of_round_medians_ms": 2.4526598413164415,
+      "round_range_ms": 0.29154963636149933,
+      "round_medians_ms": [
+        2.302898371902605,
+        2.5944480082641044,
+        2.4526598413164415
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "cpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 10.889581187317768,
+      "round_range_ms": 0.6531610479578376,
+      "round_medians_ms": [
+        10.237824261809388,
+        10.890985309767226,
+        10.889581187317768
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "cpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 14.28292017430067,
+      "round_range_ms": 0.72405397426337,
+      "round_medians_ms": [
+        13.635252638099095,
+        14.359306612362465,
+        14.28292017430067
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "median_of_round_medians_ms": 4.169048431018989,
+      "round_range_ms": 0.15137818176299334,
+      "round_medians_ms": [
+        4.121396727859974,
+        4.169048431018989,
+        4.272774909622967
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 0.6593944582467278,
+      "round_range_ms": 0.039716437458992004,
+      "round_medians_ms": [
+        0.6946867735435566,
+        0.6593944582467278,
+        0.6549703360845646
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "compile_fp32_default",
+      "median_of_round_medians_ms": 3.601889726705849,
+      "round_range_ms": 0.8109293319284916,
+      "round_medians_ms": [
+        3.601889726705849,
+        3.8184095717345676,
+        3.007480239806076
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "eager_fp16",
+      "median_of_round_medians_ms": 6.345949328194062,
+      "round_range_ms": 0.9121653422092395,
+      "round_medians_ms": [
+        6.537495199590921,
+        6.345949328194062,
+        5.625329857381682
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 5.30530058623602,
+      "round_range_ms": 0.5701107687006397,
+      "round_medians_ms": [
+        5.30530058623602,
+        5.397107095147173,
+        4.826996326446533
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "median_of_round_medians_ms": 1.4113427667568128,
+      "round_range_ms": 0.03889752396692825,
+      "round_medians_ms": [
+        1.4113427667568128,
+        1.4176005683839321,
+        1.3787030444170039
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "cpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 5.137345107893149,
+      "round_range_ms": 0.4264664122213917,
+      "round_medians_ms": [
+        5.4084626864641905,
+        5.137345107893149,
+        4.981996274242799
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "cpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 7.002677291942139,
+      "round_range_ms": 0.11141687165945768,
+      "round_medians_ms": [
+        7.097072486455242,
+        6.9856556147957845,
+        7.002677291942139
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "median_of_round_medians_ms": 1.3155979104340076,
+      "round_range_ms": 0.27725078631192446,
+      "round_medians_ms": [
+        1.1166228524719675,
+        1.393873638783892,
+        1.3155979104340076
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 0.5498539625356594,
+      "round_range_ms": 0.037220725789666176,
+      "round_medians_ms": [
+        0.5402481043711305,
+        0.5774688301607966,
+        0.5498539625356594
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "compile_fp32_default",
+      "median_of_round_medians_ms": 3.936408843534688,
+      "round_range_ms": 0.7721390792479115,
+      "round_medians_ms": [
+        4.4422525105377035,
+        3.936408843534688,
+        3.670113431289792
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "eager_fp16",
+      "median_of_round_medians_ms": 5.956397415138781,
+      "round_range_ms": 0.40279697937269976,
+      "round_medians_ms": [
+        5.956397415138781,
+        5.847007939592004,
+        6.249804918964704
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 5.203127084920804,
+      "round_range_ms": 0.6435499293729663,
+      "round_medians_ms": [
+        4.975505170101921,
+        5.619055099474887,
+        5.203127084920804
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "median_of_round_medians_ms": 1.3716414710506797,
+      "round_range_ms": 0.28741936199367046,
+      "round_medians_ms": [
+        1.3716414710506797,
+        1.3196655176579952,
+        1.6070848796516657
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "cpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 43.89586562911669,
+      "round_range_ms": 1.4024425158277154,
+      "round_medians_ms": [
+        43.89586562911669,
+        42.69881598651409,
+        44.10125850234181
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "cpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 32.52517073880881,
+      "round_range_ms": 2.1420255412037186,
+      "round_medians_ms": [
+        33.11110979722192,
+        30.969084256018203,
+        32.52517073880881
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "median_of_round_medians_ms": 20.117665647218626,
+      "round_range_ms": 0.8075815516834446,
+      "round_medians_ms": [
+        20.117665647218626,
+        19.65778573571394,
+        20.465367287397385
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 0.9328871235872308,
+      "round_range_ms": 0.11346615385264158,
+      "round_medians_ms": [
+        1.040976606309414,
+        0.9275104524567723,
+        0.9328871235872308
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "compile_fp32_default",
+      "median_of_round_medians_ms": 2.348993568060299,
+      "round_range_ms": 0.49985844952364755,
+      "round_medians_ms": [
+        2.4329351261258125,
+        1.933076676602165,
+        2.348993568060299
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "eager_fp16",
+      "median_of_round_medians_ms": 3.3111432070533433,
+      "round_range_ms": 0.6171508568028607,
+      "round_medians_ms": [
+        3.3111432070533433,
+        2.7001059086372456,
+        3.3172567654401064
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 2.8084088706721864,
+      "round_range_ms": 0.6278688212235766,
+      "round_medians_ms": [
+        2.9594800962756076,
+        2.331611275052031,
+        2.8084088706721864
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "median_of_round_medians_ms": 0.8998819844176372,
+      "round_range_ms": 0.06655599766721332,
+      "round_medians_ms": [
+        0.914887273684144,
+        0.8483312760169307,
+        0.8998819844176372
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "cpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 7.294677506821851,
+      "round_range_ms": 1.1903486819937825,
+      "round_medians_ms": [
+        7.294677506821851,
+        7.430261514770488,
+        6.239912832776706
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "cpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 11.623404030688107,
+      "round_range_ms": 0.894909330333272,
+      "round_medians_ms": [
+        11.468810535346469,
+        11.623404030688107,
+        12.363719865679741
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "median_of_round_medians_ms": 2.6071106921881437,
+      "round_range_ms": 0.5703104954833789,
+      "round_medians_ms": [
+        2.6071106921881437,
+        2.2986513391758003,
+        2.868961834659179
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 0.6934141864379247,
+      "round_range_ms": 0.12049253874768806,
+      "round_medians_ms": [
+        0.8127583718548218,
+        0.6922658331071337,
+        0.6934141864379247
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "compile_fp32_default",
+      "median_of_round_medians_ms": 4.119316108214359,
+      "round_range_ms": 0.2567795695116124,
+      "round_medians_ms": [
+        4.184574346678953,
+        4.119316108214359,
+        3.9277947771673403
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "eager_fp16",
+      "median_of_round_medians_ms": 7.211279127125938,
+      "round_range_ms": 0.23514788908263107,
+      "round_medians_ms": [
+        7.407977233330409,
+        7.172829344247778,
+        7.211279127125938
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 6.277483901940286,
+      "round_range_ms": 0.167690666082005,
+      "round_medians_ms": [
+        6.329805149386327,
+        6.277483901940286,
+        6.162114483304322
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "median_of_round_medians_ms": 1.6815011063590646,
+      "round_range_ms": 0.09188485642274213,
+      "round_medians_ms": [
+        1.6654338703180354,
+        1.7573187267407775,
+        1.6815011063590646
+      ]
+    }
+  ],
+  "unavailable_variants": [
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 1,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 1,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 1,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 1,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 1,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 2,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 2,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 2,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 2,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 2,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 3,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 3,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 3,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 3,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 3,
+      "reason": "TensorRT provider failed to load required TensorRT libraries.",
+      "onnx": "1.19.1",
+      "onnxruntime": "1.32.0"
+    }
+  ],
+  "baseline_ratio_vs_efficiency_csv": [
+    {
+      "arch": "mobilenet_v3_small",
+      "retested_cpu_median_ms": 7.002677291942139,
+      "efficiency_csv_cpu_median_ms": 4.363638724510868,
+      "ratio": 1.6047793444969687
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "retested_cpu_median_ms": 11.623404030688107,
+      "efficiency_csv_cpu_median_ms": 7.529494386011113,
+      "ratio": 1.5437164084062511
+    },
+    {
+      "arch": "mobilenet_v2",
+      "retested_cpu_median_ms": 14.28292017430067,
+      "efficiency_csv_cpu_median_ms": 9.661172387034943,
+      "ratio": 1.4783837408250784
+    },
+    {
+      "arch": "efficientnet_b0",
+      "retested_cpu_median_ms": 20.049892825384934,
+      "efficiency_csv_cpu_median_ms": 14.573940992510567,
+      "ratio": 1.375735831213288
+    },
+    {
+      "arch": "resnet18",
+      "retested_cpu_median_ms": 32.52517073880881,
+      "efficiency_csv_cpu_median_ms": 24.28886706242338,
+      "ratio": 1.3390978943240868
+    }
+  ]
+}

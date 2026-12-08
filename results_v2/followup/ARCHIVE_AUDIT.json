@@ -1,0 +1,30 @@
+{
+  "archive": "traffic_signs_followup_2026-12-06_final.zip",
+  "head_commit": "16a45426aa4ffbf532bd967887bb916825696536",
+  "followup_commits": [
+    "16a45426aa4ffbf532bd967887bb916825696536 followup: complete ONNX Runtime dependency measurements",
+    "cde02fd1d4900e7bb6debcb2286d49a627a07798 followup: measure eager and compiled runtimes after ORT install",
+    "72b39c505733e9ff1f8e023fa53dc0ef2259d4bf followup: handle TensorRT provider fallback rows",
+    "ae5ecef53e3dc68c93b53483ecfee9e07691dc86 followup: execute ONNX Runtime providers and I/O binding",
+    "ec2cd415e0fb9a01758c7c7e863f9b17c77a3dc9 followup: verify original continuation ruling hash",
+    "8c044a8ff31c164ab0623aa68fb6a37954177247 followup: include verified training checkpoints",
+    "2c16f196129bf51f8c2580a703e2fe52fd02c4f0 followup: complete continuation results and runtime analysis",
+    "cf1a672c0e0f12552e61238bca1decb7d1c252d1 followup: fix fixed-weight runtime consistency checks",
+    "312e2aa139b7133be2d830f293c9ff76fce40e09 followup: fix runtime CUDA device selection",
+    "c9781f3f90153da39c3f570aab3fcad00d47e98d followup: add isolated runtime ablation workflow",
+    "9b45ccf69d0d4294212e210818db6caa0eac8b4d followup: record continuation ruling and evaluation workflow",
+    "a446ed35212d14601e154f37c40fa1b6948ffa08 followup: add isolated training runner and matrix",
+    "91a4b0dcbab8d067efd66ddcc279e1d937a4a45d followup: freeze post hoc analysis plan"
+  ],
+  "plan_sha256": "312c1102d7f7a2446187332f7be76e9a234aa8c51061b769f329c91f98716d65",
+  "continuation_sha256": "13f8e7c3fdb5299136fe809f89292ae18bdbb7a3158c15251fa73a9d5e2a378c",
+  "result_files": 241,
+  "log_files": 59,
+  "runtime_rows": 135,
+  "runtime_status_counts": {
+    "OK": 120,
+    "UNAVAILABLE": 15
+  },
+  "onnx": "1.19.1",
+  "onnxruntime": "1.32.0"
+}

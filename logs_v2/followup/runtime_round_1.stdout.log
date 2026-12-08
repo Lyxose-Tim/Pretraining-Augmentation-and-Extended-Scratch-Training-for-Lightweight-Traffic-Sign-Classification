@@ -1,0 +1,70 @@
+*************** EP Error ***************
+EP Error /onnxruntime_src/onnxruntime/python/onnxruntime_pybind_state.cc:729 void onnxruntime::python::RegisterTensorRTPluginsAsCustomOps(PySessionOptions&, const onnxruntime::ProviderOptions&) Please install TensorRT libraries as mentioned in the GPU requirements page, make sure they're in the PATH or LD_LIBRARY_PATH, and that your GPU is supported.
+ when using [('TensorrtExecutionProvider', {'trt_fp16_enable': True}), 'CUDAExecutionProvider']
+Falling back to ['CUDAExecutionProvider', 'CPUExecutionProvider'] and retrying.
+****************************************
+RUNTIME_MEASURED 1 mobilenet_v3_small gpu ort_trt_fp16 UNAVAILABLE
+RUNTIME_MEASURED 1 mobilenet_v3_small gpu eager_fp16 OK
+RUNTIME_MEASURED 1 mobilenet_v3_small gpu compile_fp32_default OK
+RUNTIME_MEASURED 1 mobilenet_v3_small gpu compile_fp32 OK
+RUNTIME_MEASURED 1 mobilenet_v3_small gpu eager_fp32 OK
+RUNTIME_MEASURED 1 mobilenet_v3_small gpu ort_cuda_fp32 OK
+RUNTIME_MEASURED 1 mobilenet_v3_small cpu eager_fp32 OK
+RUNTIME_MEASURED 1 mobilenet_v3_small cpu ort_cpu_fp32 OK
+RUNTIME_MEASURED 1 mobilenet_v3_small cpu compile_fp32 OK
+*************** EP Error ***************
+EP Error /onnxruntime_src/onnxruntime/python/onnxruntime_pybind_state.cc:729 void onnxruntime::python::RegisterTensorRTPluginsAsCustomOps(PySessionOptions&, const onnxruntime::ProviderOptions&) Please install TensorRT libraries as mentioned in the GPU requirements page, make sure they're in the PATH or LD_LIBRARY_PATH, and that your GPU is supported.
+ when using [('TensorrtExecutionProvider', {'trt_fp16_enable': True}), 'CUDAExecutionProvider']
+Falling back to ['CUDAExecutionProvider', 'CPUExecutionProvider'] and retrying.
+****************************************
+RUNTIME_MEASURED 1 shufflenet_v2_x1_0 gpu ort_trt_fp16 UNAVAILABLE
+RUNTIME_MEASURED 1 shufflenet_v2_x1_0 gpu compile_fp32 OK
+RUNTIME_MEASURED 1 shufflenet_v2_x1_0 gpu ort_cuda_fp32 OK
+RUNTIME_MEASURED 1 shufflenet_v2_x1_0 gpu eager_fp32 OK
+RUNTIME_MEASURED 1 shufflenet_v2_x1_0 gpu eager_fp16 OK
+RUNTIME_MEASURED 1 shufflenet_v2_x1_0 gpu compile_fp32_default OK
+RUNTIME_MEASURED 1 shufflenet_v2_x1_0 cpu compile_fp32 OK
+RUNTIME_MEASURED 1 shufflenet_v2_x1_0 cpu ort_cpu_fp32 OK
+RUNTIME_MEASURED 1 shufflenet_v2_x1_0 cpu eager_fp32 OK
+RUNTIME_MEASURED 1 mobilenet_v2 gpu eager_fp32 OK
+*************** EP Error ***************
+EP Error /onnxruntime_src/onnxruntime/python/onnxruntime_pybind_state.cc:729 void onnxruntime::python::RegisterTensorRTPluginsAsCustomOps(PySessionOptions&, const onnxruntime::ProviderOptions&) Please install TensorRT libraries as mentioned in the GPU requirements page, make sure they're in the PATH or LD_LIBRARY_PATH, and that your GPU is supported.
+ when using [('TensorrtExecutionProvider', {'trt_fp16_enable': True}), 'CUDAExecutionProvider']
+Falling back to ['CUDAExecutionProvider', 'CPUExecutionProvider'] and retrying.
+****************************************
+RUNTIME_MEASURED 1 mobilenet_v2 gpu ort_trt_fp16 UNAVAILABLE
+RUNTIME_MEASURED 1 mobilenet_v2 gpu ort_cuda_fp32 OK
+RUNTIME_MEASURED 1 mobilenet_v2 gpu eager_fp16 OK
+RUNTIME_MEASURED 1 mobilenet_v2 gpu compile_fp32 OK
+RUNTIME_MEASURED 1 mobilenet_v2 gpu compile_fp32_default OK
+RUNTIME_MEASURED 1 mobilenet_v2 cpu eager_fp32 OK
+RUNTIME_MEASURED 1 mobilenet_v2 cpu ort_cpu_fp32 OK
+RUNTIME_MEASURED 1 mobilenet_v2 cpu compile_fp32 OK
+*************** EP Error ***************
+EP Error /onnxruntime_src/onnxruntime/python/onnxruntime_pybind_state.cc:729 void onnxruntime::python::RegisterTensorRTPluginsAsCustomOps(PySessionOptions&, const onnxruntime::ProviderOptions&) Please install TensorRT libraries as mentioned in the GPU requirements page, make sure they're in the PATH or LD_LIBRARY_PATH, and that your GPU is supported.
+ when using [('TensorrtExecutionProvider', {'trt_fp16_enable': True}), 'CUDAExecutionProvider']
+Falling back to ['CUDAExecutionProvider', 'CPUExecutionProvider'] and retrying.
+****************************************
+RUNTIME_MEASURED 1 efficientnet_b0 gpu ort_trt_fp16 UNAVAILABLE
+RUNTIME_MEASURED 1 efficientnet_b0 gpu compile_fp32 OK
+RUNTIME_MEASURED 1 efficientnet_b0 gpu eager_fp32 OK
+RUNTIME_MEASURED 1 efficientnet_b0 gpu ort_cuda_fp32 OK
+RUNTIME_MEASURED 1 efficientnet_b0 gpu eager_fp16 OK
+RUNTIME_MEASURED 1 efficientnet_b0 gpu compile_fp32_default OK
+RUNTIME_MEASURED 1 efficientnet_b0 cpu eager_fp32 OK
+RUNTIME_MEASURED 1 efficientnet_b0 cpu ort_cpu_fp32 OK
+RUNTIME_MEASURED 1 efficientnet_b0 cpu compile_fp32 OK
+*************** EP Error ***************
+EP Error /onnxruntime_src/onnxruntime/python/onnxruntime_pybind_state.cc:729 void onnxruntime::python::RegisterTensorRTPluginsAsCustomOps(PySessionOptions&, const onnxruntime::ProviderOptions&) Please install TensorRT libraries as mentioned in the GPU requirements page, make sure they're in the PATH or LD_LIBRARY_PATH, and that your GPU is supported.
+ when using [('TensorrtExecutionProvider', {'trt_fp16_enable': True}), 'CUDAExecutionProvider']
+Falling back to ['CUDAExecutionProvider', 'CPUExecutionProvider'] and retrying.
+****************************************
+RUNTIME_MEASURED 1 resnet18 gpu ort_trt_fp16 UNAVAILABLE
+RUNTIME_MEASURED 1 resnet18 gpu eager_fp32 OK
+RUNTIME_MEASURED 1 resnet18 gpu ort_cuda_fp32 OK
+RUNTIME_MEASURED 1 resnet18 gpu compile_fp32 OK
+RUNTIME_MEASURED 1 resnet18 gpu compile_fp32_default OK
+RUNTIME_MEASURED 1 resnet18 gpu eager_fp16 OK
+RUNTIME_MEASURED 1 resnet18 cpu compile_fp32 OK
+RUNTIME_MEASURED 1 resnet18 cpu eager_fp32 OK
+RUNTIME_MEASURED 1 resnet18 cpu ort_cpu_fp32 OK

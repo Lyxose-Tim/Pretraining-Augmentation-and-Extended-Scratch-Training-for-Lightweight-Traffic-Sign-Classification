@@ -1,0 +1,46 @@
+[2026-11-09T12:18:19.758451+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'R4', '--seed', '2026', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/config_T3.1_R4_s2026.yaml']
+running R4 2026
+[2026-11-09T12:23:39.384662+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/scripts/evaluate_legacy.py', '--allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json', '--variants', 'R4', '--seeds', '2026', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/eval_config_T3.1_R4_s2026.yaml']
+{
+  "output": "/root/experiments/traffic_signs/results/aggregate/test_results_extended.csv",
+  "runs": [
+    {
+      "run_id": "R4_s2026",
+      "variant": "R4",
+      "seed": 2026,
+      "checkpoint_hash": "1affcc5f6142389e9f4adc426cd5ee0bdd1eccf9ab5db80fe0493e2ab18c6940",
+      "code_fingerprint": "118d9ba7b38ffc67db3959f301ec7053b120eb18d2867b1d3eae42ce1de4892a",
+      "prediction_file": "/root/experiments/traffic_signs/results/aggregate/predictions/R4_s2026.jsonl",
+      "dataset_views": {
+        "test_official_full": {
+          "accuracy": 0.9631828978622328,
+          "macro_f1": 0.937321246396049,
+          "class14_recall": 1.0,
+          "class14_f1": 0.9926470588235294,
+          "class14_support": 270,
+          "n": 12630
+        },
+        "test_nonoverlap_sensitivity": {
+          "accuracy": 0.9631595626683568,
+          "macro_f1": 0.9373160646193214,
+          "class14_recall": 1.0,
+          "class14_f1": 0.9924242424242424,
+          "class14_support": 262,
+          "n": 12622
+        }
+      },
+      "excluded_test_sample_ids": [
+        "00666",
+        "02291",
+        "03546",
+        "03594",
+        "04548",
+        "09384",
+        "09575",
+        "11906"
+      ],
+      "excluded_count": 8,
+      "elapsed_seconds": 3.865316390991211
+    }
+  ]
+}

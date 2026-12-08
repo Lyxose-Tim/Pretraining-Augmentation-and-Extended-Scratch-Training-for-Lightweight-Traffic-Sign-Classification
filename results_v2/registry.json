@@ -1,0 +1,2202 @@
+{
+  "P_S1_const_lr3e-4_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T12:36:51.155258+00:00",
+    "updated_at_utc": "2026-11-18T12:49:25.327392+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "P_S1_const_lr3e-4_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T12:49:25.336599+00:00",
+    "updated_at_utc": "2026-11-18T13:01:47.274903+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "P_S1_cos_lr3e-4_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T13:01:47.282127+00:00",
+    "updated_at_utc": "2026-11-18T13:14:18.630603+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "P_S1_cos_lr3e-4_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T13:14:18.638481+00:00",
+    "updated_at_utc": "2026-11-18T13:26:55.922172+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "P_S1_cos_lr1e-3_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T13:26:55.929297+00:00",
+    "updated_at_utc": "2026-11-18T13:39:56.483567+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "P_S1_cos_lr1e-3_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T13:39:56.491056+00:00",
+    "updated_at_utc": "2026-11-18T13:52:26.983988+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "P_S1_cos_lr2e-3_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T13:52:26.991092+00:00",
+    "updated_at_utc": "2026-11-18T14:03:10.394924+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "P_S1_cos_lr2e-3_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T14:03:10.399006+00:00",
+    "updated_at_utc": "2026-11-18T14:14:42.804593+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "P_S2_bn0.1_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T14:14:43.125805+00:00",
+    "updated_at_utc": "2026-11-18T14:26:45.279824+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "P_S2_bn0.1_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T14:26:45.285294+00:00",
+    "updated_at_utc": "2026-11-18T14:38:45.127297+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "P_S3_ls0.1_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T14:38:45.391525+00:00",
+    "updated_at_utc": "2026-11-18T14:51:09.153336+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "P_S3_ls0.1_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T14:51:09.158939+00:00",
+    "updated_at_utc": "2026-11-18T15:03:43.638657+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_resnet18_lr3e-4_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T15:04:05.925584+00:00",
+    "updated_at_utc": "2026-11-18T15:12:44.127134+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_resnet18_lr3e-4_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T15:12:44.133189+00:00",
+    "updated_at_utc": "2026-11-18T15:21:38.957903+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_resnet18_lr1e-3_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T15:21:38.963970+00:00",
+    "updated_at_utc": "2026-11-18T15:30:21.886839+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_resnet18_lr1e-3_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T15:30:21.894489+00:00",
+    "updated_at_utc": "2026-11-18T15:39:09.599693+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_mobilenet_v2_lr3e-4_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T15:39:09.604238+00:00",
+    "updated_at_utc": "2026-11-18T15:51:42.400386+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_mobilenet_v2_lr3e-4_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T15:51:42.406328+00:00",
+    "updated_at_utc": "2026-11-18T16:04:31.820145+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_mobilenet_v2_lr1e-3_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T16:04:31.827372+00:00",
+    "updated_at_utc": "2026-11-18T16:17:00.724334+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_mobilenet_v2_lr1e-3_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T16:17:00.737265+00:00",
+    "updated_at_utc": "2026-11-18T16:28:42.583538+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_efficientnet_b0_lr3e-4_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T16:28:42.589885+00:00",
+    "updated_at_utc": "2026-11-18T16:43:41.367291+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_efficientnet_b0_lr3e-4_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T16:43:41.371970+00:00",
+    "updated_at_utc": "2026-11-18T17:00:25.394062+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_efficientnet_b0_lr1e-3_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T17:00:25.398860+00:00",
+    "updated_at_utc": "2026-11-18T17:17:08.751669+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_efficientnet_b0_lr1e-3_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T17:17:08.756381+00:00",
+    "updated_at_utc": "2026-11-18T17:33:43.972307+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_shufflenet_v2_x1_0_lr3e-4_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T17:33:43.980208+00:00",
+    "updated_at_utc": "2026-11-18T17:47:26.651672+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_shufflenet_v2_x1_0_lr3e-4_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T17:47:26.657475+00:00",
+    "updated_at_utc": "2026-11-18T18:01:24.070365+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_shufflenet_v2_x1_0_lr1e-3_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T18:01:24.078071+00:00",
+    "updated_at_utc": "2026-11-18T18:15:13.269701+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PB_shufflenet_v2_x1_0_lr1e-3_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T18:15:13.278605+00:00",
+    "updated_at_utc": "2026-11-18T18:29:11.955853+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V000_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T18:29:12.387134+00:00",
+    "updated_at_utc": "2026-11-18T18:41:19.186611+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V000_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T18:41:19.195057+00:00",
+    "updated_at_utc": "2026-11-18T18:53:53.407799+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V000_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T18:53:53.416684+00:00",
+    "updated_at_utc": "2026-11-18T19:06:41.668133+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V000_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T19:06:41.674929+00:00",
+    "updated_at_utc": "2026-11-18T19:19:18.032168+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V000_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T19:19:18.043522+00:00",
+    "updated_at_utc": "2026-11-18T19:32:19.703388+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V001_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T19:32:19.710728+00:00",
+    "updated_at_utc": "2026-11-18T19:45:02.339503+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V001_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T19:45:02.346634+00:00",
+    "updated_at_utc": "2026-11-18T19:57:35.817145+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V001_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T19:57:35.826320+00:00",
+    "updated_at_utc": "2026-11-18T20:10:23.237090+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V001_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T20:10:23.245256+00:00",
+    "updated_at_utc": "2026-11-18T20:23:10.767053+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V001_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T20:23:10.775544+00:00",
+    "updated_at_utc": "2026-11-18T20:36:02.901399+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V010_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T20:36:02.909444+00:00",
+    "updated_at_utc": "2026-11-18T20:48:57.827168+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V010_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T20:48:57.834187+00:00",
+    "updated_at_utc": "2026-11-18T21:01:20.627031+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V010_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T21:01:20.631656+00:00",
+    "updated_at_utc": "2026-11-18T21:13:42.725376+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V010_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T21:13:42.729841+00:00",
+    "updated_at_utc": "2026-11-18T21:26:13.234368+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V010_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T21:26:13.240976+00:00",
+    "updated_at_utc": "2026-11-18T21:38:54.139070+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V011_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T21:38:54.148022+00:00",
+    "updated_at_utc": "2026-11-18T21:51:34.714748+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V011_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T21:51:34.722973+00:00",
+    "updated_at_utc": "2026-11-18T22:04:09.112913+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V011_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T22:04:09.121297+00:00",
+    "updated_at_utc": "2026-11-18T22:16:36.224226+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V011_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T22:16:36.233477+00:00",
+    "updated_at_utc": "2026-11-18T22:29:12.543247+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V011_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T22:29:12.551511+00:00",
+    "updated_at_utc": "2026-11-18T22:41:37.266167+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V100_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T22:41:37.275226+00:00",
+    "updated_at_utc": "2026-11-18T22:54:04.549664+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V100_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T22:54:04.558757+00:00",
+    "updated_at_utc": "2026-11-18T23:06:26.683578+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V100_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T23:06:26.692098+00:00",
+    "updated_at_utc": "2026-11-18T23:19:06.661252+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V100_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T23:19:06.667801+00:00",
+    "updated_at_utc": "2026-11-18T23:31:40.990402+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V100_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T23:31:40.999637+00:00",
+    "updated_at_utc": "2026-11-18T23:44:27.881262+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V101_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T23:44:27.888185+00:00",
+    "updated_at_utc": "2026-11-18T23:56:59.884545+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V101_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-18T23:56:59.893072+00:00",
+    "updated_at_utc": "2026-11-19T00:09:13.990156+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V101_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T00:09:13.997867+00:00",
+    "updated_at_utc": "2026-11-19T00:21:44.195249+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V101_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T00:21:44.203813+00:00",
+    "updated_at_utc": "2026-11-19T00:34:19.701194+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V101_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T00:34:19.709712+00:00",
+    "updated_at_utc": "2026-11-19T00:46:42.786160+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V110_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T00:46:42.793373+00:00",
+    "updated_at_utc": "2026-11-19T00:59:01.469544+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V110_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T00:59:01.477130+00:00",
+    "updated_at_utc": "2026-11-19T01:11:19.055578+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V110_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T01:11:19.063617+00:00",
+    "updated_at_utc": "2026-11-19T01:23:51.193721+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V110_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T01:23:51.200291+00:00",
+    "updated_at_utc": "2026-11-19T01:36:31.981289+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V110_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T01:36:31.989907+00:00",
+    "updated_at_utc": "2026-11-19T01:48:53.245260+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V111_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T01:48:53.253942+00:00",
+    "updated_at_utc": "2026-11-19T02:01:03.306787+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V111_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T02:01:03.315941+00:00",
+    "updated_at_utc": "2026-11-19T02:13:23.222735+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V111_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T02:13:23.231420+00:00",
+    "updated_at_utc": "2026-11-19T02:25:38.737955+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V111_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T02:25:38.746787+00:00",
+    "updated_at_utc": "2026-11-19T02:37:53.862595+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E2_mnv3s_V111_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T02:37:53.872484+00:00",
+    "updated_at_utc": "2026-11-19T02:50:18.670862+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V100_s314": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T02:50:19.114611+00:00",
+    "updated_at_utc": "2026-11-19T03:02:56.554758+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V100_s1618": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T03:02:56.562627+00:00",
+    "updated_at_utc": "2026-11-19T03:15:22.621192+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V100_s2718": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T03:15:22.628726+00:00",
+    "updated_at_utc": "2026-11-19T03:27:47.856536+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V100_s4242": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T03:27:47.865393+00:00",
+    "updated_at_utc": "2026-11-19T03:40:11.427146+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V100_s8086": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T03:40:11.435927+00:00",
+    "updated_at_utc": "2026-11-19T03:52:33.669612+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V101_s314": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T03:52:33.678247+00:00",
+    "updated_at_utc": "2026-11-19T04:04:54.447527+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V101_s1618": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T04:04:54.457479+00:00",
+    "updated_at_utc": "2026-11-19T04:17:09.579336+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V101_s2718": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T04:17:09.586847+00:00",
+    "updated_at_utc": "2026-11-19T04:29:34.664476+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V101_s4242": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T04:29:34.673704+00:00",
+    "updated_at_utc": "2026-11-19T04:41:54.049363+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V101_s8086": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T04:41:54.057871+00:00",
+    "updated_at_utc": "2026-11-19T04:54:10.735366+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V110_s314": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T04:54:10.742759+00:00",
+    "updated_at_utc": "2026-11-19T05:06:27.828363+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V110_s1618": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T05:06:27.838441+00:00",
+    "updated_at_utc": "2026-11-19T05:18:57.087988+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V110_s2718": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T05:18:57.096893+00:00",
+    "updated_at_utc": "2026-11-19T05:31:18.189825+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V110_s4242": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T05:31:18.199170+00:00",
+    "updated_at_utc": "2026-11-19T05:43:41.079728+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V110_s8086": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T05:43:41.088910+00:00",
+    "updated_at_utc": "2026-11-19T05:55:53.286693+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V111_s314": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T05:55:53.295822+00:00",
+    "updated_at_utc": "2026-11-19T06:08:06.744368+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V111_s1618": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T06:08:06.751414+00:00",
+    "updated_at_utc": "2026-11-19T06:20:30.107206+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V111_s2718": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T06:20:30.116201+00:00",
+    "updated_at_utc": "2026-11-19T06:32:42.920234+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V111_s4242": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T06:32:42.928967+00:00",
+    "updated_at_utc": "2026-11-19T06:45:45.143483+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E16_mnv3s_V111_s8086": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T06:45:45.152618+00:00",
+    "updated_at_utc": "2026-11-19T06:58:30.842661+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E3_mnv3s_V000x3_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T06:58:31.089154+00:00",
+    "updated_at_utc": "2026-11-19T07:36:44.960697+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E3_mnv3s_V000x3_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T07:36:44.969051+00:00",
+    "updated_at_utc": "2026-11-19T08:14:41.854888+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E3_mnv3s_V000x3_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T08:14:41.863814+00:00",
+    "updated_at_utc": "2026-11-19T08:52:34.165165+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E3_mnv3s_V000x3_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T08:52:34.174064+00:00",
+    "updated_at_utc": "2026-11-19T09:30:46.533145+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E3_mnv3s_V000x3_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T09:30:46.542398+00:00",
+    "updated_at_utc": "2026-11-19T10:09:07.025171+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E3_mnv3s_V011x3_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T10:09:07.033933+00:00",
+    "updated_at_utc": "2026-11-19T10:47:19.596101+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E3_mnv3s_V011x3_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T10:47:19.604286+00:00",
+    "updated_at_utc": "2026-11-19T11:25:17.288962+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E3_mnv3s_V011x3_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T11:25:17.298452+00:00",
+    "updated_at_utc": "2026-11-19T12:03:08.875096+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E3_mnv3s_V011x3_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T12:03:08.884280+00:00",
+    "updated_at_utc": "2026-11-19T12:41:31.054415+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E3_mnv3s_V011x3_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T12:41:31.065017+00:00",
+    "updated_at_utc": "2026-11-19T13:20:25.645678+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_resnet18_V111_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T13:20:25.862049+00:00",
+    "updated_at_utc": "2026-11-19T13:29:24.852037+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_resnet18_V111_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T13:29:24.858761+00:00",
+    "updated_at_utc": "2026-11-19T13:38:25.566867+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_resnet18_V111_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T13:38:25.575891+00:00",
+    "updated_at_utc": "2026-11-19T13:47:26.703395+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_resnet18_V111_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T13:47:26.712973+00:00",
+    "updated_at_utc": "2026-11-19T13:56:28.933117+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_resnet18_V111_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T13:56:28.942793+00:00",
+    "updated_at_utc": "2026-11-19T14:05:26.093700+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_mobilenet_v2_V111_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T14:05:26.103353+00:00",
+    "updated_at_utc": "2026-11-19T14:18:50.705826+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_mobilenet_v2_V111_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T14:18:50.715429+00:00",
+    "updated_at_utc": "2026-11-19T14:32:10.772334+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_mobilenet_v2_V111_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T14:32:10.782498+00:00",
+    "updated_at_utc": "2026-11-19T14:45:21.859535+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_mobilenet_v2_V111_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T14:45:21.869215+00:00",
+    "updated_at_utc": "2026-11-19T14:58:32.130268+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_mobilenet_v2_V111_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T14:58:32.139685+00:00",
+    "updated_at_utc": "2026-11-19T15:11:56.522063+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_efficientnet_b0_V111_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T15:11:56.531749+00:00",
+    "updated_at_utc": "2026-11-19T15:29:58.366520+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_efficientnet_b0_V111_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T15:29:58.375983+00:00",
+    "updated_at_utc": "2026-11-19T15:48:08.567872+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_efficientnet_b0_V111_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T15:48:08.577598+00:00",
+    "updated_at_utc": "2026-11-19T16:06:22.836665+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_efficientnet_b0_V111_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T16:06:22.846221+00:00",
+    "updated_at_utc": "2026-11-19T16:24:31.793402+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_efficientnet_b0_V111_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T16:24:31.803092+00:00",
+    "updated_at_utc": "2026-11-19T16:42:39.927328+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_shufflenet_v2_x1_0_V111_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T16:42:39.937550+00:00",
+    "updated_at_utc": "2026-11-19T16:57:15.817077+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_shufflenet_v2_x1_0_V111_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T16:57:15.826948+00:00",
+    "updated_at_utc": "2026-11-19T17:11:51.427608+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_shufflenet_v2_x1_0_V111_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T17:11:51.437794+00:00",
+    "updated_at_utc": "2026-11-19T17:26:17.185542+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_shufflenet_v2_x1_0_V111_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T17:26:17.195602+00:00",
+    "updated_at_utc": "2026-11-19T17:40:43.090928+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E4_shufflenet_v2_x1_0_V111_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T17:40:43.100914+00:00",
+    "updated_at_utc": "2026-11-19T17:55:20.076908+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E5_mnv3s_V111_labelshuffle_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-19T17:55:20.410564+00:00",
+    "updated_at_utc": "2026-11-19T17:59:38.705792+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PM_LS_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T06:50:22.672095+00:00",
+    "updated_at_utc": "2026-11-20T07:03:14.770766+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PM_LS_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T07:03:14.778653+00:00",
+    "updated_at_utc": "2026-11-20T07:16:03.763116+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PM_MSF_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T07:16:03.774820+00:00",
+    "updated_at_utc": "2026-11-20T07:29:06.687076+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PM_MSF_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T07:29:06.696062+00:00",
+    "updated_at_utc": "2026-11-20T07:42:11.919597+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PM_CBS_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T07:42:11.928871+00:00",
+    "updated_at_utc": "2026-11-20T07:55:04.247324+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PM_CBS_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T07:55:04.256337+00:00",
+    "updated_at_utc": "2026-11-20T08:08:02.873951+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PM_FULL_s101": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T08:08:02.883011+00:00",
+    "updated_at_utc": "2026-11-20T08:21:04.946653+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "PM_FULL_s202": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T08:21:04.955958+00:00",
+    "updated_at_utc": "2026-11-20T08:34:01.573862+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E9_mnv3s_M001_s42": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.853341+00:00"
+  },
+  "E9_mnv3s_M001_s2026": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.863162+00:00"
+  },
+  "E9_mnv3s_M001_s3407": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.864548+00:00"
+  },
+  "E9_mnv3s_M001_s1337": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.866736+00:00"
+  },
+  "E9_mnv3s_M001_s9001": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.868174+00:00"
+  },
+  "E9_mnv3s_M010_s42": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.869458+00:00"
+  },
+  "E9_mnv3s_M010_s2026": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.870855+00:00"
+  },
+  "E9_mnv3s_M010_s3407": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.872129+00:00"
+  },
+  "E9_mnv3s_M010_s1337": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.873415+00:00"
+  },
+  "E9_mnv3s_M010_s9001": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.874789+00:00"
+  },
+  "E9_mnv3s_M011_s42": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.876112+00:00"
+  },
+  "E9_mnv3s_M011_s2026": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.877405+00:00"
+  },
+  "E9_mnv3s_M011_s3407": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.878833+00:00"
+  },
+  "E9_mnv3s_M011_s1337": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.880150+00:00"
+  },
+  "E9_mnv3s_M011_s9001": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.881469+00:00"
+  },
+  "E9_mnv3s_M100_s42": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.882879+00:00"
+  },
+  "E9_mnv3s_M100_s2026": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.884205+00:00"
+  },
+  "E9_mnv3s_M100_s3407": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.885534+00:00"
+  },
+  "E9_mnv3s_M100_s1337": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.886959+00:00"
+  },
+  "E9_mnv3s_M100_s9001": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.888306+00:00"
+  },
+  "E9_mnv3s_M101_s42": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.889653+00:00"
+  },
+  "E9_mnv3s_M101_s2026": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.891088+00:00"
+  },
+  "E9_mnv3s_M101_s3407": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.892439+00:00"
+  },
+  "E9_mnv3s_M101_s1337": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.893790+00:00"
+  },
+  "E9_mnv3s_M101_s9001": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.895317+00:00"
+  },
+  "E9_mnv3s_M110_s42": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.896673+00:00"
+  },
+  "E9_mnv3s_M110_s2026": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.898046+00:00"
+  },
+  "E9_mnv3s_M110_s3407": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.899485+00:00"
+  },
+  "E9_mnv3s_M110_s1337": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.900849+00:00"
+  },
+  "E9_mnv3s_M110_s9001": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.902235+00:00"
+  },
+  "E9_mnv3s_M111_s42": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.903686+00:00"
+  },
+  "E9_mnv3s_M111_s2026": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.905065+00:00"
+  },
+  "E9_mnv3s_M111_s3407": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.906656+00:00"
+  },
+  "E9_mnv3s_M111_s1337": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.908113+00:00"
+  },
+  "E9_mnv3s_M111_s9001": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-20T08:34:01.909502+00:00"
+  },
+  "E10_mnv3s_R1_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T08:34:02.091484+00:00",
+    "updated_at_utc": "2026-11-20T08:47:00.732635+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R1_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T08:47:00.739376+00:00",
+    "updated_at_utc": "2026-11-20T08:59:57.359231+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R1_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T08:59:57.369204+00:00",
+    "updated_at_utc": "2026-11-20T09:12:50.431070+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R1_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T09:12:50.440967+00:00",
+    "updated_at_utc": "2026-11-20T09:25:52.022884+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R1_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T09:25:52.032863+00:00",
+    "updated_at_utc": "2026-11-20T09:38:47.278698+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R2_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T09:38:47.284607+00:00",
+    "updated_at_utc": "2026-11-20T09:51:54.939990+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R2_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T09:51:54.949906+00:00",
+    "updated_at_utc": "2026-11-20T10:05:05.603509+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R2_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T10:05:05.615838+00:00",
+    "updated_at_utc": "2026-11-20T10:17:48.378998+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R2_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T10:17:48.389298+00:00",
+    "updated_at_utc": "2026-11-20T10:30:38.155757+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R2_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T10:30:38.165613+00:00",
+    "updated_at_utc": "2026-11-20T10:43:24.540744+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R4_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T10:43:24.550480+00:00",
+    "updated_at_utc": "2026-11-20T10:56:10.954500+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R4_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T10:56:10.964545+00:00",
+    "updated_at_utc": "2026-11-20T11:09:01.768742+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R4_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T11:09:01.778233+00:00",
+    "updated_at_utc": "2026-11-20T11:21:49.222319+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R4_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T11:21:49.232497+00:00",
+    "updated_at_utc": "2026-11-20T11:34:31.786568+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R4_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T11:34:31.796815+00:00",
+    "updated_at_utc": "2026-11-20T11:47:17.615960+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R5_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T11:47:17.625977+00:00",
+    "updated_at_utc": "2026-11-20T11:59:58.913367+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R5_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T11:59:58.923275+00:00",
+    "updated_at_utc": "2026-11-20T12:12:45.281556+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R5_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T12:12:45.291785+00:00",
+    "updated_at_utc": "2026-11-20T12:25:33.439619+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R5_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T12:25:33.449510+00:00",
+    "updated_at_utc": "2026-11-20T12:38:20.870449+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E10_mnv3s_R5_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T12:38:20.880527+00:00",
+    "updated_at_utc": "2026-11-20T12:51:02.804063+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V100_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T12:51:02.997325+00:00",
+    "updated_at_utc": "2026-11-20T12:59:55.216491+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V100_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T12:59:55.224175+00:00",
+    "updated_at_utc": "2026-11-20T13:09:01.849544+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V100_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T13:09:01.860270+00:00",
+    "updated_at_utc": "2026-11-20T13:18:03.594330+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V100_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T13:18:03.604968+00:00",
+    "updated_at_utc": "2026-11-20T13:27:00.027733+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V100_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T13:27:00.038391+00:00",
+    "updated_at_utc": "2026-11-20T13:35:56.880735+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V000_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T13:35:56.891593+00:00",
+    "updated_at_utc": "2026-11-20T13:44:50.931818+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V000_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T13:44:50.943057+00:00",
+    "updated_at_utc": "2026-11-20T13:53:44.711501+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V000_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T13:53:44.718742+00:00",
+    "updated_at_utc": "2026-11-20T14:02:37.048086+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V000_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T14:02:37.058844+00:00",
+    "updated_at_utc": "2026-11-20T14:11:25.682769+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V000_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T14:11:25.693260+00:00",
+    "updated_at_utc": "2026-11-20T14:20:27.804933+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V011_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T14:20:27.815870+00:00",
+    "updated_at_utc": "2026-11-20T14:29:17.965290+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V011_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T14:29:17.976211+00:00",
+    "updated_at_utc": "2026-11-20T14:38:09.749830+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V011_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T14:38:09.760570+00:00",
+    "updated_at_utc": "2026-11-20T14:46:56.279109+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V011_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T14:46:56.289968+00:00",
+    "updated_at_utc": "2026-11-20T14:55:54.753917+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_resnet18_V011_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T14:55:54.764987+00:00",
+    "updated_at_utc": "2026-11-20T15:04:56.284949+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V100_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T15:04:56.295674+00:00",
+    "updated_at_utc": "2026-11-20T15:18:20.850719+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V100_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T15:18:20.861773+00:00",
+    "updated_at_utc": "2026-11-20T15:31:40.218576+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V100_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T15:31:40.229605+00:00",
+    "updated_at_utc": "2026-11-20T15:45:02.790695+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V100_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T15:45:02.801391+00:00",
+    "updated_at_utc": "2026-11-20T15:58:27.643831+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V100_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T15:58:27.654572+00:00",
+    "updated_at_utc": "2026-11-20T16:11:51.107515+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V000_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T16:11:51.118085+00:00",
+    "updated_at_utc": "2026-11-20T16:25:09.242280+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V000_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T16:25:09.253017+00:00",
+    "updated_at_utc": "2026-11-20T16:38:26.359565+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V000_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T16:38:26.370574+00:00",
+    "updated_at_utc": "2026-11-20T16:51:57.316675+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V000_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T16:51:57.323472+00:00",
+    "updated_at_utc": "2026-11-20T17:05:24.909499+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V000_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T17:05:24.921174+00:00",
+    "updated_at_utc": "2026-11-20T17:18:56.455374+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V011_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T17:18:56.466468+00:00",
+    "updated_at_utc": "2026-11-20T17:32:18.230025+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V011_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T17:32:18.240964+00:00",
+    "updated_at_utc": "2026-11-20T17:45:41.436920+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V011_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T17:45:41.447951+00:00",
+    "updated_at_utc": "2026-11-20T17:59:10.775367+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V011_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T17:59:10.786504+00:00",
+    "updated_at_utc": "2026-11-20T18:12:38.431652+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E11_mobilenet_v2_V011_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T18:12:38.442419+00:00",
+    "updated_at_utc": "2026-11-20T18:26:00.354078+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res96_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T18:26:00.543544+00:00",
+    "updated_at_utc": "2026-11-20T18:37:54.019157+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res96_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T18:37:54.026746+00:00",
+    "updated_at_utc": "2026-11-20T18:49:44.814937+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res96_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T18:49:44.821641+00:00",
+    "updated_at_utc": "2026-11-20T19:01:38.478509+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res96_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T19:01:38.488739+00:00",
+    "updated_at_utc": "2026-11-20T19:13:33.019384+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res96_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T19:13:33.029293+00:00",
+    "updated_at_utc": "2026-11-20T19:25:14.204677+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res160_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T19:25:14.214907+00:00",
+    "updated_at_utc": "2026-11-20T19:39:44.660982+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res160_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T19:39:44.671214+00:00",
+    "updated_at_utc": "2026-11-20T19:53:53.882829+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res160_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T19:53:53.893319+00:00",
+    "updated_at_utc": "2026-11-20T20:08:18.451428+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res160_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T20:08:18.461631+00:00",
+    "updated_at_utc": "2026-11-20T20:22:45.900026+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res160_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T20:22:45.910102+00:00",
+    "updated_at_utc": "2026-11-20T20:37:20.196252+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res224_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T20:37:20.206314+00:00",
+    "updated_at_utc": "2026-11-20T20:54:05.934237+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res224_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T20:54:05.944594+00:00",
+    "updated_at_utc": "2026-11-20T21:10:43.139253+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res224_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T21:10:43.150277+00:00",
+    "updated_at_utc": "2026-11-20T21:27:18.425862+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res224_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T21:27:18.436157+00:00",
+    "updated_at_utc": "2026-11-20T21:44:01.093161+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E12_mnv3s_V111_res224_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-20T21:44:01.103916+00:00",
+    "updated_at_utc": "2026-11-20T22:00:38.921155+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_mnv3s_V100_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T16:54:02.601814+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.223116+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_mnv3s_V100_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T16:56:08.457136+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.233594+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_mnv3s_V100_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T16:58:14.144795+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.243766+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_mnv3s_V100_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:00:20.001476+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.259300+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_mnv3s_V100_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:04:06.742130+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.269405+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_mnv3s_V111_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:04:34.621529+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.279381+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_mnv3s_V111_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:06:36.576297+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.289432+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_mnv3s_V111_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:08:37.896555+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.299417+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_mnv3s_V111_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:10:40.429224+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.309590+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_mnv3s_V111_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:14:10.141169+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.319898+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_mnv3s_FULL_s42": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-23T17:34:18.322358+00:00"
+  },
+  "E13_btsc_mnv3s_FULL_s2026": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-23T17:34:18.324620+00:00"
+  },
+  "E13_btsc_mnv3s_FULL_s3407": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-23T17:34:18.326868+00:00"
+  },
+  "E13_btsc_mnv3s_FULL_s1337": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-23T17:34:18.329108+00:00"
+  },
+  "E13_btsc_mnv3s_FULL_s9001": {
+    "status": "SKIPPED_BY_GATE",
+    "attempts": 0,
+    "last_error": "G4 did not pass.",
+    "updated_at_utc": "2026-11-23T17:34:18.331289+00:00"
+  },
+  "E13_btsc_resnet18_V111_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:14:54.501040+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.371390+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_resnet18_V111_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:16:39.283166+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.411051+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_resnet18_V111_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:18:21.044569+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.449780+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_resnet18_V111_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:19:57.926674+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.489566+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_resnet18_V111_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:21:35.364157+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.529037+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_shufflenet_v2_x1_0_V111_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:24:14.277198+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.538698+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_shufflenet_v2_x1_0_V111_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:25:46.159216+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.548302+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_shufflenet_v2_x1_0_V111_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:27:59.723912+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.558126+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_shufflenet_v2_x1_0_V111_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:30:13.400588+00:00",
+    "updated_at_utc": "2026-11-23T17:34:18.568331+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E13_btsc_shufflenet_v2_x1_0_V111_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T17:34:18.573359+00:00",
+    "updated_at_utc": "2026-11-23T17:34:57.128799+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E14_mnv3s_G0.5_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T18:03:09.459266+00:00",
+    "updated_at_utc": "2026-11-23T20:32:20.717894+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E14_mnv3s_G0.5_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T18:13:11.606540+00:00",
+    "updated_at_utc": "2026-11-23T20:32:20.727733+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E14_mnv3s_G0.5_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T18:23:08.429206+00:00",
+    "updated_at_utc": "2026-11-23T20:32:20.743888+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E14_mnv3s_G1.5_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T18:42:57.124219+00:00",
+    "updated_at_utc": "2026-11-23T20:32:20.753261+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E14_mnv3s_G1.5_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T18:52:40.701689+00:00",
+    "updated_at_utc": "2026-11-23T20:32:20.763336+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E14_mnv3s_G1.5_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T19:12:46.656604+00:00",
+    "updated_at_utc": "2026-11-23T20:32:20.772702+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E14_mnv3s_B0.5_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T19:22:48.321933+00:00",
+    "updated_at_utc": "2026-11-23T20:32:20.782177+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E14_mnv3s_B0.5_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T19:32:32.467491+00:00",
+    "updated_at_utc": "2026-11-23T20:32:20.791626+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E14_mnv3s_B0.5_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T19:52:33.682623+00:00",
+    "updated_at_utc": "2026-11-23T20:32:20.801133+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E14_mnv3s_B1.5_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T20:02:19.327443+00:00",
+    "updated_at_utc": "2026-11-23T20:32:20.810618+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E14_mnv3s_B1.5_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T20:12:18.567936+00:00",
+    "updated_at_utc": "2026-11-23T20:32:20.820009+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E14_mnv3s_B1.5_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T20:32:20.824530+00:00",
+    "updated_at_utc": "2026-11-23T20:33:22.542613+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E15_mnv3s_T0_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T20:33:22.722164+00:00",
+    "updated_at_utc": "2026-11-23T21:13:06.691175+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E15_mnv3s_T0_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T20:43:15.751304+00:00",
+    "updated_at_utc": "2026-11-23T21:13:06.701523+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E15_mnv3s_T0_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T20:53:09.262341+00:00",
+    "updated_at_utc": "2026-11-23T21:13:06.714655+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E15_mnv3s_T2_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T20:54:09.438206+00:00",
+    "updated_at_utc": "2026-11-23T21:13:06.725095+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E15_mnv3s_T2_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:03:06.521287+00:00",
+    "updated_at_utc": "2026-11-23T21:13:06.735152+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E15_mnv3s_T2_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:13:06.739677+00:00",
+    "updated_at_utc": "2026-11-23T21:14:43.562786+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_mnv3s_V100_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:14:43.743478+00:00",
+    "updated_at_utc": "2026-11-23T21:34:17.011078+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_mnv3s_V100_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:16:38.737067+00:00",
+    "updated_at_utc": "2026-11-23T21:34:17.021336+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_mnv3s_V100_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:18:34.322224+00:00",
+    "updated_at_utc": "2026-11-23T21:34:17.043785+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_mnv3s_V100_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:20:32.993697+00:00",
+    "updated_at_utc": "2026-11-23T21:34:17.054591+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_mnv3s_V100_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:22:31.247978+00:00",
+    "updated_at_utc": "2026-11-23T21:34:17.064798+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_mnv3s_V111_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:24:28.760369+00:00",
+    "updated_at_utc": "2026-11-23T21:34:17.075917+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_mnv3s_V111_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:26:26.803604+00:00",
+    "updated_at_utc": "2026-11-23T21:34:17.087641+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_mnv3s_V111_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:28:25.589312+00:00",
+    "updated_at_utc": "2026-11-23T21:34:17.098171+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_mnv3s_V111_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:30:23.303220+00:00",
+    "updated_at_utc": "2026-11-23T21:34:17.108521+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_mnv3s_V111_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:32:19.930604+00:00",
+    "updated_at_utc": "2026-11-23T21:34:17.118867+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_resnet18_V111_s42": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:34:17.123850+00:00",
+    "updated_at_utc": "2026-11-23T21:35:55.689808+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_resnet18_V111_s2026": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:35:55.695827+00:00",
+    "updated_at_utc": "2026-11-23T21:37:33.829980+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_resnet18_V111_s3407": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:37:33.841784+00:00",
+    "updated_at_utc": "2026-11-23T21:39:09.856619+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_resnet18_V111_s1337": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:39:09.868655+00:00",
+    "updated_at_utc": "2026-11-23T21:40:47.029732+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  },
+  "E17_tsrd_resnet18_V111_s9001": {
+    "status": "SUCCEEDED",
+    "attempts": 1,
+    "started_at_utc": "2026-11-23T21:40:47.041631+00:00",
+    "updated_at_utc": "2026-11-23T21:42:23.427577+00:00",
+    "last_exit_code": 0,
+    "last_error": ""
+  }
+}

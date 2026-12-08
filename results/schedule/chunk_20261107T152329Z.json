@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-07T15:23:29.649753+00:00",
+  "action": "eval",
+  "run_id": "V011_s42",
+  "exit_code": 0,
+  "success": true,
+  "next_action": "CONTINUE",
+  "summary": {
+    "train_completed": 12,
+    "train_total": 24,
+    "eval_both_views_completed": 12,
+    "eval_total": 24,
+    "train_counts": {
+      "SUCCEEDED": 12,
+      "READY": 12
+    },
+    "eval_counts": {
+      "EVAL_SUCCEEDED": 12,
+      "PENDING": 12
+    },
+    "ready": 12,
+    "interrupted": 0,
+    "failed": 0,
+    "blocked": 0
+  }
+}

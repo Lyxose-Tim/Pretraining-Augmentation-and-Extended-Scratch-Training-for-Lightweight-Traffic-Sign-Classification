@@ -1,0 +1,8 @@
+{
+  "stage": "P1_COMPLETE",
+  "status": "PASS",
+  "pid": 30377,
+  "updated_at_utc": "2026-11-23T17:46:18.739013+00:00",
+  "validation": "results_v2/p1_completion_validation.json",
+  "report": "results_v2/reports/P1_report.md"
+}

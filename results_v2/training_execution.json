@@ -1,0 +1,25 @@
+{
+  "status": "P0_TRAINING_COMPLETE",
+  "stage": "READY_FOR_S8.1",
+  "pid": 48288,
+  "started_at_utc": "2026-11-18T15:04:05.854021+00:00",
+  "updated_at_utc": "2026-11-19T17:59:38.740967+00:00",
+  "scope": "S3.1 through S7.1, including G2/G3 and S18.1 only if G3 triggers; ends before S8.1",
+  "protocol_sha256": "737358a52ae997c2a7a1231369109f6426dfa0b36bdf9b580f693d0351a86341",
+  "command": [
+    "/opt/conda/bin/python",
+    "-B",
+    "-m",
+    "v2.matrix",
+    "--matrix",
+    "docs/exp_plan/02_run_matrix.csv",
+    "--step",
+    "S7.1",
+    "--max-minutes",
+    "600.0"
+  ],
+  "child_pid": null,
+  "last_returncode": 0,
+  "finished_at_utc": "2026-11-19T17:59:38.870571+00:00",
+  "next_action": "Review recorded gates and begin S8.1 test evaluation under existing guards."
+}

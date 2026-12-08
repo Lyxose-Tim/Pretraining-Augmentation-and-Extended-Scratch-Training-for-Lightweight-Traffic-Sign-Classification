@@ -1,0 +1,14 @@
+{
+  "batch_id": "batch_20261107T083919",
+  "phase": "1",
+  "started_at": "2026-11-07T08:43:39.844121",
+  "selected": "all pending AB-1",
+  "status": "BLOCKED_PROTECTED_ASSET",
+  "reason": "8 exact train/test SHA256 overlaps; formal continuation paused",
+  "protected_runs": [
+    "V000_s42",
+    "V100_s42",
+    "V111_s42"
+  ],
+  "new_training_started": false
+}

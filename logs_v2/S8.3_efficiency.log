@@ -1,0 +1,5 @@
+MEASURED mobilenet_v3_small M000 128
+MEASURED resnet18 M000 128
+MEASURED mobilenet_v2 M000 128
+MEASURED efficientnet_b0 M000 128
+MEASURED shufflenet_v2_x1_0 M000 128

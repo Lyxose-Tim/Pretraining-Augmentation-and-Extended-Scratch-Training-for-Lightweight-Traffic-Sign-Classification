@@ -1,0 +1,46 @@
+[2026-11-10T01:57:23.296826+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'MB1_cnn_OFF', '--seed', '3407', '--model', 'cnn', '--config', '/root/experiments/traffic_signs/results/schedule/config_T4.1_MB1_cnn_OFF_s3407.yaml']
+running MB1_cnn_OFF 3407
+[2026-11-10T02:00:22.809805+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/scripts/evaluate_legacy.py', '--allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json', '--variants', 'MB1_cnn_OFF', '--seeds', '3407', '--model', 'cnn', '--config', '/root/experiments/traffic_signs/results/schedule/eval_config_T4.1_MB1_cnn_OFF_s3407.yaml']
+{
+  "output": "/root/experiments/traffic_signs/results/aggregate/test_results_extended.csv",
+  "runs": [
+    {
+      "run_id": "MB1_cnn_OFF_s3407",
+      "variant": "MB1_cnn_OFF",
+      "seed": 3407,
+      "checkpoint_hash": "65c1d0e8e5b3493d991dc4fc6f6aa405afee3c173c4688022da0d257ae4dfe18",
+      "code_fingerprint": "118d9ba7b38ffc67db3959f301ec7053b120eb18d2867b1d3eae42ce1de4892a",
+      "prediction_file": "/root/experiments/traffic_signs/results/aggregate/predictions/MB1_cnn_OFF_s3407.jsonl",
+      "dataset_views": {
+        "test_official_full": {
+          "accuracy": 0.4218527315914489,
+          "macro_f1": 0.2808366775003028,
+          "class14_recall": 0.7148148148148148,
+          "class14_f1": 0.8126315789473684,
+          "class14_support": 270,
+          "n": 12630
+        },
+        "test_nonoverlap_sensitivity": {
+          "accuracy": 0.42204088100142606,
+          "macro_f1": 0.2811401977494649,
+          "class14_recall": 0.732824427480916,
+          "class14_f1": 0.8240343347639485,
+          "class14_support": 262,
+          "n": 12622
+        }
+      },
+      "excluded_test_sample_ids": [
+        "00666",
+        "02291",
+        "03546",
+        "03594",
+        "04548",
+        "09384",
+        "09575",
+        "11906"
+      ],
+      "excluded_count": 8,
+      "elapsed_seconds": 4.18879508972168
+    }
+  ]
+}

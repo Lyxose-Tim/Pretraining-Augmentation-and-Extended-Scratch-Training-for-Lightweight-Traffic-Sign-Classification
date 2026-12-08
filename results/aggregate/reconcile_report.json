@@ -1,0 +1,10 @@
+{
+  "allowlist": "results/overlap_allowlist.json",
+  "allowlist_sha256": "07135cfee38cd472d60282391146e2380154bb7f8ed14485812168c55f95143d",
+  "status": "PASS_WITH_DISCLOSED_OVERLAP",
+  "unlocked_tasks": 21,
+  "protected_legacy_train_succeeded": 3,
+  "legacy_eval_pending": 3,
+  "new_training_completed": 0,
+  "background_status": "NOT_RUNNING_PLATFORM_REAPED"
+}

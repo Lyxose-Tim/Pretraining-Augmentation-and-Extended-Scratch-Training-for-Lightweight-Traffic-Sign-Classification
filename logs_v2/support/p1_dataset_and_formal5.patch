@@ -1,0 +1,25 @@
+--- a/v2/stats.py
++++ b/v2/stats.py
+@@ -115,7 +115,7 @@
+     for name,family,claim,weights,metric in specs:
+         seeds=FORMAL_SEEDS+EXTRA_SEEDS if expand and name in ('H3','H4','H5','H6','H7') else FORMAL_SEEDS
+         row={k:'' for k in columns('3.7')};row.update(contrast_id=name,family=family,is_primary=int(family=='primary'),claim=claim,
+-             definition=' + '.join(str(coef)+'*'+arm for arm,coef in weights.items()),metric=metric,dataset='btsc' if family=='btsc' else 'gtsrb',view='official_full')
++             definition=' + '.join(str(coef)+'*'+arm for arm,coef in weights.items()),metric=metric,dataset='btsc' if family=='btsc' or any(arm.startswith('E13_') for arm in weights) else 'gtsrb',view='official_full')
+         if not weights:
+             row['definition']='F11: M000 selected; comparison is an alias; no inferential test.';rows.append(row);continue
+         missing=[rid_for(arm,seed) for arm in weights for seed in seeds if rid_for(arm,seed) not in index or (metric=='mF1_out' and rid_for(arm,seed) not in robust)]
+--- a/v2/figures.py
++++ b/v2/figures.py
+@@ -160,6 +160,11 @@
+ 
+ def p1():
+     s=summary();contrasts=frame('contrasts.csv');eff=frame('efficiency.csv')
++    # F04: all P1 references use the five formal seeds, even when G3 expanded E2.
++    formal=frame('summary_formal5.csv').query("view == 'official_full'")
++    if len(formal)!=8 or not (formal['n_seeds']==5).all() or set(formal['arm_id'])!=set(s.loc[s['exp_id']=='E2','arm_id']):
++        raise RuntimeError('P1 requires all eight E2 references from five formal seeds.')
++    s=pd.concat([s[s['exp_id']!='E2'],formal],ignore_index=True)
+     decision=read_json(ROOT/'results_v2/pilot/module_pilot.json') if (ROOT/'results_v2/pilot/module_pilot.json').exists() else {'passed':False}
+     if decision['passed']:
+         modules=s[(s['exp_id']=='E9')|(s['arm_id']=='E2_mnv3s_V111')].copy()

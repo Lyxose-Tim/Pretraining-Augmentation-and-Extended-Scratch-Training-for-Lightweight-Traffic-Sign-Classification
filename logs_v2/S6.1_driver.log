@@ -1,0 +1,23 @@
+
+[2026-11-19T13:20:25.784305+00:00] /opt/conda/bin/python -B -m v2.matrix --matrix docs/exp_plan/02_run_matrix.csv --step S6.1 --max-minutes 600.0
+RUN E4_resnet18_V111_s42
+RUN E4_resnet18_V111_s2026
+RUN E4_resnet18_V111_s3407
+RUN E4_resnet18_V111_s1337
+RUN E4_resnet18_V111_s9001
+RUN E4_mobilenet_v2_V111_s42
+RUN E4_mobilenet_v2_V111_s2026
+RUN E4_mobilenet_v2_V111_s3407
+RUN E4_mobilenet_v2_V111_s1337
+RUN E4_mobilenet_v2_V111_s9001
+RUN E4_efficientnet_b0_V111_s42
+RUN E4_efficientnet_b0_V111_s2026
+RUN E4_efficientnet_b0_V111_s3407
+RUN E4_efficientnet_b0_V111_s1337
+RUN E4_efficientnet_b0_V111_s9001
+RUN E4_shufflenet_v2_x1_0_V111_s42
+RUN E4_shufflenet_v2_x1_0_V111_s2026
+RUN E4_shufflenet_v2_x1_0_V111_s3407
+RUN E4_shufflenet_v2_x1_0_V111_s1337
+RUN E4_shufflenet_v2_x1_0_V111_s9001
+STEP_COMPLETE S6.1

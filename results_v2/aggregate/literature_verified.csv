@@ -1,0 +1,5 @@
+method,year,gtsrb_accuracy,input_size,params_million,identifier,source_file,location,comparison,source_sha256
+Lightweight CNN,2023,0.9841,100x100,2.61,10.3390/electronics12081802,lightweight2023_pdf.pdf,pp. 10–11,reported; different protocol,c80bc9621c57945e2f1f3e93bfc5e27dbafbf25072ab1e1e2dc14a6d2d09ab7e
+Local Vision Transformer,2023,0.9966,,,arXiv:2311.06651,localvit2023.html,Abstract,reported; different protocol,6a4365fb01b01bed4ec12544a6cb53e0867d37a39148c947d37a5c93ba842b8f
+ConvNeSe,2024,0.9985,,,10.1016/j.heliyon.2024.e26182,heliyon2024.xml,"Section 4, comparison table",reported; different protocol,249abfb138a4d4ae99a2874e24b326f1c108bfe6468cdb7c445604bc6f11072e
+MobileNetV3_CA_Pruned,2025,0.9737,,9.871,10.3390/fi17110489,coordinate2025_pdf.pdf,"Table 2, p. 9",reported; different protocol,30674b8947f317bd6ca8c39f9f8e9576acb7ea279ef197e84d5df61ccb753351

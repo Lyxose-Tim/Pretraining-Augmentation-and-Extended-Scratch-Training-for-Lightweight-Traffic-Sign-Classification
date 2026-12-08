@@ -1,0 +1,4 @@
+model,variant,seed,remaining_epochs,median_epoch_seconds,conservative_epoch_seconds,estimated_remaining_seconds,estimate_source,sample_epochs
+mobilenet_v3_small,V000,42,5,25.685091853141785,26.016412496566772,280.08206248283386,metrics.jsonl complete epoch elapsed deltas; P90 plus 30s buffer,10
+mobilenet_v3_small,V100,42,7,25.882651567459106,26.168901205062866,393.18230843544006,metrics.jsonl complete epoch elapsed deltas; P90 plus 30s buffer,8
+mobilenet_v3_small,V111,42,3,25.897945761680603,26.131126880645752,168.39338064193726,metrics.jsonl complete epoch elapsed deltas; P90 plus 30s buffer,12

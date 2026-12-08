@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-11-07T09:36:23.877368+00:00",
+  "runs": {
+    "V000_s42": {
+      "best.pt": "8f51e97f4dd6f4db1cdfa08c8ddd7d6f6f58614655efee6cf3c0078b553c94f2",
+      "last.pt": "5ba76b772b09f63d83c5856768a94e0aafe550ea47172cac50872d6925201216"
+    },
+    "V100_s42": {
+      "best.pt": "476548bc7e96abc40f1d3c6d6a01ee507a2884511470109377e7475074afb1b1",
+      "last.pt": "2d44a43a9a9d71537635cbf01fb26431f2c8e6df9ad3dbeae75cd1e705f77e42"
+    },
+    "V111_s42": {
+      "best.pt": "6d8a756281b6013f5305400713118761c75d797b913c8962112239e112d5abf9",
+      "last.pt": "2cd1e67edb241e05ca571f9bdfd0b6f5fc831310ba7eac3c11d41cc2ba0bb150"
+    }
+  }
+}

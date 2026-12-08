@@ -1,0 +1,3 @@
+MEASURED mobilenet_v3_small M000 96
+MEASURED mobilenet_v3_small M000 160
+MEASURED mobilenet_v3_small M000 224

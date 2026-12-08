@@ -1,0 +1,10 @@
+# 未完成配置
+
+- E9_mnv3s_M001: missing completed/evaluated seeds E9_mnv3s_M001_s42,E9_mnv3s_M001_s2026,E9_mnv3s_M001_s3407,E9_mnv3s_M001_s1337,E9_mnv3s_M001_s9001
+- E9_mnv3s_M010: missing completed/evaluated seeds E9_mnv3s_M010_s42,E9_mnv3s_M010_s2026,E9_mnv3s_M010_s3407,E9_mnv3s_M010_s1337,E9_mnv3s_M010_s9001
+- E9_mnv3s_M011: missing completed/evaluated seeds E9_mnv3s_M011_s42,E9_mnv3s_M011_s2026,E9_mnv3s_M011_s3407,E9_mnv3s_M011_s1337,E9_mnv3s_M011_s9001
+- E9_mnv3s_M100: missing completed/evaluated seeds E9_mnv3s_M100_s42,E9_mnv3s_M100_s2026,E9_mnv3s_M100_s3407,E9_mnv3s_M100_s1337,E9_mnv3s_M100_s9001
+- E9_mnv3s_M101: missing completed/evaluated seeds E9_mnv3s_M101_s42,E9_mnv3s_M101_s2026,E9_mnv3s_M101_s3407,E9_mnv3s_M101_s1337,E9_mnv3s_M101_s9001
+- E9_mnv3s_M110: missing completed/evaluated seeds E9_mnv3s_M110_s42,E9_mnv3s_M110_s2026,E9_mnv3s_M110_s3407,E9_mnv3s_M110_s1337,E9_mnv3s_M110_s9001
+- E9_mnv3s_M111: missing completed/evaluated seeds E9_mnv3s_M111_s42,E9_mnv3s_M111_s2026,E9_mnv3s_M111_s3407,E9_mnv3s_M111_s1337,E9_mnv3s_M111_s9001
+- E13_btsc_mnv3s_FULL: missing completed/evaluated seeds E13_btsc_mnv3s_FULL_s42,E13_btsc_mnv3s_FULL_s2026,E13_btsc_mnv3s_FULL_s3407,E13_btsc_mnv3s_FULL_s1337,E13_btsc_mnv3s_FULL_s9001

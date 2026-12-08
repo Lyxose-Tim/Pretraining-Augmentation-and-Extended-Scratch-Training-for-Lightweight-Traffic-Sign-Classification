@@ -1,0 +1,4883 @@
+{
+  "schema_version": 2,
+  "created_at_utc": "2026-11-08T15:59:21.771803+00:00",
+  "protocol_id": "gtsrb_phase34_v1",
+  "tasks": [
+    {
+      "task_id": "T3.1_R1_s42",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R1",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "rotation_enabled": true,
+        "translate_enabled": false,
+        "brightness_enabled": false,
+        "contrast_enabled": false
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-08T16:13:48.460439+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-08T16:13:58.248932+00:00"
+    },
+    {
+      "task_id": "T3.1_R1_s2026",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R1",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "rotation_enabled": true,
+        "translate_enabled": false,
+        "brightness_enabled": false,
+        "contrast_enabled": false
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-08T16:28:00.995200+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-08T16:28:10.797826+00:00"
+    },
+    {
+      "task_id": "T3.1_R1_s3407",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R1",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "rotation_enabled": true,
+        "translate_enabled": false,
+        "brightness_enabled": false,
+        "contrast_enabled": false
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-08T16:34:12.779426+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-08T16:34:22.795703+00:00"
+    },
+    {
+      "task_id": "T3.1_R2_s42",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "rotation_enabled": false,
+        "translate_enabled": true,
+        "brightness_enabled": false,
+        "contrast_enabled": false
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-09T08:12:12.315558+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T08:12:21.991158+00:00"
+    },
+    {
+      "task_id": "T3.1_R2_s2026",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "rotation_enabled": false,
+        "translate_enabled": true,
+        "brightness_enabled": false,
+        "contrast_enabled": false
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-09T08:19:11.803622+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T08:19:22.008284+00:00"
+    },
+    {
+      "task_id": "T3.1_R2_s3407",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "rotation_enabled": false,
+        "translate_enabled": true,
+        "brightness_enabled": false,
+        "contrast_enabled": false
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-09T10:49:09.096022+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T10:49:18.692217+00:00"
+    },
+    {
+      "task_id": "T3.1_R4_s42",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R4",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "rotation_enabled": false,
+        "translate_enabled": false,
+        "brightness_enabled": true,
+        "contrast_enabled": false
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 3,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-09T12:17:46.221608+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T12:17:56.057151+00:00"
+    },
+    {
+      "task_id": "T3.1_R4_s2026",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R4",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "rotation_enabled": false,
+        "translate_enabled": false,
+        "brightness_enabled": true,
+        "contrast_enabled": false
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-09T12:23:39.369272+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T12:23:48.948603+00:00"
+    },
+    {
+      "task_id": "T3.1_R4_s3407",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R4",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "rotation_enabled": false,
+        "translate_enabled": false,
+        "brightness_enabled": true,
+        "contrast_enabled": false
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-09T12:48:12.174675+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T12:48:21.934258+00:00"
+    },
+    {
+      "task_id": "T3.1_R5_s42",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R5",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "rotation_enabled": false,
+        "translate_enabled": false,
+        "brightness_enabled": false,
+        "contrast_enabled": true
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-09T14:06:56.938976+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T14:07:06.483318+00:00"
+    },
+    {
+      "task_id": "T3.1_R5_s2026",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R5",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "rotation_enabled": false,
+        "translate_enabled": false,
+        "brightness_enabled": false,
+        "contrast_enabled": true
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-09T14:13:48.171369+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T14:13:57.886465+00:00"
+    },
+    {
+      "task_id": "T3.1_R5_s3407",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R5",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "rotation_enabled": false,
+        "translate_enabled": false,
+        "brightness_enabled": false,
+        "contrast_enabled": true
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-09T14:45:34.877965+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T14:45:44.797051+00:00"
+    },
+    {
+      "task_id": "T3.2_T0_s42",
+      "phase": "3",
+      "kind": "train",
+      "variant": "T0",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": true,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-09T14:52:29.239378+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T14:52:38.919054+00:00"
+    },
+    {
+      "task_id": "T3.2_T0_s2026",
+      "phase": "3",
+      "kind": "train",
+      "variant": "T0",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": true,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-09T15:06:23.340183+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T15:06:32.946651+00:00"
+    },
+    {
+      "task_id": "T3.2_T0_s3407",
+      "phase": "3",
+      "kind": "train",
+      "variant": "T0",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": true,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-09T15:15:18.810176+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T15:15:28.322096+00:00"
+    },
+    {
+      "task_id": "T3.2_T2_s42",
+      "phase": "3",
+      "kind": "train",
+      "variant": "T2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": true,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-09T15:20:25.830689+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T15:20:35.657032+00:00"
+    },
+    {
+      "task_id": "T3.2_T2_s2026",
+      "phase": "3",
+      "kind": "train",
+      "variant": "T2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": true,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-09T15:33:30.011623+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T15:33:39.695374+00:00"
+    },
+    {
+      "task_id": "T3.2_T2_s3407",
+      "phase": "3",
+      "kind": "train",
+      "variant": "T2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": true,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-09T15:40:54.932286+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T15:41:05.203170+00:00"
+    },
+    {
+      "task_id": "T3.3_R8_s42",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R8",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "blur": true,
+        "blur_kernel": 5,
+        "blur_sigma": [
+          0.1,
+          1.0
+        ],
+        "blur_probability": 0.5
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-09T15:45:22.146231+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T15:45:31.854413+00:00"
+    },
+    {
+      "task_id": "T3.3_R8_s2026",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R8",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "blur": true,
+        "blur_kernel": 5,
+        "blur_sigma": [
+          0.1,
+          1.0
+        ],
+        "blur_probability": 0.5
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-09T15:54:11.890788+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T15:54:21.741308+00:00"
+    },
+    {
+      "task_id": "T3.3_R8_s3407",
+      "phase": "3",
+      "kind": "train",
+      "variant": "R8",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ],
+        "blur": true,
+        "blur_kernel": 5,
+        "blur_sigma": [
+          0.1,
+          1.0
+        ],
+        "blur_probability": 0.5
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-09T15:58:51.487588+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T15:59:00.936010+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_cnn_OFF_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_cnn_OFF",
+      "model": "cnn",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": false,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 3,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-09T16:31:43.370742+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-09T16:31:52.640401+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_cnn_OFF_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_cnn_OFF",
+      "model": "cnn",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": false,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T01:56:47.151296+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T01:56:56.816816+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_cnn_OFF_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_cnn_OFF",
+      "model": "cnn",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": false,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T02:00:22.798259+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T02:00:32.602982+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_cnn_AB_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_cnn_AB",
+      "model": "cnn",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": false,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-10T02:04:45.362551+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T02:04:54.499949+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_cnn_AB_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_cnn_AB",
+      "model": "cnn",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": false,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T02:10:03.166394+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T02:10:13.031175+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_cnn_AB_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_cnn_AB",
+      "model": "cnn",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": false,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T02:17:12.459525+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T02:17:21.849125+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_resnet18_OFF_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_resnet18_OFF",
+      "model": "resnet18",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-10T02:22:12.738307+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T02:22:22.574705+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_resnet18_OFF_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_resnet18_OFF",
+      "model": "resnet18",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T02:26:42.750556+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T02:26:52.794449+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_resnet18_OFF_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_resnet18_OFF",
+      "model": "resnet18",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T02:33:03.629726+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T02:33:13.651504+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_resnet18_AB_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_resnet18_AB",
+      "model": "resnet18",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-10T02:36:43.766260+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T02:36:53.099779+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_resnet18_AB_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_resnet18_AB",
+      "model": "resnet18",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T02:46:33.713254+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T02:46:43.184171+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_resnet18_AB_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_resnet18_AB",
+      "model": "resnet18",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T02:50:10.534733+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T02:50:19.990888+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_mobilenet_v2_OFF_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_mobilenet_v2_OFF",
+      "model": "mobilenet_v2",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-10T02:53:37.682021+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T02:53:47.311975+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_mobilenet_v2_OFF_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_mobilenet_v2_OFF",
+      "model": "mobilenet_v2",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T03:02:25.415433+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T03:02:35.250562+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_mobilenet_v2_OFF_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_mobilenet_v2_OFF",
+      "model": "mobilenet_v2",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T03:18:17.231956+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T03:18:26.950369+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_mobilenet_v2_AB_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_mobilenet_v2_AB",
+      "model": "mobilenet_v2",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-10T03:24:29.122571+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T03:24:38.728615+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_mobilenet_v2_AB_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_mobilenet_v2_AB",
+      "model": "mobilenet_v2",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T03:37:19.535345+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T03:37:29.073546+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_mobilenet_v2_AB_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_mobilenet_v2_AB",
+      "model": "mobilenet_v2",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T03:44:06.935402+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T03:44:16.653565+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_efficientnet_b0_OFF_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_efficientnet_b0_OFF",
+      "model": "efficientnet_b0",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-10T04:25:53.187269+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T04:26:03.137080+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_efficientnet_b0_OFF_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_efficientnet_b0_OFF",
+      "model": "efficientnet_b0",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T05:04:53.131934+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T05:05:02.861945+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_efficientnet_b0_OFF_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_efficientnet_b0_OFF",
+      "model": "efficientnet_b0",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": false,
+        "photometric": false,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T05:15:24.438178+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T05:15:34.317118+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_efficientnet_b0_AB_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_efficientnet_b0_AB",
+      "model": "efficientnet_b0",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-10T05:48:16.674951+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T05:48:26.592684+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_efficientnet_b0_AB_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_efficientnet_b0_AB",
+      "model": "efficientnet_b0",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T05:58:09.393439+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T05:58:19.538635+00:00"
+    },
+    {
+      "task_id": "T4.1_MB1_efficientnet_b0_AB_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "MB1_efficientnet_b0_AB",
+      "model": "efficientnet_b0",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T06:15:29.740819+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T06:15:40.145168+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_LR0_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_LR0",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-10T06:21:31.222745+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T06:21:40.964028+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_LR0_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_LR0",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T06:28:03.175149+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T06:28:13.211836+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_LR0_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_LR0",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T06:33:41.508903+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T06:33:51.381694+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_LR1_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_LR1",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-10T06:39:31.418113+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T06:39:41.102876+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_LR1_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_LR1",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T06:55:06.827091+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T06:55:16.575231+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_LR1_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_LR1",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T07:03:07.959958+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T07:03:17.776693+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_LR2_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_LR2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-10T07:10:46.877081+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T07:10:56.761833+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_LR2_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_LR2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T13:54:06.571182+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T13:54:17.264098+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_LR2_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_LR2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T14:12:00.780886+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T14:12:10.372374+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_G0_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_G0",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 0,
+        "translate_fraction": [
+          0.0,
+          0.0
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-10T14:28:14.297291+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T14:28:24.422512+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_G0_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_G0",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 0,
+        "translate_fraction": [
+          0.0,
+          0.0
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T14:38:06.386561+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T14:38:16.835432+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_G0_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_G0",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 0,
+        "translate_fraction": [
+          0.0,
+          0.0
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T14:43:44.114636+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T14:43:54.009563+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_G1_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_G1",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 4.0,
+        "translate_fraction": [
+          0.025,
+          0.025
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-10T15:11:03.689965+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T15:11:13.581055+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_G1_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_G1",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 4.0,
+        "translate_fraction": [
+          0.025,
+          0.025
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T15:15:07.939272+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T15:15:17.963042+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_G1_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_G1",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 4.0,
+        "translate_fraction": [
+          0.025,
+          0.025
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T15:29:07.650745+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T15:29:17.597493+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_G2_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_G2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-10T16:05:53.960279+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T16:06:03.792273+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_G2_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_G2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-10T16:15:46.306684+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T16:15:56.222161+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_G2_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_G2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-10T16:23:01.472502+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-10T16:23:12.086160+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_G3_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_G3",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 12.0,
+        "translate_fraction": [
+          0.07500000000000001,
+          0.07500000000000001
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-11T01:56:22.514705+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-11T01:56:32.367523+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_G3_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_G3",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 12.0,
+        "translate_fraction": [
+          0.07500000000000001,
+          0.07500000000000001
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-11T02:03:53.322051+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-11T02:04:03.245484+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_G3_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_G3",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 12.0,
+        "translate_fraction": [
+          0.07500000000000001,
+          0.07500000000000001
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-11T02:53:16.328195+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-11T02:53:26.192209+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_B0_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_B0",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          1,
+          1
+        ],
+        "contrast_range": [
+          1,
+          1
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-11T03:41:46.239199+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-11T03:41:55.972525+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_B0_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_B0",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          1,
+          1
+        ],
+        "contrast_range": [
+          1,
+          1
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-11T03:48:40.410789+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-11T03:48:50.531098+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_B0_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_B0",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          1,
+          1
+        ],
+        "contrast_range": [
+          1,
+          1
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-11T03:55:01.301651+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-11T03:55:11.237790+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_B1_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_B1",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.9,
+          1.1
+        ],
+        "contrast_range": [
+          0.9,
+          1.1
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-11T09:30:44.958652+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-11T09:30:54.740575+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_B1_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_B1",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.9,
+          1.1
+        ],
+        "contrast_range": [
+          0.9,
+          1.1
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026,
+      "last_started_at": "2026-11-11T10:03:28.334052+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-11T10:03:37.740533+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_B1_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_B1",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.9,
+          1.1
+        ],
+        "contrast_range": [
+          0.9,
+          1.1
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "DONE",
+      "attempt": 2,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407,
+      "last_started_at": "2026-11-11T10:25:40.866743+00:00",
+      "last_action": "eval",
+      "status": "DONE",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-11T10:25:50.439975+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_B2_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_B2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "DONE",
+      "eval_status": "PENDING",
+      "attempt": 1,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42,
+      "last_started_at": "2026-11-11T10:31:07.890655+00:00",
+      "last_action": "train",
+      "status": "IN_PROGRESS",
+      "last_exit_code": 0,
+      "last_error": "",
+      "last_finished_at": "2026-11-11T10:36:20.390466+00:00"
+    },
+    {
+      "task_id": "T4.2_PS1_B2_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_B2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "PENDING",
+      "eval_status": "PENDING",
+      "attempt": 0,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026
+    },
+    {
+      "task_id": "T4.2_PS1_B2_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_B2",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.8,
+          1.2
+        ],
+        "contrast_range": [
+          0.8,
+          1.2
+        ]
+      },
+      "train_status": "PENDING",
+      "eval_status": "PENDING",
+      "attempt": 0,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407
+    },
+    {
+      "task_id": "T4.2_PS1_B3_s42",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_B3",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.7,
+          1.3
+        ],
+        "contrast_range": [
+          0.7,
+          1.3
+        ]
+      },
+      "train_status": "PENDING",
+      "eval_status": "PENDING",
+      "attempt": 0,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 42
+    },
+    {
+      "task_id": "T4.2_PS1_B3_s2026",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_B3",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.7,
+          1.3
+        ],
+        "contrast_range": [
+          0.7,
+          1.3
+        ]
+      },
+      "train_status": "PENDING",
+      "eval_status": "PENDING",
+      "attempt": 0,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 2026
+    },
+    {
+      "task_id": "T4.2_PS1_B3_s3407",
+      "phase": "4",
+      "kind": "train",
+      "variant": "PS1_B3",
+      "model": "mobilenet_v3_small",
+      "config": {
+        "data_root": "/root/rivermind-data/gtsrb",
+        "output_root": "/root/experiments/traffic_signs/results",
+        "input_size": [
+          128,
+          128
+        ],
+        "num_classes": 43,
+        "split_seed": 42,
+        "seeds": [
+          42,
+          2026,
+          3407
+        ],
+        "batch_size": 64,
+        "num_workers": 4,
+        "max_epochs": 15,
+        "patience": 3,
+        "lr": 0.0003,
+        "weight_decay": 0.0001,
+        "pretrained": true,
+        "geometric": true,
+        "photometric": true,
+        "freeze_backbone": false,
+        "precision": "fp32",
+        "rotation_degrees": 8,
+        "translate_fraction": [
+          0.05,
+          0.05
+        ],
+        "brightness_range": [
+          0.7,
+          1.3
+        ],
+        "contrast_range": [
+          0.7,
+          1.3
+        ]
+      },
+      "train_status": "PENDING",
+      "eval_status": "PENDING",
+      "attempt": 0,
+      "required_artifacts": [
+        "summary.json",
+        "checkpoints/best.pt",
+        "checkpoints/last.pt"
+      ],
+      "next_action": "TRAIN",
+      "seed": 3407
+    }
+  ],
+  "updated_at_utc": "2026-11-11T10:36:20.390486+00:00"
+}

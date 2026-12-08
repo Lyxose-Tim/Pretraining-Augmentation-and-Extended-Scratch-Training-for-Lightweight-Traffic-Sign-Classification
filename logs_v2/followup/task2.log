@@ -1,0 +1,4 @@
+Task 2 completed from existing TSRD manifests and saved E17 predictions.
+Official-full five-seed macro-F1 self-check reproduced: 0.7590600170819078, 0.8351123182144147, 0.9353759619533054.
+Counts: full=1994, duplicate=224, dedup=1770, dedup classes=50.
+Outputs: results_v2/followup/tsrd_dedup.csv, results_v2/followup/tsrd_dup_ids.txt

@@ -1,0 +1,12 @@
+{
+  "best.pt": {
+    "path": "results/runs/V000_s42/checkpoints/best.pt",
+    "sha256": "8f51e97f4dd6f4db1cdfa08c8ddd7d6f6f58614655efee6cf3c0078b553c94f2",
+    "size": 6370793
+  },
+  "last.pt": {
+    "path": "results/runs/V000_s42/checkpoints/last.pt",
+    "sha256": "5ba76b772b09f63d83c5856768a94e0aafe550ea47172cac50872d6925201216",
+    "size": 18969431
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "method": "Read raw ZIP entries directly, without using extracted files",
+  "hash_intersection": 80,
+  "affected_train_images": 364,
+  "affected_test_images": 224,
+  "cross_split_conflicting_labels": [],
+  "same_filename_across_splits": 166,
+  "same_filename_different_contents": 166,
+  "matches_extracted_audit": true
+}

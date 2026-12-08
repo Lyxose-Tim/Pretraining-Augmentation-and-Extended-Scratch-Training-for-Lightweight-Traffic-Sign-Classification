@@ -1,0 +1,137 @@
+[
+  {
+    "arch": "mobilenet_v3_small",
+    "device": "gpu",
+    "variant": "ort_cuda_fp32",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "mobilenet_v3_small",
+    "device": "gpu",
+    "variant": "ort_trt_fp16",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "mobilenet_v3_small",
+    "device": "cpu",
+    "variant": "ort_cpu_fp32",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "shufflenet_v2_x1_0",
+    "device": "gpu",
+    "variant": "ort_cuda_fp32",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "shufflenet_v2_x1_0",
+    "device": "gpu",
+    "variant": "ort_trt_fp16",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "shufflenet_v2_x1_0",
+    "device": "cpu",
+    "variant": "ort_cpu_fp32",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "mobilenet_v2",
+    "device": "gpu",
+    "variant": "ort_trt_fp16",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "mobilenet_v2",
+    "device": "gpu",
+    "variant": "ort_cuda_fp32",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "mobilenet_v2",
+    "device": "cpu",
+    "variant": "ort_cpu_fp32",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "efficientnet_b0",
+    "device": "gpu",
+    "variant": "ort_cuda_fp32",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "efficientnet_b0",
+    "device": "gpu",
+    "variant": "ort_trt_fp16",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "efficientnet_b0",
+    "device": "cpu",
+    "variant": "ort_cpu_fp32",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "resnet18",
+    "device": "gpu",
+    "variant": "ort_cuda_fp32",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "resnet18",
+    "device": "gpu",
+    "variant": "ort_trt_fp16",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  },
+  {
+    "arch": "resnet18",
+    "device": "cpu",
+    "variant": "ort_cpu_fp32",
+    "round": 2,
+    "reason": "No module named 'onnx'",
+    "onnx": null,
+    "onnxruntime": null
+  }
+]

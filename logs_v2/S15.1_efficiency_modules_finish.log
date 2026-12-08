@@ -1,0 +1,3 @@
+MEASURED mobilenet_v3_small M100 128
+MEASURED mobilenet_v3_small M010 128
+MEASURED mobilenet_v3_small M110 128

@@ -1,0 +1,6 @@
+{
+  "resnet18": 0.001,
+  "efficientnet_b0": 0.001,
+  "mobilenet_v2": 0.001,
+  "shufflenet_v2_x1_0": 0.0003
+}

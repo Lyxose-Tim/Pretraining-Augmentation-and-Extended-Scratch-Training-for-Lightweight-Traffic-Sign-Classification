@@ -1,0 +1,19 @@
+{
+  "status": "PILOT_COMPLETE",
+  "stage": "S2.4",
+  "started_at_utc": "2026-11-18T12:36:51.076896+00:00",
+  "updated_at_utc": "2026-11-18T15:03:43.942093+00:00",
+  "pid": 19348,
+  "scope": "S2.1 through S2.4; three-stage pilot and G1; no formal test evaluation",
+  "command": [
+    "/opt/conda/bin/python",
+    "-B",
+    "-m",
+    "v2.select",
+    "--stage",
+    "freeze"
+  ],
+  "child_pid": null,
+  "last_returncode": 0,
+  "finished_at_utc": "2026-11-18T15:03:43.943091+00:00"
+}

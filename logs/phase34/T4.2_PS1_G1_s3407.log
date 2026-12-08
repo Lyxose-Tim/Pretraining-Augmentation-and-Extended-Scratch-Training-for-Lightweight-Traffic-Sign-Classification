@@ -1,0 +1,46 @@
+[2026-11-10T15:20:39.903986+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'PS1_G1', '--seed', '3407', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/config_T4.2_PS1_G1_s3407.yaml']
+running PS1_G1 3407
+[2026-11-10T15:29:07.665166+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/scripts/evaluate_legacy.py', '--allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json', '--variants', 'PS1_G1', '--seeds', '3407', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/eval_config_T4.2_PS1_G1_s3407.yaml']
+{
+  "output": "/root/experiments/traffic_signs/results/aggregate/test_results_extended.csv",
+  "runs": [
+    {
+      "run_id": "PS1_G1_s3407",
+      "variant": "PS1_G1",
+      "seed": 3407,
+      "checkpoint_hash": "18d7a9dff46db2f24872557a750b7340987c7f566f2d6994e4ab5a174e88b5e8",
+      "code_fingerprint": "118d9ba7b38ffc67db3959f301ec7053b120eb18d2867b1d3eae42ce1de4892a",
+      "prediction_file": "/root/experiments/traffic_signs/results/aggregate/predictions/PS1_G1_s3407.jsonl",
+      "dataset_views": {
+        "test_official_full": {
+          "accuracy": 0.9778305621536025,
+          "macro_f1": 0.9589157071774674,
+          "class14_recall": 1.0,
+          "class14_f1": 1.0,
+          "class14_support": 270,
+          "n": 12630
+        },
+        "test_nonoverlap_sensitivity": {
+          "accuracy": 0.9778165108540643,
+          "macro_f1": 0.9589157071774674,
+          "class14_recall": 1.0,
+          "class14_f1": 1.0,
+          "class14_support": 262,
+          "n": 12622
+        }
+      },
+      "excluded_test_sample_ids": [
+        "00666",
+        "02291",
+        "03546",
+        "03594",
+        "04548",
+        "09384",
+        "09575",
+        "11906"
+      ],
+      "excluded_count": 8,
+      "elapsed_seconds": 3.750046491622925
+    }
+  ]
+}

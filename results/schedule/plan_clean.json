@@ -1,0 +1,18 @@
+{
+  "protocol_id": "gtsrb_cleaned_split_v1",
+  "action": "PLAN_ONLY",
+  "source_allowlist": "results/overlap_allowlist.json",
+  "allowlist_sha256": "07135cfee38cd472d60282391146e2380154bb7f8ed14485812168c55f95143d",
+  "remove_train_paths": [
+    "train/14/00014_00023_00000.png",
+    "train/14/00014_00023_00003.png",
+    "train/14/00014_00023_00006.png",
+    "train/14/00014_00023_00007.png",
+    "train/14/00014_00023_00010.png",
+    "train/14/00014_00023_00013.png",
+    "train/14/00014_00023_00016.png",
+    "train/14/00014_00023_00019.png"
+  ],
+  "remove_test_paths": [],
+  "note": "Plan only. Official test files are not modified."
+}

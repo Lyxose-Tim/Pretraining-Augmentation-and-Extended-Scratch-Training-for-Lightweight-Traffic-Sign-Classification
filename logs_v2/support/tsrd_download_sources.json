@@ -1,0 +1,35 @@
+{
+  "started_at_utc": "2026-11-23T17:54:15.566018+00:00",
+  "sources": [
+    {
+      "url": "https://nlpr.ia.ac.cn/PAL/TRAFFICDATA/tsrd-train.zip",
+      "archive": "/root/rivermind-data/tsrd/tsrd-train.zip",
+      "bytes": 153887532,
+      "sha256": "9bab03348886180933ff25c2dd24f3481f0da86b3632f5c0882445d75e0e0593",
+      "crc": "PASS"
+    },
+    {
+      "url": "https://nlpr.ia.ac.cn/PAL/TRAFFICDATA/TSRD-Test.zip",
+      "archive": "/root/rivermind-data/tsrd/TSRD-Test.zip",
+      "bytes": 44605416,
+      "sha256": "15e0ba4e7c760a5439b111a9a17ae0affc839a497ae8d44eb2eb9fd1e39e6b67",
+      "crc": "PASS"
+    },
+    {
+      "url": "https://nlpr.ia.ac.cn/PAL/TRAFFICDATA/TSRD-Train%20Annotation.zip",
+      "archive": "/root/rivermind-data/tsrd/TSRD-Train Annotation.zip",
+      "bytes": 46431,
+      "sha256": "584c8729c3b6f32b2908ea5fe8504371161d986e340168d50e0ff7ab55ee5bdb",
+      "crc": "PASS"
+    },
+    {
+      "url": "https://nlpr.ia.ac.cn/PAL/TRAFFICDATA/TSRD-Test%20Annotation.zip",
+      "archive": "/root/rivermind-data/tsrd/TSRD-Test Annotation.zip",
+      "bytes": 22024,
+      "sha256": "d6ac6b604a6c1199c8f28921bc80dbc970f0f92889d9550c0e94dd27f994dcd8",
+      "crc": "PASS"
+    }
+  ],
+  "page": "https://nlpr.ia.ac.cn/PAL/TRAFFICDATA/recognition.html",
+  "page_sha256": "34b90a208d05d0253d8ccd83be7f4aa6e7895d6b8d5f802bb71c9acb662d9c00"
+}

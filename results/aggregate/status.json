@@ -1,0 +1,24 @@
+{
+  "overall": {
+    "remaining": "Phase 3/4 training extensions, external BelgiumTSC mapping and other planned experiments",
+    "status": "PARTIAL"
+  },
+  "phase1": {
+    "csv_view_rows": 48,
+    "evaluation_runs_both_views": 24,
+    "prediction_jsonl_files": 24,
+    "status": "COMPLETE",
+    "training_runs": 24
+  },
+  "phase2": {
+    "asset_audit": "DONE",
+    "latency": "DONE",
+    "qualitative": "DONE",
+    "rg1_completed_instances": 312,
+    "rg1_required_instances": 312,
+    "robustness_rows": 312,
+    "statistics": "DONE",
+    "status": "COMPLETE"
+  },
+  "updated_at_utc": "2026-11-08T15:16:11.770851+00:00"
+}

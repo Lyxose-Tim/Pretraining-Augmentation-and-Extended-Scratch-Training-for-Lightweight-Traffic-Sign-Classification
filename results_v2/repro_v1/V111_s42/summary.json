@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "run_id": "V111_s42",
+  "seed": 42,
+  "status": "SUCCEEDED",
+  "best_val_macro_f1": 0.9611157364828387,
+  "epochs": 12,
+  "device": "cuda",
+  "model_name": "mobilenet_v3_small",
+  "config": {
+    "batch_size": 64,
+    "brightness_range": [
+      0.8,
+      1.2
+    ],
+    "contrast_range": [
+      0.8,
+      1.2
+    ],
+    "data_root": "/root/rivermind-data/gtsrb",
+    "freeze_backbone": false,
+    "geometric": true,
+    "input_size": [
+      128,
+      128
+    ],
+    "lr": 0.0003,
+    "max_epochs": 15,
+    "num_classes": 43,
+    "num_workers": 4,
+    "output_root": "/root/experiments/traffic_signs/results",
+    "patience": 3,
+    "photometric": true,
+    "precision": "fp32",
+    "pretrained": true,
+    "rotation_degrees": 8,
+    "seeds": [
+      42,
+      2026,
+      3407
+    ],
+    "split_seed": 42,
+    "translate_fraction": [
+      0.05,
+      0.05
+    ],
+    "weight_decay": 0.0001
+  },
+  "trainable_params": 1561931,
+  "parameters": 1561931,
+  "training_seconds": 301.014967918396,
+  "git_commit": "cb7eeb051b47782de2fb426262d91527693de6e3"
+}

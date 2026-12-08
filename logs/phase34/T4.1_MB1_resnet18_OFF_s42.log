@@ -1,0 +1,48 @@
+[2026-11-10T02:17:53.969417+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'MB1_resnet18_OFF', '--seed', '42', '--model', 'resnet18', '--config', '/root/experiments/traffic_signs/results/schedule/config_T4.1_MB1_resnet18_OFF_s42.yaml']
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+  0%|          | 0.00/44.7M [00:00<?, ?B/s]  0%|          | 128k/44.7M [00:00<04:56, 157kB/s]  1%|          | 384k/44.7M [00:01<02:13, 349kB/s]  1%|          | 512k/44.7M [00:01<02:15, 342kB/s]  2%|▏         | 1.00M/44.7M [00:01<00:52, 872kB/s]  3%|▎         | 1.25M/44.7M [00:01<00:42, 1.07MB/s]  4%|▎         | 1.62M/44.7M [00:02<00:30, 1.47MB/s]  4%|▍         | 2.00M/44.7M [00:02<00:23, 1.90MB/s]  6%|▋         | 2.88M/44.7M [00:02<00:14, 2.97MB/s]  7%|▋         | 3.25M/44.7M [00:02<00:20, 2.11MB/s] 11%|█         | 4.75M/44.7M [00:02<00:10, 4.08MB/s] 12%|█▏        | 5.50M/44.7M [00:03<00:13, 3.10MB/s] 14%|█▎        | 6.12M/44.7M [00:03<00:11, 3.56MB/s] 16%|█▌        | 7.12M/44.7M [00:03<00:13, 2.99MB/s] 19%|█▉        | 8.38M/44.7M [00:03<00:09, 4.21MB/s] 21%|██        | 9.25M/44.7M [00:03<00:07, 4.85MB/s] 23%|██▎       | 10.1M/44.7M [00:04<00:06, 5.57MB/s] 24%|██▍       | 10.9M/44.7M [00:04<00:09, 3.87MB/s] 27%|██▋       | 11.9M/44.7M [00:04<00:07, 4.86MB/s] 29%|██▉       | 12.9M/44.7M [00:04<00:05, 5.86MB/s] 31%|███       | 13.8M/44.7M [00:04<00:05, 6.03MB/s] 32%|███▏      | 14.5M/44.7M [00:05<00:10, 3.05MB/s] 38%|███▊      | 16.9M/44.7M [00:05<00:05, 4.98MB/s] 39%|███▉      | 17.6M/44.7M [00:06<00:07, 4.03MB/s] 42%|████▏     | 18.6M/44.7M [00:06<00:06, 4.35MB/s] 45%|████▍     | 20.0M/44.7M [00:06<00:06, 4.16MB/s] 46%|████▌     | 20.5M/44.7M [00:06<00:07, 3.41MB/s] 49%|████▉     | 21.9M/44.7M [00:07<00:06, 3.78MB/s] 54%|█████▎    | 24.0M/44.7M [00:07<00:03, 5.99MB/s] 56%|█████▌    | 24.9M/44.7M [00:07<00:05, 4.13MB/s] 58%|█████▊    | 26.0M/44.7M [00:07<00:03, 4.99MB/s] 60%|██████    | 26.9M/44.7M [00:08<00:04, 3.87MB/s] 62%|██████▏   | 27.6M/44.7M [00:08<00:04, 4.29MB/s] 64%|██████▍   | 28.5M/44.7M [00:08<00:03, 5.00MB/s] 66%|██████▌   | 29.5M/44.7M [00:08<00:04, 3.74MB/s] 68%|██████▊   | 30.5M/44.7M [00:09<00:03, 4.57MB/s] 70%|███████   | 31.4M/44.7M [00:09<00:02, 5.29MB/s] 73%|███████▎  | 32.5M/44.7M [00:09<00:03, 3.90MB/s] 76%|███████▌  | 33.8M/44.7M [00:09<00:02, 5.07MB/s] 79%|███████▉  | 35.5M/44.7M [00:10<00:02, 4.25MB/s] 82%|████████▏ | 36.6M/44.7M [00:10<00:01, 5.09MB/s] 86%|████████▌ | 38.5M/44.7M [00:11<00:02, 2.73MB/s] 93%|█████████▎| 41.5M/44.7M [00:12<00:01, 3.03MB/s] 94%|█████████▍| 42.0M/44.7M [00:12<00:01, 2.77MB/s] 95%|█████████▌| 42.6M/44.7M [00:13<00:00, 2.15MB/s]100%|█████████▉| 44.5M/44.7M [00:14<00:00, 2.55MB/s]100%|██████████| 44.7M/44.7M [00:14<00:00, 3.32MB/s]
+running MB1_resnet18_OFF 42
+[2026-11-10T02:22:12.747833+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/scripts/evaluate_legacy.py', '--allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json', '--variants', 'MB1_resnet18_OFF', '--seeds', '42', '--model', 'resnet18', '--config', '/root/experiments/traffic_signs/results/schedule/eval_config_T4.1_MB1_resnet18_OFF_s42.yaml']
+{
+  "output": "/root/experiments/traffic_signs/results/aggregate/test_results_extended.csv",
+  "runs": [
+    {
+      "run_id": "MB1_resnet18_OFF_s42",
+      "variant": "MB1_resnet18_OFF",
+      "seed": 42,
+      "checkpoint_hash": "7352f71d12e02ae05d2be51154f385665176fb6c037d1c1e5b2309348220c7cb",
+      "code_fingerprint": "118d9ba7b38ffc67db3959f301ec7053b120eb18d2867b1d3eae42ce1de4892a",
+      "prediction_file": "/root/experiments/traffic_signs/results/aggregate/predictions/MB1_resnet18_OFF_s42.jsonl",
+      "dataset_views": {
+        "test_official_full": {
+          "accuracy": 0.9895486935866984,
+          "macro_f1": 0.9870661099369612,
+          "class14_recall": 1.0,
+          "class14_f1": 1.0,
+          "class14_support": 270,
+          "n": 12630
+        },
+        "test_nonoverlap_sensitivity": {
+          "accuracy": 0.9895420694026303,
+          "macro_f1": 0.9870661099369612,
+          "class14_recall": 1.0,
+          "class14_f1": 1.0,
+          "class14_support": 262,
+          "n": 12622
+        }
+      },
+      "excluded_test_sample_ids": [
+        "00666",
+        "02291",
+        "03546",
+        "03594",
+        "04548",
+        "09384",
+        "09575",
+        "11906"
+      ],
+      "excluded_count": 8,
+      "elapsed_seconds": 3.9352922439575195
+    }
+  ]
+}

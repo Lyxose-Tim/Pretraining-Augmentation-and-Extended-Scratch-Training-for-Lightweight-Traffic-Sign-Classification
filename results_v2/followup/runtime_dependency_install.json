@@ -1,0 +1,20 @@
+{
+  "source_index": "https://pypi.tuna.tsinghua.edu.cn/simple",
+  "installed_at_utc": "2026-12-06T05:11:56.628936+00:00",
+  "packages": {
+    "onnx": "1.19.1",
+    "onnxruntime-gpu": "1.32.0",
+    "ml_dtypes": "0.7.0",
+    "flatbuffers": "25.12.19"
+  },
+  "cuda_runtime_packages": {
+    "nvidia-cuda-runtime": "13.0.96",
+    "nvidia-cuda-nvrtc": "13.0.88",
+    "nvidia-cudnn-cu13": "9.20.0.48"
+  },
+  "runtime_provider_test": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "tensorrt_execution_provider": "provider listed but session could not load libnvinfer.so.10, recorded unavailable as required"
+}

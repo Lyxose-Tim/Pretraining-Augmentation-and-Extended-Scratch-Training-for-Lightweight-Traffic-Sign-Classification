@@ -1,0 +1,9 @@
+RUN P_S1_const_lr3e-4_s101
+RUN P_S1_const_lr3e-4_s202
+RUN P_S1_cos_lr3e-4_s101
+RUN P_S1_cos_lr3e-4_s202
+RUN P_S1_cos_lr1e-3_s101
+RUN P_S1_cos_lr1e-3_s202
+RUN P_S1_cos_lr2e-3_s101
+RUN P_S1_cos_lr2e-3_s202
+STEP_COMPLETE S2.1

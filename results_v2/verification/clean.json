@@ -1,0 +1,12 @@
+{
+  "mode": "verify_v1",
+  "condition": "clean",
+  "run_id": "V111_s42",
+  "n": 12630,
+  "mismatch_count": 0,
+  "mismatched_sample_ids": [],
+  "threshold": 2,
+  "status": "PASS",
+  "checkpoint_sha256": "6d8a756281b6013f5305400713118761c75d797b913c8962112239e112d5abf9",
+  "checked_at_utc": "2026-11-18T12:35:28.195619+00:00"
+}

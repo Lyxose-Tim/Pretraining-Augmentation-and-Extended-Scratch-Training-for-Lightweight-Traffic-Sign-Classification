@@ -1,0 +1,46 @@
+[2026-11-10T03:37:46.734839+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'MB1_mobilenet_v2_AB', '--seed', '3407', '--model', 'mobilenet_v2', '--config', '/root/experiments/traffic_signs/results/schedule/config_T4.1_MB1_mobilenet_v2_AB_s3407.yaml']
+running MB1_mobilenet_v2_AB 3407
+[2026-11-10T03:44:06.947921+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/scripts/evaluate_legacy.py', '--allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json', '--variants', 'MB1_mobilenet_v2_AB', '--seeds', '3407', '--model', 'mobilenet_v2', '--config', '/root/experiments/traffic_signs/results/schedule/eval_config_T4.1_MB1_mobilenet_v2_AB_s3407.yaml']
+{
+  "output": "/root/experiments/traffic_signs/results/aggregate/test_results_extended.csv",
+  "runs": [
+    {
+      "run_id": "MB1_mobilenet_v2_AB_s3407",
+      "variant": "MB1_mobilenet_v2_AB",
+      "seed": 3407,
+      "checkpoint_hash": "261cd2308b09bb2d38fdc60007e7f46f3a2168c9ce9cadc5d1356cbe319c25d8",
+      "code_fingerprint": "118d9ba7b38ffc67db3959f301ec7053b120eb18d2867b1d3eae42ce1de4892a",
+      "prediction_file": "/root/experiments/traffic_signs/results/aggregate/predictions/MB1_mobilenet_v2_AB_s3407.jsonl",
+      "dataset_views": {
+        "test_official_full": {
+          "accuracy": 0.9771179730799683,
+          "macro_f1": 0.9629461136392404,
+          "class14_recall": 1.0,
+          "class14_f1": 1.0,
+          "class14_support": 270,
+          "n": 12630
+        },
+        "test_nonoverlap_sensitivity": {
+          "accuracy": 0.9771034701315164,
+          "macro_f1": 0.9629461136392404,
+          "class14_recall": 1.0,
+          "class14_f1": 1.0,
+          "class14_support": 262,
+          "n": 12622
+        }
+      },
+      "excluded_test_sample_ids": [
+        "00666",
+        "02291",
+        "03546",
+        "03594",
+        "04548",
+        "09384",
+        "09575",
+        "11906"
+      ],
+      "excluded_count": 8,
+      "elapsed_seconds": 3.979153633117676
+    }
+  ]
+}

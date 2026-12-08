@@ -1,0 +1,32 @@
+batch_size: 64
+brightness_range:
+- 0.8
+- 1.2
+contrast_range:
+- 0.8
+- 1.2
+data_root: /root/rivermind-data/gtsrb
+freeze_backbone: false
+geometric: true
+input_size:
+- 128
+- 128
+lr: 0.001
+max_epochs: 15
+num_classes: 43
+num_workers: 4
+output_root: /root/experiments/traffic_signs/results
+patience: 3
+photometric: true
+precision: fp32
+pretrained: false
+rotation_degrees: 8
+seeds:
+- 42
+- 2026
+- 3407
+split_seed: 42
+translate_fraction:
+- 0.05
+- 0.05
+weight_decay: 0.0001

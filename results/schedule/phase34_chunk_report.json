@@ -1,0 +1,20 @@
+{
+  "task_id": "T4.2_PS1_B2_s42",
+  "run_id": "PS1_B2_s42",
+  "action": "train",
+  "exit_code": 0,
+  "success": true,
+  "counts": {
+    "total": 78,
+    "train_done": 73,
+    "eval_done": 72,
+    "pending_train": 5,
+    "pending_eval": 1,
+    "failed": 0,
+    "blocked": 0
+  },
+  "remaining_phase_tasks": 6,
+  "next_action": "CONTINUE",
+  "log": "/root/experiments/traffic_signs/logs/phase34/T4.2_PS1_B2_s42.log",
+  "updated_at_utc": "2026-11-11T10:36:20.395321+00:00"
+}

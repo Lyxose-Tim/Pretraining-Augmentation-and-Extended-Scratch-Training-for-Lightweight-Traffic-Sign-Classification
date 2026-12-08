@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "source": "/root/experiments/traffic_signs/logs_v2/support/aggregate_btsc_candidate.py",
+  "checks": {
+    "minimal_absent_prediction_class": true,
+    "belgium_53_scored_classes_62_prediction_classes": true,
+    "noncontiguous_reordered_labels": true,
+    "gtsrb_180_draws_bitwise_unchanged": true,
+    "full_62_class_confusion_preserves_all_errors": true
+  },
+  "sklearn_comparison_draws": 345
+}

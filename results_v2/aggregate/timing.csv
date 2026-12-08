@@ -1,0 +1,2 @@
+arch,input_size,ls_stem,sec_per_epoch_measured,est_gpu_h_per_run,measured_from_run
+mobilenet_v3_small,128,False,24.779288846246587,0.20649407371872155,P_S1_const_lr3e-4_s101

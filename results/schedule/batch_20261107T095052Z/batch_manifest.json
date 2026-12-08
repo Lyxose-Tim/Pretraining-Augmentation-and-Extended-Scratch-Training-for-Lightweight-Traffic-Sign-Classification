@@ -1,0 +1,11 @@
+{
+  "batch_id": "batch_20261107T095052Z",
+  "started_at": "2026-11-07T09:50:52.283105+00:00",
+  "max_minutes": 120,
+  "stop_admitting_minutes": 90,
+  "allowlist": "/root/experiments/traffic_signs/results/overlap_allowlist.json",
+  "tasks": [],
+  "finished_at": "2026-11-07T09:50:52.283122+00:00",
+  "admitted": 0,
+  "status": "COMPLETE"
+}

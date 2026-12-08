@@ -1,0 +1,10 @@
+{
+  "updated_at": "2026-11-07T16:44:12.447780+00:00",
+  "pid": 32992,
+  "alive": true,
+  "phase": "1",
+  "current_run": null,
+  "train_status": "SUCCEEDED",
+  "last_progress_at": "2026-11-07T16:44:12.447765+00:00",
+  "batch_id": "batch_20261107T163742Z"
+}

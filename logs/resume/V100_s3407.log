@@ -1,0 +1,2 @@
+running V100 3407
+[2026-11-07T15:44:16.566694+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'V100', '--seed', '3407']

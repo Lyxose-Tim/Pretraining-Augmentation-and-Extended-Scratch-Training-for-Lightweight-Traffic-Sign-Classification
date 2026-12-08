@@ -1,0 +1,27 @@
+{
+  "batch_id": "batch_20261107T162243Z",
+  "started_at": "2026-11-07T16:22:43.341354+00:00",
+  "max_minutes": 120,
+  "stop_admitting_minutes": 90,
+  "allowlist": "/root/experiments/traffic_signs/results/overlap_allowlist.json",
+  "tasks": [
+    {
+      "run_id": "V110_s3407",
+      "command": [
+        "/opt/conda/bin/python",
+        "/root/experiments/traffic_signs/pipeline.py",
+        "--phase",
+        "train",
+        "--variant",
+        "V110",
+        "--seed",
+        "3407"
+      ],
+      "exit_code": 0,
+      "status": "SUCCEEDED"
+    }
+  ],
+  "finished_at": "2026-11-07T16:28:43.354456+00:00",
+  "admitted": 1,
+  "status": "COMPLETE"
+}

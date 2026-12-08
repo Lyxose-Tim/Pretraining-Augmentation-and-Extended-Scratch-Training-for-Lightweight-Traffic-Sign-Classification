@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/experiments/traffic_signs/v2/followup.py", line 487, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/experiments/traffic_signs/v2/followup.py", line 447, in main
+    return runtime_round(args.runtime_round)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/experiments/traffic_signs/v2/followup.py", line 355, in runtime_round
+    row = runtime_measure_variant(arch, device_name, variant, round_number, shuffle_seed)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/experiments/traffic_signs/v2/followup.py", line 257, in runtime_measure_variant
+    device = torch.device(device_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Expected one of cpu, cuda, ipu, xpu, mkldnn, opengl, opencl, ideep, hip, ve, fpga, maia, xla, lazy, vulkan, mps, meta, hpu, mtia, privateuseone device type at start of device string: gpu

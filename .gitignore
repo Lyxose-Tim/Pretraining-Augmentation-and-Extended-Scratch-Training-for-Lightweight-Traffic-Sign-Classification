@@ -1,0 +1,39 @@
+# ---- v1 bulky artefacts
+results/runs/
+results/aggregate/predictions/
+results/aggregate/robustness_predictions/
+
+# ---- v2 bulky artefacts (model weights and corrupted-image predictions)
+results_v2/runs/*/checkpoints/
+results_v2/followup/runs/*/checkpoints/
+results_v2/robust_preds/
+*.pt
+*.pth
+
+# Prediction arrays: only the clean-test predictions are versioned, so all
+# statistics in results_v2/aggregate can be recomputed without a GPU.
+*.npz
+!results_v2/preds/*__test_clean.npz
+!results_v2/followup/preds/*__test_clean.npz
+
+# ---- superseded partial delivery of the follow-up (final copy: results_v2/followup/)
+results_v2/followup_snapshot_2026-12-05_partial/
+logs_v2/followup_snapshot_2026-12-05_partial/
+
+# ---- third-party article full texts used only to check literature numbers
+logs_v2/literature/
+
+# ---- internal notes and editor files
+*.docx
+~$*
+.vscode/
+
+# ---- generated figure files
+paper_figures/*.png
+paper_figures/*.pdf
+
+# ---- runtime
+__pycache__/
+.ipynb_checkpoints/
+*.tmp
+logs_v2/*.lock

@@ -1,0 +1,13 @@
+
+[2026-11-19T06:58:31.010429+00:00] /opt/conda/bin/python -B -m v2.matrix --matrix docs/exp_plan/02_run_matrix.csv --step S5.1 --max-minutes 600.0
+RUN E3_mnv3s_V000x3_s42
+RUN E3_mnv3s_V000x3_s2026
+RUN E3_mnv3s_V000x3_s3407
+RUN E3_mnv3s_V000x3_s1337
+RUN E3_mnv3s_V000x3_s9001
+RUN E3_mnv3s_V011x3_s42
+RUN E3_mnv3s_V011x3_s2026
+RUN E3_mnv3s_V011x3_s3407
+RUN E3_mnv3s_V011x3_s1337
+RUN E3_mnv3s_V011x3_s9001
+STEP_COMPLETE S5.1

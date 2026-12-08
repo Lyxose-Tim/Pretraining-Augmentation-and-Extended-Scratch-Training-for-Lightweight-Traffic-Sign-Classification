@@ -1,0 +1,7 @@
+Installed from configured and user-approved index https://pypi.tuna.tsinghua.edu.cn/simple
+onnx==1.19.1
+onnxruntime-gpu[cuda,cudnn]==1.32.0
+Resolved packages: ml_dtypes 0.7.0, flatbuffers 25.12.19
+CUDA packages were already installed and satisfied the CUDA 13 / cuDNN 9 extras: nvidia-cuda-runtime 13.0.96, nvidia-cuda-nvrtc 13.0.88, nvidia-cudnn-cu13 9.20.0.48.
+ONNX Runtime available providers: TensorrtExecutionProvider, CUDAExecutionProvider, CPUExecutionProvider.
+CUDAExecutionProvider and CPUExecutionProvider sessions passed smoke checks. TensorRT provider session failed because libnvinfer.so.10 is unavailable. It was recorded as unavailable and TensorRT was not installed.

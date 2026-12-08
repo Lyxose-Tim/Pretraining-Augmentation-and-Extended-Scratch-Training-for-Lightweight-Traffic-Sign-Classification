@@ -1,0 +1,10 @@
+usage: pipeline.py [-h] [--phase PHASE] [--profile PROFILE] [--resume] [--dry-run] [--variant VARIANT] [--seed SEED]
+
+options:
+  -h, --help         show this help message and exit
+  --phase PHASE
+  --profile PROFILE
+  --resume
+  --dry-run
+  --variant VARIANT
+  --seed SEED

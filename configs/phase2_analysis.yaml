@@ -1,0 +1,20 @@
+protocol_id: gtsrb_phase2_analysis_v1
+generation_id: phase2-analysis-20261108
+analysis_seed: 20261108
+bootstrap_replicates: 2000
+permutation_replicates: 10000
+alpha: 0.05
+dataset_view: test_official_full
+nonoverlap_view: test_nonoverlap_sensitivity
+brightness_values: [0.6, 0.8, 1.2, 1.4]
+contrast_values: [0.6, 0.8, 1.2, 1.4]
+blur_sigmas: [0.5, 1.0, 1.5]
+blur_kernel: 5
+noise_stds: [0.01, 0.03, 0.05]
+noise_seeds: [11, 23, 37, 53, 71]
+gradcam_layer: features.12
+occlusion_window: 16
+occlusion_stride: 8
+latency_warmup: 100
+latency_iterations: 300
+latency_repeats: 3

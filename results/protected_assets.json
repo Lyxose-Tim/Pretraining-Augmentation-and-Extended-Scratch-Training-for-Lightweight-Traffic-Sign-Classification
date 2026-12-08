@@ -1,0 +1,133 @@
+{
+  "created_at": "2026-11-07T08:42:37.056512",
+  "legacy_status": "LEGACY_VERIFIED_WITH_LIMITATIONS",
+  "legacy_protocol": "Legacy training used current manifest and one seed; no scheduler metadata or optimizer RNG snapshot was stored. best.pt is evaluation checkpoint; last.pt is latest epoch checkpoint.",
+  "test_exposure_history": [
+    {
+      "date": "2026-11-07",
+      "source": "pre-existing RESULTS.md and results/aggregate/test_results.csv",
+      "runs": [
+        "V000_s42",
+        "V100_s42",
+        "V111_s42"
+      ]
+    }
+  ],
+  "runs": {
+    "V000_s42": {
+      "run_dir": "/root/experiments/traffic_signs/results/runs/V000_s42",
+      "checkpoint_sha256": {
+        "best.pt": "8f51e97f4dd6f4db1cdfa08c8ddd7d6f6f58614655efee6cf3c0078b553c94f2",
+        "last.pt": "5ba76b772b09f63d83c5856768a94e0aafe550ea47172cac50872d6925201216"
+      },
+      "summary": {
+        "schema_version": 1,
+        "run_id": "V000_s42",
+        "seed": 42,
+        "status": "SUCCEEDED",
+        "best_val_macro_f1": 0.8030874826996767,
+        "epochs": 10,
+        "device": "cuda",
+        "trainable_params": 1561931,
+        "parameters": 1561931,
+        "training_seconds": 257.04033756256104
+      },
+      "config_file": "configs/run.yaml",
+      "config_snapshot": null,
+      "artifact_presence": {
+        "summary.json": true,
+        "metrics.jsonl": true,
+        "stdout.log": false,
+        "stderr.log": false,
+        "predictions": false
+      },
+      "history": "Existing report and CSV; run completed before resume workflow.",
+      "config_source": "configs/run.yaml is a current mutable file, not a verified per-run historical config",
+      "metadata_limitations": [
+        "legacy summary lacks best_epoch field; derived from metrics.jsonl",
+        "no stdout/stderr log",
+        "no per-run resolved_config.yaml",
+        "no optimizer/RNG/sampler state in summary; last.pt contains optimizer but exact legacy resume semantics are not established"
+      ],
+      "derived_best_epoch": 7,
+      "actual_epoch_count": 10
+    },
+    "V100_s42": {
+      "run_dir": "/root/experiments/traffic_signs/results/runs/V100_s42",
+      "checkpoint_sha256": {
+        "best.pt": "476548bc7e96abc40f1d3c6d6a01ee507a2884511470109377e7475074afb1b1",
+        "last.pt": "2d44a43a9a9d71537635cbf01fb26431f2c8e6df9ad3dbeae75cd1e705f77e42"
+      },
+      "summary": {
+        "schema_version": 1,
+        "run_id": "V100_s42",
+        "seed": 42,
+        "status": "SUCCEEDED",
+        "best_val_macro_f1": 0.9363474053010616,
+        "epochs": 8,
+        "device": "cuda",
+        "trainable_params": 1561931,
+        "parameters": 1561931,
+        "training_seconds": 207.47750854492188
+      },
+      "config_file": "configs/run.yaml",
+      "config_snapshot": null,
+      "artifact_presence": {
+        "summary.json": true,
+        "metrics.jsonl": true,
+        "stdout.log": false,
+        "stderr.log": false,
+        "predictions": false
+      },
+      "history": "Existing report and CSV; run completed before resume workflow.",
+      "config_source": "configs/run.yaml is a current mutable file, not a verified per-run historical config",
+      "metadata_limitations": [
+        "legacy summary lacks best_epoch field; derived from metrics.jsonl",
+        "no stdout/stderr log",
+        "no per-run resolved_config.yaml",
+        "no optimizer/RNG/sampler state in summary; last.pt contains optimizer but exact legacy resume semantics are not established"
+      ],
+      "derived_best_epoch": 5,
+      "actual_epoch_count": 8
+    },
+    "V111_s42": {
+      "run_dir": "/root/experiments/traffic_signs/results/runs/V111_s42",
+      "checkpoint_sha256": {
+        "best.pt": "6d8a756281b6013f5305400713118761c75d797b913c8962112239e112d5abf9",
+        "last.pt": "2cd1e67edb241e05ca571f9bdfd0b6f5fc831310ba7eac3c11d41cc2ba0bb150"
+      },
+      "summary": {
+        "schema_version": 1,
+        "run_id": "V111_s42",
+        "seed": 42,
+        "status": "SUCCEEDED",
+        "best_val_macro_f1": 0.9611157364828387,
+        "epochs": 12,
+        "device": "cuda",
+        "trainable_params": 1561931,
+        "parameters": 1561931,
+        "training_seconds": 311.10614919662476
+      },
+      "config_file": "configs/run.yaml",
+      "config_snapshot": null,
+      "artifact_presence": {
+        "summary.json": true,
+        "metrics.jsonl": true,
+        "stdout.log": false,
+        "stderr.log": false,
+        "predictions": false
+      },
+      "history": "Existing report and CSV; run completed before resume workflow.",
+      "config_source": "configs/run.yaml is a current mutable file, not a verified per-run historical config",
+      "metadata_limitations": [
+        "legacy summary lacks best_epoch field; derived from metrics.jsonl",
+        "no stdout/stderr log",
+        "no per-run resolved_config.yaml",
+        "no optimizer/RNG/sampler state in summary; last.pt contains optimizer but exact legacy resume semantics are not established"
+      ],
+      "derived_best_epoch": 9,
+      "actual_epoch_count": 12
+    }
+  },
+  "audit_conclusion": "BLOCKED_PROTECTED_ASSET for new formal training because 8 exact SHA256 duplicates exist between train and official test manifests; old runs remain immutable legacy results."
+}

@@ -1,0 +1,33 @@
+--- a/v2/aggregate.py
++++ b/v2/aggregate.py
+@@ -21,13 +21,19 @@
+     return float(accuracy_score(y,p)),float(f1_score(y,p,labels=classes,average='macro',zero_division=0))
+ 
+ def bootstrap(values,classes,draws):
+-    y,p=values['y_true'],values['y_pred'];mapping={c:i for i,c in enumerate(classes)};k=len(classes)
++    y,p=values['y_true'],values['y_pred']
++    # Keep predictions outside the scored class set: they contribute false
++    # negatives to scored classes even when their own class has no test support.
++    scored_classes=list(classes)
++    extra_classes=sorted((set(y.tolist())|set(p.tolist()))-set(scored_classes))
++    all_classes=scored_classes+extra_classes
++    mapping={c:i for i,c in enumerate(all_classes)};k=len(all_classes)
+     code=np.array([mapping[int(a)]*k+mapping[int(b)] for a,b in zip(y,p)],dtype=np.int32)
+     result=np.empty(len(draws))
+     for index,draw in enumerate(draws):
+         matrix=np.bincount(code[draw],minlength=k*k).reshape(k,k)
+         denominator=matrix.sum(0)+matrix.sum(1)
+-        result[index]=np.divide(2*np.diag(matrix),denominator,out=np.zeros(k),where=denominator>0).mean()
++        result[index]=np.divide(2*np.diag(matrix),denominator,out=np.zeros(k),where=denominator>0)[:len(scored_classes)].mean()
+     return result
+ 
+ def stratified_draws(y):
+@@ -110,7 +116,7 @@
+                 sample_ids,y,draws=draw_cache[key]
+                 if not np.array_equal(sample_ids,values['sample_id']) or not np.array_equal(y,values['y_true']):raise RuntimeError('Bootstrap sample alignment mismatch.')
+                 b=bootstrap(values,classes,draws);boots.append(b);boot_cache[rid+'__'+view]=b
+-                cm=confusion_matrix(values['y_true'],values['y_pred'],labels=classes)
++                cm=confusion_matrix(values['y_true'],values['y_pred'],labels=list(range(cfg['num_classes'])))
+                 aggregate_cm=cm if aggregate_cm is None else aggregate_cm+cm
+             macro=interval([test_index[rid,view]['macro_f1'] for rid in ids]);acc=interval([test_index[rid,view]['accuracy'] for rid in ids])
+             vals=[s['final_val_macro_f1'] for s in ss]

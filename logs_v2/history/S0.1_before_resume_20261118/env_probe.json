@@ -1,0 +1,271 @@
+{
+  "stage": "S0.1/G0a",
+  "started_at_utc": "2026-11-18T11:57:55.507558+00:00",
+  "finished_at_utc": "2026-11-18T11:58:01.524395+00:00",
+  "elapsed_seconds": 6.016854360001162,
+  "command": "python -B -m v2.gate0 --stage assets",
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]",
+  "platform": "Linux-5.15.0-161-generic-x86_64-with-glibc2.35",
+  "versions": {
+    "torch": "2.12.1+cu130",
+    "torchvision": "0.27.1+cu130",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "cuda": "13.0",
+    "cuda_available": true
+  },
+  "version_drift": {},
+  "software_probe": {
+    "args": [
+      "/opt/conda/bin/python",
+      "-c",
+      "import json,torch,torchvision,scipy,sklearn; print(json.dumps(dict(torch=torch.__version__,torchvision=torchvision.__version__,scipy=scipy.__version__,sklearn=sklearn.__version__,cuda=torch.version.cuda,cuda_available=torch.cuda.is_available())))"
+    ],
+    "returncode": 0,
+    "stdout": "{\"torch\": \"2.12.1+cu130\", \"torchvision\": \"0.27.1+cu130\", \"scipy\": \"1.18.1\", \"sklearn\": \"1.9.1\", \"cuda\": \"13.0\", \"cuda_available\": true}\n",
+    "stderr": ""
+  },
+  "gpu_probe": {
+    "args": [
+      "nvidia-smi",
+      "--query-gpu=name,memory.total,memory.used,utilization.gpu",
+      "--format=csv,noheader"
+    ],
+    "returncode": 0,
+    "stdout": "NVIDIA GeForce RTX 3090, 24576 MiB, 0 MiB, 0 %\n",
+    "stderr": ""
+  },
+  "disk": {
+    "total_bytes": 31526391808,
+    "used_bytes": 18968035328,
+    "free_bytes": 12541579264,
+    "minimum_free_bytes": 15000000000,
+    "unit": "decimal GB (10^9 bytes)"
+  },
+  "data": {
+    "train_classes": [
+      "0",
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "40",
+      "41",
+      "42",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "test_png_count": 12630
+  },
+  "manifests": {
+    "train": {
+      "path": "data/manifests/train.csv",
+      "sha256": "ff2d653332f954e2879c418188b4079385a111fd331a0cd395d184684a4bd5db",
+      "expected_sha256": "ff2d653332f954e2879c418188b4079385a111fd331a0cd395d184684a4bd5db",
+      "rows": 32609,
+      "missing_paths": []
+    },
+    "val": {
+      "path": "data/manifests/val.csv",
+      "sha256": "a89d185f06eb6160cc8a049c916414509f57a709d5a7e823958772e6cd251dea",
+      "expected_sha256": "a89d185f06eb6160cc8a049c916414509f57a709d5a7e823958772e6cd251dea",
+      "rows": 6600,
+      "missing_paths": []
+    },
+    "test": {
+      "path": "data/manifests/test.csv",
+      "sha256": "54491bfcf664678091a087da25539737907bad2367ceb277d9b2cd66ea4186e8",
+      "expected_sha256": "54491bfcf664678091a087da25539737907bad2367ceb277d9b2cd66ea4186e8",
+      "rows": 12630,
+      "missing_paths": []
+    }
+  },
+  "checkpoint_sha256": "6d8a756281b6013f5305400713118761c75d797b913c8962112239e112d5abf9",
+  "expected_checkpoint_sha256": "6d8a756281b6013f5305400713118761c75d797b913c8962112239e112d5abf9",
+  "checks": [
+    {
+      "name": "plan_exists:00_diagnosis.md",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "plan_exists:01_experiment_plan.md",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "plan_exists:02_run_matrix.csv",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "plan_exists:03_result_schema.md",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "plan_exists:04_risk_and_gates.md",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "manifest_sha256:train",
+      "actual": "ff2d653332f954e2879c418188b4079385a111fd331a0cd395d184684a4bd5db",
+      "expected": "ff2d653332f954e2879c418188b4079385a111fd331a0cd395d184684a4bd5db",
+      "passed": true
+    },
+    {
+      "name": "manifest_rows:train",
+      "actual": 32609,
+      "expected": 32609,
+      "passed": true
+    },
+    {
+      "name": "missing_image_paths:train",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "manifest_sha256:val",
+      "actual": "a89d185f06eb6160cc8a049c916414509f57a709d5a7e823958772e6cd251dea",
+      "expected": "a89d185f06eb6160cc8a049c916414509f57a709d5a7e823958772e6cd251dea",
+      "passed": true
+    },
+    {
+      "name": "manifest_rows:val",
+      "actual": 6600,
+      "expected": 6600,
+      "passed": true
+    },
+    {
+      "name": "missing_image_paths:val",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "manifest_sha256:test",
+      "actual": "54491bfcf664678091a087da25539737907bad2367ceb277d9b2cd66ea4186e8",
+      "expected": "54491bfcf664678091a087da25539737907bad2367ceb277d9b2cd66ea4186e8",
+      "passed": true
+    },
+    {
+      "name": "manifest_rows:test",
+      "actual": 12630,
+      "expected": 12630,
+      "passed": true
+    },
+    {
+      "name": "missing_image_paths:test",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "checkpoint_reference_unique",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "checkpoint_sha256",
+      "actual": "6d8a756281b6013f5305400713118761c75d797b913c8962112239e112d5abf9",
+      "expected": "6d8a756281b6013f5305400713118761c75d797b913c8962112239e112d5abf9",
+      "passed": true
+    },
+    {
+      "name": "train_class_directories",
+      "actual": 43,
+      "expected": 43,
+      "passed": true
+    },
+    {
+      "name": "test_png_count",
+      "actual": 12630,
+      "expected": 12630,
+      "passed": true
+    },
+    {
+      "name": "software_probe_returncode",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "cuda_available",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "gpu_probe_returncode",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gpu_rtx3090",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "disk_free_bytes",
+      "actual": 12541579264,
+      "expected_minimum": 15000000000,
+      "passed": false
+    }
+  ],
+  "decision": "STOP",
+  "failed_checks": [
+    "disk_free_bytes"
+  ],
+  "platform_timeout_probe": {
+    "status": "NOT_RUN",
+    "reason": "S0.1 prerequisite failure",
+    "max_minutes": null
+  },
+  "g0b_reproduction": "NOT_RUN",
+  "test_inference_performed": false,
+  "git_commit": null,
+  "commit_note": "F03: create in S0.1; commit in S0.2 only after S0.1 passes."
+}

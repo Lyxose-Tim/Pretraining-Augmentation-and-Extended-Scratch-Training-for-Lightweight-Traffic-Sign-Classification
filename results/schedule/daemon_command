@@ -1,0 +1,1 @@
+/root/experiments/traffic_signs/resume_pipeline.sh --phase 1 --drain --resume --max-tasks-per-batch 7 --max-minutes 120 --stop-admitting-minutes 90 --overlap-allowlist /root/experiments/traffic_signs/results/overlap_allowlist.json --drain 

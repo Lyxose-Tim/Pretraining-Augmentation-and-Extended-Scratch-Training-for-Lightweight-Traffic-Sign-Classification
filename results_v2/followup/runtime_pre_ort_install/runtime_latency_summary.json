@@ -1,0 +1,804 @@
+{
+  "rows_file": "results_v2/followup/runtime_latency.csv",
+  "summary": [
+    {
+      "arch": "efficientnet_b0",
+      "device": "cpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 17.735701026394963,
+      "round_range_ms": 1.9449023623019457,
+      "round_medians_ms": [
+        16.1247022729367,
+        17.735701026394963,
+        18.069604635238647
+      ]
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "cpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 21.99898197936515,
+      "round_range_ms": 2.844588511312999,
+      "round_medians_ms": [
+        19.48958221046875,
+        21.99898197936515,
+        22.33417072178175
+      ]
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 0.8725747745484114,
+      "round_range_ms": 0.7740521741410096,
+      "round_medians_ms": [
+        0.8630921319127083,
+        1.6371443060537179,
+        0.8725747745484114
+      ]
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "compile_fp32_default",
+      "median_of_round_medians_ms": 10.290271895937622,
+      "round_range_ms": 2.036367092902463,
+      "round_medians_ms": [
+        8.294126518691579,
+        10.330493611594042,
+        10.290271895937622
+      ]
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "eager_fp16",
+      "median_of_round_medians_ms": 9.365693905080358,
+      "round_range_ms": 1.5563313104212284,
+      "round_medians_ms": [
+        8.274753269118568,
+        9.831084579539796,
+        9.365693905080358
+      ]
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 7.438845098949969,
+      "round_range_ms": 1.445948821492494,
+      "round_medians_ms": [
+        7.438845098949969,
+        8.835694169004759,
+        7.389745347512265
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "cpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 10.076496793578068,
+      "round_range_ms": 1.4179509490107485,
+      "round_medians_ms": [
+        10.053387152341505,
+        11.471338101352254,
+        10.076496793578068
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "cpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 13.575605330988765,
+      "round_range_ms": 0.7629170330862216,
+      "round_medians_ms": [
+        14.139889006813368,
+        13.376971973727146,
+        13.575605330988765
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 0.6690905320768555,
+      "round_range_ms": 0.10864310897886753,
+      "round_medians_ms": [
+        0.7614841125905514,
+        0.6528410036116838,
+        0.6690905320768555
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "compile_fp32_default",
+      "median_of_round_medians_ms": 3.5060706889877715,
+      "round_range_ms": 1.8156858424966535,
+      "round_medians_ms": [
+        4.772760632137458,
+        2.9570747896408043,
+        3.5060706889877715
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "eager_fp16",
+      "median_of_round_medians_ms": 6.585226904911299,
+      "round_range_ms": 0.45774674974381924,
+      "round_medians_ms": [
+        6.779291555285454,
+        6.321544805541635,
+        6.585226904911299
+      ]
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 5.572462133131921,
+      "round_range_ms": 1.1842592200264335,
+      "round_medians_ms": [
+        5.769287526297073,
+        4.585028306270639,
+        5.572462133131921
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "cpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 5.164982460749646,
+      "round_range_ms": 1.1200063737730188,
+      "round_medians_ms": [
+        4.3203757315253215,
+        5.164982460749646,
+        5.44038210529834
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "cpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 7.15700324314336,
+      "round_range_ms": 0.7132020204638447,
+      "round_medians_ms": [
+        6.724465105993052,
+        7.15700324314336,
+        7.437667126456897
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 0.5950758792459965,
+      "round_range_ms": 0.04738980749001109,
+      "round_medians_ms": [
+        0.6363133573904634,
+        0.5889235499004523,
+        0.5950758792459965
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "compile_fp32_default",
+      "median_of_round_medians_ms": 4.283053999145825,
+      "round_range_ms": 0.3773753779629869,
+      "round_medians_ms": [
+        4.351481317232053,
+        4.283053999145825,
+        3.974105939269066
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "eager_fp16",
+      "median_of_round_medians_ms": 6.139480052515864,
+      "round_range_ms": 0.3466136877735453,
+      "round_medians_ms": [
+        5.869287648238242,
+        6.139480052515864,
+        6.215901336011787
+      ]
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 5.43480137983958,
+      "round_range_ms": 0.070400338930388,
+      "round_medians_ms": [
+        5.43480137983958,
+        5.389887924926977,
+        5.460288263857365
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "cpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 44.083355808009706,
+      "round_range_ms": 1.6744871328895314,
+      "round_medians_ms": [
+        42.657435652799904,
+        44.083355808009706,
+        44.331922785689436
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "cpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 34.12987767563512,
+      "round_range_ms": 2.428589817136526,
+      "round_medians_ms": [
+        32.12357063932965,
+        34.12987767563512,
+        34.552160456466176
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 0.9700533018137018,
+      "round_range_ms": 0.10114949972679221,
+      "round_medians_ms": [
+        0.9261411071444551,
+        0.9700533018137018,
+        1.0272906068712473
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "compile_fp32_default",
+      "median_of_round_medians_ms": 2.1995455818250775,
+      "round_range_ms": 0.7202323758974671,
+      "round_medians_ms": [
+        1.807722388766706,
+        2.1995455818250775,
+        2.527954764664173
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "eager_fp16",
+      "median_of_round_medians_ms": 3.0872539818907776,
+      "round_range_ms": 0.6720075756311417,
+      "round_medians_ms": [
+        2.6311846744890013,
+        3.0872539818907776,
+        3.303192250120143
+      ]
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 2.754509129251043,
+      "round_range_ms": 0.5679669215654335,
+      "round_medians_ms": [
+        2.3367303858200708,
+        2.754509129251043,
+        2.9046973073855042
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "cpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 7.411814496542017,
+      "round_range_ms": 1.1120576318353415,
+      "round_medians_ms": [
+        7.506916521427532,
+        6.39485888959219,
+        7.411814496542017
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "cpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 11.348347864113748,
+      "round_range_ms": 1.3105922487253956,
+      "round_medians_ms": [
+        11.888184247848889,
+        10.577591999123493,
+        11.348347864113748
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "compile_fp32",
+      "median_of_round_medians_ms": 0.6756992808853587,
+      "round_range_ms": 0.05708790384232998,
+      "round_medians_ms": [
+        0.6708007678389549,
+        0.6756992808853587,
+        0.7278886716812849
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "compile_fp32_default",
+      "median_of_round_medians_ms": 3.9458592825879655,
+      "round_range_ms": 1.342369744864603,
+      "round_medians_ms": [
+        4.688652983556191,
+        3.3462832386915884,
+        3.9458592825879655
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "eager_fp16",
+      "median_of_round_medians_ms": 6.875055871593456,
+      "round_range_ms": 0.5908204723770423,
+      "round_medians_ms": [
+        7.2336456924676895,
+        6.642825220090647,
+        6.875055871593456
+      ]
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "eager_fp32",
+      "median_of_round_medians_ms": 6.092623548271756,
+      "round_range_ms": 0.943452861780921,
+      "round_medians_ms": [
+        6.092623548271756,
+        5.58959156430016,
+        6.533044426081081
+      ]
+    }
+  ],
+  "unavailable_variants": [
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "resnet18",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 1,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "resnet18",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 2,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v3_small",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "mobilenet_v2",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "efficientnet_b0",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "ort_trt_fp16",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "resnet18",
+      "device": "gpu",
+      "variant": "ort_cuda_fp32",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    },
+    {
+      "arch": "resnet18",
+      "device": "cpu",
+      "variant": "ort_cpu_fp32",
+      "round": 3,
+      "reason": "No module named 'onnx'",
+      "onnx": null,
+      "onnxruntime": null
+    }
+  ],
+  "baseline_ratio_vs_efficiency_csv": [
+    {
+      "arch": "mobilenet_v3_small",
+      "retested_cpu_median_ms": 7.15700324314336,
+      "efficiency_csv_cpu_median_ms": 4.363638724510868,
+      "ratio": 1.6401456891795294
+    },
+    {
+      "arch": "shufflenet_v2_x1_0",
+      "retested_cpu_median_ms": 11.348347864113748,
+      "efficiency_csv_cpu_median_ms": 7.529494386011113,
+      "ratio": 1.5071859121374207
+    },
+    {
+      "arch": "mobilenet_v2",
+      "retested_cpu_median_ms": 13.575605330988765,
+      "efficiency_csv_cpu_median_ms": 9.661172387034943,
+      "ratio": 1.405171627949305
+    },
+    {
+      "arch": "efficientnet_b0",
+      "retested_cpu_median_ms": 21.99898197936515,
+      "efficiency_csv_cpu_median_ms": 14.573940992510567,
+      "ratio": 1.5094737923441748
+    },
+    {
+      "arch": "resnet18",
+      "retested_cpu_median_ms": 34.12987767563512,
+      "efficiency_csv_cpu_median_ms": 24.28886706242338,
+      "ratio": 1.4051654854020135
+    }
+  ]
+}

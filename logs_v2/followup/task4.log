@@ -1,0 +1,2 @@
+Task 4 exports completed from existing images, saved predictions, and aggregate/per_class.csv. No model weights loaded and no new test access recorded.
+Outputs are under results_v2/followup/qualitative/.

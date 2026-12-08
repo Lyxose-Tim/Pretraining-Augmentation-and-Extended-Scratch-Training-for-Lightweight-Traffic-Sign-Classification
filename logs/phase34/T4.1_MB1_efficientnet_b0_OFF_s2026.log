@@ -1,0 +1,46 @@
+[2026-11-10T04:35:32.835120+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'MB1_efficientnet_b0_OFF', '--seed', '2026', '--model', 'efficientnet_b0', '--config', '/root/experiments/traffic_signs/results/schedule/config_T4.1_MB1_efficientnet_b0_OFF_s2026.yaml']
+running MB1_efficientnet_b0_OFF 2026
+[2026-11-10T05:04:53.148533+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/scripts/evaluate_legacy.py', '--allowlist', '/root/experiments/traffic_signs/results/overlap_allowlist.json', '--variants', 'MB1_efficientnet_b0_OFF', '--seeds', '2026', '--model', 'efficientnet_b0', '--config', '/root/experiments/traffic_signs/results/schedule/eval_config_T4.1_MB1_efficientnet_b0_OFF_s2026.yaml']
+{
+  "output": "/root/experiments/traffic_signs/results/aggregate/test_results_extended.csv",
+  "runs": [
+    {
+      "run_id": "MB1_efficientnet_b0_OFF_s2026",
+      "variant": "MB1_efficientnet_b0_OFF",
+      "seed": 2026,
+      "checkpoint_hash": "31d5f8a6e76a7317a3f16bae626c3f8b1eb4f549dd6e47d5480af06aa0c96564",
+      "code_fingerprint": "118d9ba7b38ffc67db3959f301ec7053b120eb18d2867b1d3eae42ce1de4892a",
+      "prediction_file": "/root/experiments/traffic_signs/results/aggregate/predictions/MB1_efficientnet_b0_OFF_s2026.jsonl",
+      "dataset_views": {
+        "test_official_full": {
+          "accuracy": 0.9866191607284244,
+          "macro_f1": 0.9819075577359168,
+          "class14_recall": 1.0,
+          "class14_f1": 0.989010989010989,
+          "class14_support": 270,
+          "n": 12630
+        },
+        "test_nonoverlap_sensitivity": {
+          "accuracy": 0.9866106797654888,
+          "macro_f1": 0.9818998427654989,
+          "class14_recall": 1.0,
+          "class14_f1": 0.9886792452830189,
+          "class14_support": 262,
+          "n": 12622
+        }
+      },
+      "excluded_test_sample_ids": [
+        "00666",
+        "02291",
+        "03546",
+        "03594",
+        "04548",
+        "09384",
+        "09575",
+        "11906"
+      ],
+      "excluded_count": 8,
+      "elapsed_seconds": 4.22526741027832
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+[2026-11-11T10:31:07.911560+00:00] command=['/opt/conda/bin/python', '/root/experiments/traffic_signs/pipeline.py', '--phase', 'train', '--variant', 'PS1_B2', '--seed', '42', '--model', 'mobilenet_v3_small', '--config', '/root/experiments/traffic_signs/results/schedule/config_T4.2_PS1_B2_s42.yaml']
+running PS1_B2 42

@@ -1,0 +1,25 @@
+{
+  "status": "P0_TRAINING_COMPLETE",
+  "pid": 46116,
+  "created_at_utc": "2026-11-18T14:51:35.658759+00:00",
+  "updated_at_utc": "2026-11-19T17:59:38.976078+00:00",
+  "poll_seconds": 30,
+  "trigger": "pilot_execution.status == PILOT_COMPLETE AND G1 PASS AND pilot lock released",
+  "next_step": "S3.1",
+  "scope": "Automatic P0 training through S7.1; no test inference; stops on failed gate",
+  "source_dir": "/tmp/traffic_signs_followup_20261118",
+  "child_pid": null,
+  "pilot_status": "PILOT_COMPLETE",
+  "pilot_stage": "S2.4",
+  "command": [
+    "/opt/conda/bin/python",
+    "-B",
+    "-m",
+    "v2.advance_training",
+    "--max-minutes",
+    "600"
+  ],
+  "triggered_at_utc": "2026-11-18T15:04:05.796743+00:00",
+  "returncode": 0,
+  "finished_at_utc": "2026-11-19T17:59:38.976066+00:00"
+}

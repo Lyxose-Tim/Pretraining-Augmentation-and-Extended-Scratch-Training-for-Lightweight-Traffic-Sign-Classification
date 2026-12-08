@@ -1,0 +1,18 @@
+{
+  "pilot_status": "RUNNING",
+  "stage": "S2.3",
+  "runs_complete": 11,
+  "runs_total": 12,
+  "running": [
+    {
+      "run_id": "P_S3_ls0.1_s202",
+      "epochs_done": 5,
+      "epochs_total": 30
+    }
+  ],
+  "epochs_complete": 335,
+  "epochs_total": 360,
+  "recent_median_seconds_per_epoch": 24.216813461040147,
+  "remaining_minutes": 10.090338942100061,
+  "post_pilot_P0_training_budget_gpu_hours": 22.86
+}

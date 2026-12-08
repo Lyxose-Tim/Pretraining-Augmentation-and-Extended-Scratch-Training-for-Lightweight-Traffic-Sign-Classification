@@ -1,0 +1,12 @@
+torch==2.12.1
+torchvision==0.27.1
+numpy>=2.0
+Pillow
+PyYAML
+pandas
+scipy
+scikit-learn
+matplotlib
+# runtime study only (v2/followup.py --runtime)
+onnx==1.19.1
+onnxruntime-gpu==1.32.0

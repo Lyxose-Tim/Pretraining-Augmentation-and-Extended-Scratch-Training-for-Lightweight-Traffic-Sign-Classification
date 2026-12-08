@@ -1,0 +1,47 @@
+[
+  {
+    "arch": "mobilenet_v3_small",
+    "device": "gpu",
+    "variant": "ort_trt_fp16",
+    "round": 2,
+    "reason": "TensorRT provider failed to load required TensorRT libraries.",
+    "onnx": "1.19.1",
+    "onnxruntime": "1.32.0"
+  },
+  {
+    "arch": "shufflenet_v2_x1_0",
+    "device": "gpu",
+    "variant": "ort_trt_fp16",
+    "round": 2,
+    "reason": "TensorRT provider failed to load required TensorRT libraries.",
+    "onnx": "1.19.1",
+    "onnxruntime": "1.32.0"
+  },
+  {
+    "arch": "mobilenet_v2",
+    "device": "gpu",
+    "variant": "ort_trt_fp16",
+    "round": 2,
+    "reason": "TensorRT provider failed to load required TensorRT libraries.",
+    "onnx": "1.19.1",
+    "onnxruntime": "1.32.0"
+  },
+  {
+    "arch": "efficientnet_b0",
+    "device": "gpu",
+    "variant": "ort_trt_fp16",
+    "round": 2,
+    "reason": "TensorRT provider failed to load required TensorRT libraries.",
+    "onnx": "1.19.1",
+    "onnxruntime": "1.32.0"
+  },
+  {
+    "arch": "resnet18",
+    "device": "gpu",
+    "variant": "ort_trt_fp16",
+    "round": 2,
+    "reason": "TensorRT provider failed to load required TensorRT libraries.",
+    "onnx": "1.19.1",
+    "onnxruntime": "1.32.0"
+  }
+]
