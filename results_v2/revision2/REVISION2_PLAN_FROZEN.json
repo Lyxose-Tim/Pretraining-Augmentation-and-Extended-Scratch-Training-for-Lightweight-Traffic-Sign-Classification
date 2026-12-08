@@ -1,0 +1,8 @@
+{
+    "plan_sha256":  "fa4604b4c32607137a063c95d1139eb4bdc21e7fada56d787ad1114b5303df55",
+    "experiment_plan_sha256":  "df778e362e4e4a794fc34414cd31d1efabc75c5b1d24c074344aaad698c11d51",
+    "git_commit":  "ae0c3420e27b92a15782fb89c4fd8414d36984dcfcf562e870078cff7e038edc",
+    "protocol_sha256":  "737358a52ae997c2a7a1231369109f6426dfa0b36bdf9b580f693d0351a86341",
+    "started_at_utc":  "2026-12-08T17:45:10.6813838Z",
+    "label":  "post hoc revision 2; not part of the 2026-11-18 preregistered protocol"
+}
