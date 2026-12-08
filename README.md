@@ -80,3 +80,7 @@ python -m unittest discover -s v2/tests -t .
   - model checkpoints (`*.pt`);
   - predictions on corrupted images (`results_v2/robust_preds/`, ~180 MB);
   - third-party article full texts used to check the literature numbers (`logs_v2/literature/`), so `v2/literature_table.py` cannot be rerun from this repository.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The datasets keep their own licences and are not covered by it.
