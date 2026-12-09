@@ -1,0 +1,3 @@
+run_id,condition,computed,recorded,abs_delta,status,source
+E2_mnv3s_V111_s42,blur_1.0,0.9459795422529701,0.9459795422529701,0.0,PASS,results_v2/aggregate/robustness.csv
+E2_mnv3s_V111_s42,noise_0.03_seed11,0.9483130186142857,0.9483130186142857,0.0,PASS,results_v2/aggregate/robustness.csv
