@@ -77,9 +77,9 @@ def fig2():
         for cid in ids:
             lines.append(("row", (cid, src[cid], col, mk)))
     nrow = len(lines)
-    H = 0.172 * nrow + 0.62
+    H = 0.14 * nrow + 0.6
     fig = plt.figure(figsize=(7.0, H))
-    ax = fig.add_axes([0.385, 0.62 / H * 0.62, 0.30, 0.172 * nrow / H])
+    ax = fig.add_axes([0.385, 0.6 / H * 0.62, 0.30, 0.14 * nrow / H])
     ax.set_ylim(-0.6, nrow - 0.4)
     tr = blended_transform_factory(fig.transFigure, ax.transData)
     kw = dict(va="center", fontsize=FS, color=INK, transform=tr)
@@ -167,7 +167,7 @@ def fig3():
                                  ci_high_pp=float(r["ci_high_pp"]), source=f"contrasts_revision2.csv:B2_{fam}{mag}_other_{oth}"))
     wcsv("fig3b_magnitude.csv", grid)
 
-    fig = plt.figure(figsize=(7.0, 2.35))
+    fig = plt.figure(figsize=(7.0, 2.1))
     axs = [fig.add_axes([0.065, 0.17, 0.19, 0.68]), fig.add_axes([0.27, 0.17, 0.19, 0.68])]
     for j, (ax, pol, ttl) in enumerate(zip(axs, ("none", "both"), ("No augmentation", "Both augmentations"))):
         for init, col, mk, lab in (("scratch", RED, "o", "Scratch"), ("pre", BLUE, "D", "Pretrained")):
@@ -299,7 +299,7 @@ def fig4():
     eff, size = fig4_data()
     short = {"Brightness/contrast 0.6, 1.4": "Bright./contrast out", "Gaussian blur": "Blur", "Gaussian noise": "Noise",
              "Rotation 12–24°": "Rotation 12–24°", "Translation 10–15%": "Translation 10–15%", "Scale 0.8, 1.25": "Scale 0.8, 1.25"}
-    fig = plt.figure(figsize=(3.45, 2.3))
+    fig = plt.figure(figsize=(3.45, 2.05))
     labels = [r[0] for r in COND_ROWS]
     ys = list(range(len(labels)))[::-1]
     xl = {"g": (-1.5, 11.5), "b": (-1.2, 1.2), "g×b": (-1.2, 2.6)}
@@ -414,7 +414,7 @@ def fig5_data():
 
 def fig5():
     sid, tiles, info, curves, gains = fig5_data()
-    fig = plt.figure(figsize=(7.0, 2.05))
+    fig = plt.figure(figsize=(7.0, 1.85))
     # (a) thumbnails: native resolution (top) and model input (bottom)
     native = Image.open(os.path.join(QUAL, f"{sid}__clean__native.png")).convert("RGB")
     x0, tw, th, tg = 0.0, 0.066, 0.30, 0.006
@@ -500,7 +500,7 @@ def fig6():
     b = rcsv(REV, "runtime_batch_sweep.csv")
     s = rcsv(REV, "runtime_session_summary.csv")
     rows = []
-    fig = plt.figure(figsize=(3.45, 3.35))
+    fig = plt.figure(figsize=(3.45, 3.0))
     ax = fig.add_axes([0.15, 0.6, 0.82, 0.33])
     var = {"eager_fp32": ("Eager FP32", RED, "o", "-"), "compile_fp32": ("CUDA graphs", BLUE, "D", "-"),
            "ort_cuda_fp32": ("ONNX Runtime", GREEN, "s", "-")}
@@ -524,7 +524,7 @@ def fig6():
     hs += [Line2D([], [], color=GREY, lw=0.9, marker="o", ms=2.8), Line2D([], [], color=GREY, lw=0.9, ls=(0, (3, 2)), marker="o", ms=2.8, mfc="white")]
     ax.legend(hs, [v[0] for v in var.values()] + ["MobileNetV3-Small", "ResNet18"], loc="upper left", frameon=False,
               fontsize=FS_S - 1.0, ncol=2, handlelength=1.8, handletextpad=0.3, labelspacing=0.15, columnspacing=0.6, borderaxespad=0.1)
-    fig.text(0.0, 0.995, "(a)  GPU latency versus batch size (FP32)", fontsize=FS, weight="bold", va="top")
+    fig.text(0.0, 0.995, "(a)  GPU time per batch versus batch size (FP32)", fontsize=FS, weight="bold", va="top")
 
     ax = fig.add_axes([0.32, 0.09, 0.65, 0.36])
     order = G.ORDER

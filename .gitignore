@@ -18,6 +18,10 @@ results_v2/robust_preds/
 !results_v2/preds/*__test_clean.npz
 !results_v2/followup/preds/*__test_clean.npz
 !results_v2/revision2/preds/*__test_clean.npz
+!results_v2/runs/*/val_pred.npz
+!results_v2/followup/runs/*/val_pred.npz
+!results_v2/revision2/runs/*/val_pred.npz
+!results_v2/robust_ypred/*.npz
 
 # ---- superseded partial delivery of the follow-up (final copy: results_v2/followup/)
 results_v2/followup_snapshot_2026-12-05_partial/
