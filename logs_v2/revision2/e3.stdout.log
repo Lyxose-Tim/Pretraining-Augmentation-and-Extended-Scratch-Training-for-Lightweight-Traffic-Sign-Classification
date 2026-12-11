@@ -1,0 +1,25 @@
+RUNTIME_DONE runtime_cpu_threads.csv arch=mobilenet_v3_small threads=1 variant=cpu_eager_fp32 graph_optimization=
+RUNTIME_DONE runtime_cpu_threads.csv arch=mobilenet_v3_small threads=1 variant=ort_cpu_fp32 graph_optimization=ORT_DISABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=mobilenet_v3_small threads=1 variant=ort_cpu_fp32 graph_optimization=ORT_ENABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=mobilenet_v3_small threads=2 variant=cpu_eager_fp32 graph_optimization=
+RUNTIME_DONE runtime_cpu_threads.csv arch=mobilenet_v3_small threads=2 variant=ort_cpu_fp32 graph_optimization=ORT_DISABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=mobilenet_v3_small threads=2 variant=ort_cpu_fp32 graph_optimization=ORT_ENABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=mobilenet_v3_small threads=4 variant=cpu_eager_fp32 graph_optimization=
+RUNTIME_DONE runtime_cpu_threads.csv arch=mobilenet_v3_small threads=4 variant=ort_cpu_fp32 graph_optimization=ORT_DISABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=mobilenet_v3_small threads=4 variant=ort_cpu_fp32 graph_optimization=ORT_ENABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=mobilenet_v3_small threads=8 variant=cpu_eager_fp32 graph_optimization=
+RUNTIME_DONE runtime_cpu_threads.csv arch=mobilenet_v3_small threads=8 variant=ort_cpu_fp32 graph_optimization=ORT_DISABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=mobilenet_v3_small threads=8 variant=ort_cpu_fp32 graph_optimization=ORT_ENABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=resnet18 threads=1 variant=cpu_eager_fp32 graph_optimization=
+RUNTIME_DONE runtime_cpu_threads.csv arch=resnet18 threads=1 variant=ort_cpu_fp32 graph_optimization=ORT_DISABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=resnet18 threads=1 variant=ort_cpu_fp32 graph_optimization=ORT_ENABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=resnet18 threads=2 variant=cpu_eager_fp32 graph_optimization=
+RUNTIME_DONE runtime_cpu_threads.csv arch=resnet18 threads=2 variant=ort_cpu_fp32 graph_optimization=ORT_DISABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=resnet18 threads=2 variant=ort_cpu_fp32 graph_optimization=ORT_ENABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=resnet18 threads=4 variant=cpu_eager_fp32 graph_optimization=
+RUNTIME_DONE runtime_cpu_threads.csv arch=resnet18 threads=4 variant=ort_cpu_fp32 graph_optimization=ORT_DISABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=resnet18 threads=4 variant=ort_cpu_fp32 graph_optimization=ORT_ENABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=resnet18 threads=8 variant=cpu_eager_fp32 graph_optimization=
+RUNTIME_DONE runtime_cpu_threads.csv arch=resnet18 threads=8 variant=ort_cpu_fp32 graph_optimization=ORT_DISABLE_ALL
+RUNTIME_DONE runtime_cpu_threads.csv arch=resnet18 threads=8 variant=ort_cpu_fp32 graph_optimization=ORT_ENABLE_ALL
+REV2_JOB_COMPLETE

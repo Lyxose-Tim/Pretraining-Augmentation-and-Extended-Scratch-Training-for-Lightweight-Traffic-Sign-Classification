@@ -6,6 +6,8 @@ results/aggregate/robustness_predictions/
 # ---- v2 bulky artefacts (model weights and corrupted-image predictions)
 results_v2/runs/*/checkpoints/
 results_v2/followup/runs/*/checkpoints/
+results_v2/revision2/runs/*/checkpoints/
+results_v2/revision2/robust_preds/
 results_v2/robust_preds/
 *.pt
 *.pth
@@ -15,6 +17,7 @@ results_v2/robust_preds/
 *.npz
 !results_v2/preds/*__test_clean.npz
 !results_v2/followup/preds/*__test_clean.npz
+!results_v2/revision2/preds/*__test_clean.npz
 
 # ---- superseded partial delivery of the follow-up (final copy: results_v2/followup/)
 results_v2/followup_snapshot_2026-12-05_partial/

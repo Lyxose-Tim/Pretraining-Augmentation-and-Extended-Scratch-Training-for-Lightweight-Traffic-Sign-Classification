@@ -1,0 +1,1771 @@
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V000_s42 macro_f1=0.9022111784805669
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V000_s2026 macro_f1=0.9082801202999785
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V000_s3407 macro_f1=0.9064388198429971
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V000_s1337 macro_f1=0.9104955478828594
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V000_s9001 macro_f1=0.9080663843613277
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V001_s42 macro_f1=0.9088942186381571
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V001_s2026 macro_f1=0.9205428565345671
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V001_s3407 macro_f1=0.9126787764923029
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V001_s1337 macro_f1=0.9173634861268348
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V001_s9001 macro_f1=0.9094778529276296
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V010_s42 macro_f1=0.9564340228105099
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V010_s2026 macro_f1=0.9400381047764571
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V010_s3407 macro_f1=0.9465168914042974
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V010_s1337 macro_f1=0.9556862564108581
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V010_s9001 macro_f1=0.9294994064842538
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V011_s42 macro_f1=0.9530262023946273
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V011_s2026 macro_f1=0.9483581996855682
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V011_s3407 macro_f1=0.9466737440547
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V011_s1337 macro_f1=0.9459068705087208
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V011_s9001 macro_f1=0.9478807265758835
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V100_s42 macro_f1=0.9508357528127829
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V100_s2026 macro_f1=0.9474790039746396
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V100_s3407 macro_f1=0.9629022145467209
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V100_s1337 macro_f1=0.9591126206206345
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V100_s9001 macro_f1=0.941285513506292
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V101_s42 macro_f1=0.9554748548608076
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V101_s2026 macro_f1=0.9563890696572375
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V101_s3407 macro_f1=0.9520584665023879
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V101_s1337 macro_f1=0.947799600632837
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V101_s9001 macro_f1=0.938589028429616
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V110_s42 macro_f1=0.9723722454103967
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V110_s2026 macro_f1=0.9675827719408007
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V110_s3407 macro_f1=0.9728808321252753
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V110_s1337 macro_f1=0.9665959788703274
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V110_s9001 macro_f1=0.9643884725748433
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V111_s42 macro_f1=0.9807165885243628
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V111_s2026 macro_f1=0.9622086482404372
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V111_s3407 macro_f1=0.9729718838892032
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V111_s1337 macro_f1=0.970325256822974
+D_DONE suite=geometric condition=rot_8 run=E2_mnv3s_V111_s9001 macro_f1=0.969179308610389
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V100_s314 macro_f1=0.9505073766210916
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V100_s1618 macro_f1=0.9524293984293728
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V100_s2718 macro_f1=0.9532697877150865
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V100_s4242 macro_f1=0.9511154360381532
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V100_s8086 macro_f1=0.9583839625514609
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V101_s314 macro_f1=0.9472983542917103
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V101_s1618 macro_f1=0.943155180578755
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V101_s2718 macro_f1=0.9447648197636767
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V101_s4242 macro_f1=0.9520575497315972
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V101_s8086 macro_f1=0.9423255706373234
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V110_s314 macro_f1=0.9768836738713496
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V110_s1618 macro_f1=0.9722049873848301
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V110_s2718 macro_f1=0.9658293536383236
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V110_s4242 macro_f1=0.9658884310790171
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V110_s8086 macro_f1=0.9628522065491194
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V111_s314 macro_f1=0.9697123596481331
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V111_s1618 macro_f1=0.972303852093247
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V111_s2718 macro_f1=0.9711016979491667
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V111_s4242 macro_f1=0.9763702756077588
+D_DONE suite=geometric condition=rot_8 run=E16_mnv3s_V111_s8086 macro_f1=0.9743561213581196
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V000_s42 macro_f1=0.857215578310243
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V000_s2026 macro_f1=0.8319483421693693
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V000_s3407 macro_f1=0.8500590367860242
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V000_s1337 macro_f1=0.8371869489279149
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V000_s9001 macro_f1=0.8536980827983557
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V001_s42 macro_f1=0.8530253225708067
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V001_s2026 macro_f1=0.8668237034577699
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V001_s3407 macro_f1=0.8610925854286876
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V001_s1337 macro_f1=0.8630733990965241
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V001_s9001 macro_f1=0.8640028513720962
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V010_s42 macro_f1=0.9376820836198243
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V010_s2026 macro_f1=0.9192782741972986
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V010_s3407 macro_f1=0.9252110491709501
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V010_s1337 macro_f1=0.9271029719219571
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V010_s9001 macro_f1=0.9075773125750556
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V011_s42 macro_f1=0.9304095256227658
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V011_s2026 macro_f1=0.92411584050303
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V011_s3407 macro_f1=0.9200448621709114
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V011_s1337 macro_f1=0.9197430339539149
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V011_s9001 macro_f1=0.9277413639273754
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V100_s42 macro_f1=0.9117849405877904
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V100_s2026 macro_f1=0.9091156396040735
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V100_s3407 macro_f1=0.928031429708703
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V100_s1337 macro_f1=0.934195132639098
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V100_s9001 macro_f1=0.9085261389063244
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V101_s42 macro_f1=0.9199726111667311
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V101_s2026 macro_f1=0.9227789723263954
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V101_s3407 macro_f1=0.9105879179653305
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V101_s1337 macro_f1=0.9138428255148995
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V101_s9001 macro_f1=0.8992169903341813
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V110_s42 macro_f1=0.9619715998541764
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V110_s2026 macro_f1=0.9514958412923273
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V110_s3407 macro_f1=0.9590147812919985
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V110_s1337 macro_f1=0.9522430994103483
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V110_s9001 macro_f1=0.9446081933263988
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V111_s42 macro_f1=0.9701341142326992
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V111_s2026 macro_f1=0.9511093913173224
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V111_s3407 macro_f1=0.9581860525181789
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V111_s1337 macro_f1=0.9554549216288414
+D_DONE suite=geometric condition=rot_12 run=E2_mnv3s_V111_s9001 macro_f1=0.952524029580073
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V100_s314 macro_f1=0.9173695710244123
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V100_s1618 macro_f1=0.9145471766796943
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V100_s2718 macro_f1=0.9287190298357357
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V100_s4242 macro_f1=0.924609987875995
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V100_s8086 macro_f1=0.931756603411797
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V101_s314 macro_f1=0.9071783713415492
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V101_s1618 macro_f1=0.9149132970617359
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V101_s2718 macro_f1=0.9113374481146914
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V101_s4242 macro_f1=0.9246679873971911
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V101_s8086 macro_f1=0.9028270477550546
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V110_s314 macro_f1=0.9633486520880353
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V110_s1618 macro_f1=0.9593922178502611
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V110_s2718 macro_f1=0.9490357086081752
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V110_s4242 macro_f1=0.9479504193501944
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V110_s8086 macro_f1=0.9491939884102869
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V111_s314 macro_f1=0.9545084248696616
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V111_s1618 macro_f1=0.9585058964831465
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V111_s2718 macro_f1=0.95170811428225
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V111_s4242 macro_f1=0.9602309712292864
+D_DONE suite=geometric condition=rot_12 run=E16_mnv3s_V111_s8086 macro_f1=0.9630044389811551
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V000_s42 macro_f1=0.7618146595048352
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V000_s2026 macro_f1=0.728378649597966
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V000_s3407 macro_f1=0.745815582130559
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V000_s1337 macro_f1=0.7346434936114022
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V000_s9001 macro_f1=0.757119481596238
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V001_s42 macro_f1=0.7697155884222507
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V001_s2026 macro_f1=0.7774894050847626
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V001_s3407 macro_f1=0.7586054782482406
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V001_s1337 macro_f1=0.7628752396595044
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V001_s9001 macro_f1=0.7728612503472182
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V010_s42 macro_f1=0.8959432425615987
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V010_s2026 macro_f1=0.8769035057724419
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V010_s3407 macro_f1=0.8871852040883453
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V010_s1337 macro_f1=0.8716902110135153
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V010_s9001 macro_f1=0.8542916286750862
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V011_s42 macro_f1=0.8878694606145817
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V011_s2026 macro_f1=0.8876560865764455
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V011_s3407 macro_f1=0.886816550255103
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V011_s1337 macro_f1=0.8928514909566913
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V011_s9001 macro_f1=0.8932960379275272
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V100_s42 macro_f1=0.8501630700414723
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V100_s2026 macro_f1=0.8522748524221663
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V100_s3407 macro_f1=0.8538086886251924
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V100_s1337 macro_f1=0.8780862711728544
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V100_s9001 macro_f1=0.8428279096176579
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V101_s42 macro_f1=0.8727579559326668
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V101_s2026 macro_f1=0.8612498907239514
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V101_s3407 macro_f1=0.8447365996620131
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V101_s1337 macro_f1=0.8666443625226259
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V101_s9001 macro_f1=0.8255881514871017
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V110_s42 macro_f1=0.926609195669633
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V110_s2026 macro_f1=0.9191823436813766
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V110_s3407 macro_f1=0.9322918673090694
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V110_s1337 macro_f1=0.9216366946203065
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V110_s9001 macro_f1=0.9151726526068601
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V111_s42 macro_f1=0.946734565370596
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V111_s2026 macro_f1=0.9245188100652387
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V111_s3407 macro_f1=0.9321871561875045
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V111_s1337 macro_f1=0.9317527888201466
+D_DONE suite=geometric condition=rot_16 run=E2_mnv3s_V111_s9001 macro_f1=0.9253705380587687
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V100_s314 macro_f1=0.8500753173301859
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V100_s1618 macro_f1=0.857609499459347
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V100_s2718 macro_f1=0.8678876785911662
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V100_s4242 macro_f1=0.847143755695955
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V100_s8086 macro_f1=0.8662480252256933
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V101_s314 macro_f1=0.8222077403614241
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V101_s1618 macro_f1=0.8663315661531664
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V101_s2718 macro_f1=0.8379637519448734
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V101_s4242 macro_f1=0.8848988140173042
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V101_s8086 macro_f1=0.8382494700343864
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V110_s314 macro_f1=0.9385729481420227
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V110_s1618 macro_f1=0.9317024423240159
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V110_s2718 macro_f1=0.9280900371263278
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V110_s4242 macro_f1=0.917162495667445
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V110_s8086 macro_f1=0.9317581087359226
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V111_s314 macro_f1=0.9282864292764317
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V111_s1618 macro_f1=0.9397803959986921
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V111_s2718 macro_f1=0.9285524670390869
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V111_s4242 macro_f1=0.9343179667756042
+D_DONE suite=geometric condition=rot_16 run=E16_mnv3s_V111_s8086 macro_f1=0.9337237441081548
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V000_s42 macro_f1=0.45959673382208516
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V000_s2026 macro_f1=0.4166470261785477
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V000_s3407 macro_f1=0.4329394453263266
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V000_s1337 macro_f1=0.4156457369814979
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V000_s9001 macro_f1=0.43549976110961286
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V001_s42 macro_f1=0.44364681423431596
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V001_s2026 macro_f1=0.4319293412983398
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V001_s3407 macro_f1=0.4580438263154262
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V001_s1337 macro_f1=0.440433864209351
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V001_s9001 macro_f1=0.4308299581587085
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V010_s42 macro_f1=0.6409689738066178
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V010_s2026 macro_f1=0.6083003406871119
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V010_s3407 macro_f1=0.6214454613002757
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V010_s1337 macro_f1=0.6151535486463249
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V010_s9001 macro_f1=0.5593123724678062
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V011_s42 macro_f1=0.6230921443670631
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V011_s2026 macro_f1=0.6508585201881925
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V011_s3407 macro_f1=0.6384155060214387
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V011_s1337 macro_f1=0.6452080123100683
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V011_s9001 macro_f1=0.6338080599059971
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V100_s42 macro_f1=0.6057950565365946
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V100_s2026 macro_f1=0.5945047127447467
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V100_s3407 macro_f1=0.6012585736149917
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V100_s1337 macro_f1=0.6178021405237455
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V100_s9001 macro_f1=0.5860614125995267
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V101_s42 macro_f1=0.5989953575540917
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V101_s2026 macro_f1=0.6062529142493588
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V101_s3407 macro_f1=0.6034307873475128
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V101_s1337 macro_f1=0.5901922603038868
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V101_s9001 macro_f1=0.5520905211406759
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V110_s42 macro_f1=0.7267831362392214
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V110_s2026 macro_f1=0.7001931239022472
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V110_s3407 macro_f1=0.7940092978563549
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V110_s1337 macro_f1=0.7285733963441291
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V110_s9001 macro_f1=0.7536952998780251
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V111_s42 macro_f1=0.8067802525070638
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V111_s2026 macro_f1=0.7244963326835439
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V111_s3407 macro_f1=0.7379417016926677
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V111_s1337 macro_f1=0.7755949338175596
+D_DONE suite=geometric condition=rot_24 run=E2_mnv3s_V111_s9001 macro_f1=0.76508539412465
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V100_s314 macro_f1=0.6011294129733584
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V100_s1618 macro_f1=0.6409632890356374
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V100_s2718 macro_f1=0.5641782676372266
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V100_s4242 macro_f1=0.5421644628939699
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V100_s8086 macro_f1=0.6008196050723306
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V101_s314 macro_f1=0.5558138927605334
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V101_s1618 macro_f1=0.6345739030172415
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V101_s2718 macro_f1=0.5828666257685438
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V101_s4242 macro_f1=0.6545997748577347
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V101_s8086 macro_f1=0.5450026593867671
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V110_s314 macro_f1=0.7684323527411555
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V110_s1618 macro_f1=0.784713959531539
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V110_s2718 macro_f1=0.7293491219332262
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V110_s4242 macro_f1=0.7387101074320934
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V110_s8086 macro_f1=0.7649115679603596
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V111_s314 macro_f1=0.7452328849259426
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V111_s1618 macro_f1=0.7895020847221432
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V111_s2718 macro_f1=0.7380069645530387
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V111_s4242 macro_f1=0.7426012737398865
+D_DONE suite=geometric condition=rot_24 run=E16_mnv3s_V111_s8086 macro_f1=0.7313224476664621
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V000_s42 macro_f1=0.8727904837101047
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V000_s2026 macro_f1=0.8920320074663955
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V000_s3407 macro_f1=0.8948344707593833
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V000_s1337 macro_f1=0.9112375917197189
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V000_s9001 macro_f1=0.8865045202327333
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V001_s42 macro_f1=0.8834527607845511
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V001_s2026 macro_f1=0.8883788653675181
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V001_s3407 macro_f1=0.8877014935539296
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V001_s1337 macro_f1=0.8901102958532761
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V001_s9001 macro_f1=0.894609241451464
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V010_s42 macro_f1=0.9649676301587887
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V010_s2026 macro_f1=0.9578790666761546
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V010_s3407 macro_f1=0.9564465185766114
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V010_s1337 macro_f1=0.9667620112165471
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V010_s9001 macro_f1=0.9452795429696825
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V011_s42 macro_f1=0.9651471924056566
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V011_s2026 macro_f1=0.9614791288699914
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V011_s3407 macro_f1=0.9627323789753068
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V011_s1337 macro_f1=0.9635105165739645
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V011_s9001 macro_f1=0.956870975208787
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V100_s42 macro_f1=0.9560356340426224
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V100_s2026 macro_f1=0.9528653175078307
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V100_s3407 macro_f1=0.9624143074970426
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V100_s1337 macro_f1=0.9567008810003297
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V100_s9001 macro_f1=0.9526032732590429
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V101_s42 macro_f1=0.9527081453469749
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V101_s2026 macro_f1=0.9578455428891887
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V101_s3407 macro_f1=0.9562362878609101
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V101_s1337 macro_f1=0.9498036609771753
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V101_s9001 macro_f1=0.94527068366368
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V110_s42 macro_f1=0.9788219593315366
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V110_s2026 macro_f1=0.9730661768127605
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V110_s3407 macro_f1=0.9785563415047437
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V110_s1337 macro_f1=0.9751193960229011
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V110_s9001 macro_f1=0.9753612721511592
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V111_s42 macro_f1=0.9828680420806669
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V111_s2026 macro_f1=0.9672492006590447
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V111_s3407 macro_f1=0.9749269713448836
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V111_s1337 macro_f1=0.976340222571782
+D_DONE suite=geometric condition=trans_0.05 run=E2_mnv3s_V111_s9001 macro_f1=0.9784751161753303
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V100_s314 macro_f1=0.9515215192960189
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V100_s1618 macro_f1=0.954545966678854
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V100_s2718 macro_f1=0.961891219535477
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V100_s4242 macro_f1=0.9549388912031597
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V100_s8086 macro_f1=0.9597811497363927
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V101_s314 macro_f1=0.96017927350403
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V101_s1618 macro_f1=0.9464178959142494
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V101_s2718 macro_f1=0.9488532092324574
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V101_s4242 macro_f1=0.9612423576498761
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V101_s8086 macro_f1=0.950667990879692
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V110_s314 macro_f1=0.9782534405248285
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V110_s1618 macro_f1=0.9781332197314584
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V110_s2718 macro_f1=0.9782896992508441
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V110_s4242 macro_f1=0.974692074582288
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V110_s8086 macro_f1=0.965107656766424
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V111_s314 macro_f1=0.9773428198469802
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V111_s1618 macro_f1=0.978900515197429
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V111_s2718 macro_f1=0.975505864515052
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V111_s4242 macro_f1=0.9833642162316857
+D_DONE suite=geometric condition=trans_0.05 run=E16_mnv3s_V111_s8086 macro_f1=0.9861510666987029
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V000_s42 macro_f1=0.6355094763279318
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V000_s2026 macro_f1=0.6616598043525527
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V000_s3407 macro_f1=0.6534522723768046
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V000_s1337 macro_f1=0.6653631327864818
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V000_s9001 macro_f1=0.64756455940449
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V001_s42 macro_f1=0.6219041518372465
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V001_s2026 macro_f1=0.6244892784788372
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V001_s3407 macro_f1=0.6533686736491777
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V001_s1337 macro_f1=0.6253648649907393
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V001_s9001 macro_f1=0.6631958010836548
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V010_s42 macro_f1=0.9351653628719858
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V010_s2026 macro_f1=0.9291652088562187
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V010_s3407 macro_f1=0.930415304132824
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V010_s1337 macro_f1=0.9387547091077572
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V010_s9001 macro_f1=0.9241495498572262
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V011_s42 macro_f1=0.9369252792639284
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V011_s2026 macro_f1=0.9376255119339343
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V011_s3407 macro_f1=0.9462404185219246
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V011_s1337 macro_f1=0.9369871315097115
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V011_s9001 macro_f1=0.9393920539585139
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V100_s42 macro_f1=0.902495345178648
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V100_s2026 macro_f1=0.8881795401579212
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V100_s3407 macro_f1=0.9213118170773201
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V100_s1337 macro_f1=0.8902810316874654
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V100_s9001 macro_f1=0.89445860750526
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V101_s42 macro_f1=0.8787315244731322
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V101_s2026 macro_f1=0.888466718121207
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V101_s3407 macro_f1=0.8884798524183771
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V101_s1337 macro_f1=0.8901880479320643
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V101_s9001 macro_f1=0.8968613436326076
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V110_s42 macro_f1=0.9631981503784134
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V110_s2026 macro_f1=0.9666749390782977
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V110_s3407 macro_f1=0.9690087163115744
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V110_s1337 macro_f1=0.9681867587927846
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V110_s9001 macro_f1=0.9622503410817657
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V111_s42 macro_f1=0.9759909513964209
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V111_s2026 macro_f1=0.9603961079851665
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V111_s3407 macro_f1=0.9678764359665923
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V111_s1337 macro_f1=0.9684348599355369
+D_DONE suite=geometric condition=trans_0.10 run=E2_mnv3s_V111_s9001 macro_f1=0.9703566306881797
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V100_s314 macro_f1=0.8920633866307721
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V100_s1618 macro_f1=0.9073403891111884
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V100_s2718 macro_f1=0.9163138896746704
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V100_s4242 macro_f1=0.8948620251656317
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V100_s8086 macro_f1=0.8982615677687438
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V101_s314 macro_f1=0.9043415466826804
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V101_s1618 macro_f1=0.9029664957648331
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V101_s2718 macro_f1=0.9138952458648973
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V101_s4242 macro_f1=0.9112607785576794
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V101_s8086 macro_f1=0.8847803398337222
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V110_s314 macro_f1=0.9705689816782156
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V110_s1618 macro_f1=0.9705285373035597
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V110_s2718 macro_f1=0.968403616362206
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V110_s4242 macro_f1=0.9686336584707671
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V110_s8086 macro_f1=0.9591942148812683
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V111_s314 macro_f1=0.9705500568402807
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V111_s1618 macro_f1=0.967132007575237
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V111_s2718 macro_f1=0.9625284280311065
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V111_s4242 macro_f1=0.9777876569983539
+D_DONE suite=geometric condition=trans_0.10 run=E16_mnv3s_V111_s8086 macro_f1=0.9795878148599917
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V000_s42 macro_f1=0.4427460539439443
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V000_s2026 macro_f1=0.48668676020413015
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V000_s3407 macro_f1=0.4657055931381132
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V000_s1337 macro_f1=0.4692720544341554
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V000_s9001 macro_f1=0.42162583937151343
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V001_s42 macro_f1=0.4247427984742142
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V001_s2026 macro_f1=0.42141382478626005
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V001_s3407 macro_f1=0.44772438059169506
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V001_s1337 macro_f1=0.42040097262896026
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V001_s9001 macro_f1=0.472754342937757
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V010_s42 macro_f1=0.8792824482255645
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V010_s2026 macro_f1=0.8866108581196414
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V010_s3407 macro_f1=0.8843188138082283
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V010_s1337 macro_f1=0.8941369396189329
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V010_s9001 macro_f1=0.8798185787656437
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V011_s42 macro_f1=0.8774217071229047
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V011_s2026 macro_f1=0.9053533039688257
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V011_s3407 macro_f1=0.8945594085237193
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V011_s1337 macro_f1=0.8761310721541334
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V011_s9001 macro_f1=0.895973083383177
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V100_s42 macro_f1=0.8278383614010755
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V100_s2026 macro_f1=0.8200165217343318
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V100_s3407 macro_f1=0.8783802190352473
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V100_s1337 macro_f1=0.8285262378414193
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V100_s9001 macro_f1=0.8161255508709853
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V101_s42 macro_f1=0.8002454622817811
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V101_s2026 macro_f1=0.8151765572488201
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V101_s3407 macro_f1=0.8169464762790423
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V101_s1337 macro_f1=0.8205886158473956
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V101_s9001 macro_f1=0.8250386833946031
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V110_s42 macro_f1=0.9474836309397057
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V110_s2026 macro_f1=0.9530536479907111
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V110_s3407 macro_f1=0.95548067078044
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V110_s1337 macro_f1=0.961722660523545
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V110_s9001 macro_f1=0.9475462780090772
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V111_s42 macro_f1=0.9640695561913404
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V111_s2026 macro_f1=0.9518827860683076
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V111_s3407 macro_f1=0.9576332401476002
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V111_s1337 macro_f1=0.9634285429087106
+D_DONE suite=geometric condition=trans_0.15 run=E2_mnv3s_V111_s9001 macro_f1=0.958822904623
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V100_s314 macro_f1=0.820596846121642
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V100_s1618 macro_f1=0.8633159814882098
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V100_s2718 macro_f1=0.8568776682584017
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V100_s4242 macro_f1=0.8253646520025838
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V100_s8086 macro_f1=0.8325229223061548
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V101_s314 macro_f1=0.8311516453970806
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V101_s1618 macro_f1=0.853693314227047
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V101_s2718 macro_f1=0.869291597502613
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V101_s4242 macro_f1=0.8449915295952578
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V101_s8086 macro_f1=0.8126238118912419
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V110_s314 macro_f1=0.9615335996814868
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V110_s1618 macro_f1=0.9580906315105813
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V110_s2718 macro_f1=0.9564013508413656
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V110_s4242 macro_f1=0.9592991376199596
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V110_s8086 macro_f1=0.9472922654200919
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V111_s314 macro_f1=0.9606659533100571
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V111_s1618 macro_f1=0.9604197081773076
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V111_s2718 macro_f1=0.9510190761305871
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V111_s4242 macro_f1=0.9642787203886011
+D_DONE suite=geometric condition=trans_0.15 run=E16_mnv3s_V111_s8086 macro_f1=0.9698684607846872
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V000_s42 macro_f1=0.7768257277286833
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V000_s2026 macro_f1=0.7947799185366886
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V000_s3407 macro_f1=0.7842081292758559
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V000_s1337 macro_f1=0.7859765958989301
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V000_s9001 macro_f1=0.7788358298292617
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V001_s42 macro_f1=0.8154005864874322
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V001_s2026 macro_f1=0.782817294911547
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V001_s3407 macro_f1=0.8199876894881116
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V001_s1337 macro_f1=0.7660042435464175
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V001_s9001 macro_f1=0.7986640334548709
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V010_s42 macro_f1=0.8326175758563946
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V010_s2026 macro_f1=0.8350140615456019
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V010_s3407 macro_f1=0.8362179534328836
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V010_s1337 macro_f1=0.8460153339483961
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V010_s9001 macro_f1=0.8191896510186953
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V011_s42 macro_f1=0.8513199466189397
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V011_s2026 macro_f1=0.8378145076501985
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V011_s3407 macro_f1=0.8599649179270975
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V011_s1337 macro_f1=0.8429097704071432
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V011_s9001 macro_f1=0.8301743044458648
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V100_s42 macro_f1=0.8662721464178157
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V100_s2026 macro_f1=0.8576015679204914
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V100_s3407 macro_f1=0.8804341154699694
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V100_s1337 macro_f1=0.8526127213639777
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V100_s9001 macro_f1=0.8763158816396821
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V101_s42 macro_f1=0.842253271114435
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V101_s2026 macro_f1=0.8851503720977368
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V101_s3407 macro_f1=0.8459900183257217
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V101_s1337 macro_f1=0.8707333348829004
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V101_s9001 macro_f1=0.8732675527739476
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V110_s42 macro_f1=0.8920150927766612
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V110_s2026 macro_f1=0.895398817966488
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V110_s3407 macro_f1=0.9118511617344467
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V110_s1337 macro_f1=0.9015091473272653
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V110_s9001 macro_f1=0.9080228104287917
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V111_s42 macro_f1=0.9279729562828737
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V111_s2026 macro_f1=0.905816182895409
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V111_s3407 macro_f1=0.9052273904304529
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V111_s1337 macro_f1=0.9040037538939673
+D_DONE suite=geometric condition=scale_0.8 run=E2_mnv3s_V111_s9001 macro_f1=0.9036962657731347
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V100_s314 macro_f1=0.87188853750131
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V100_s1618 macro_f1=0.879169842987354
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V100_s2718 macro_f1=0.897269592279293
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V100_s4242 macro_f1=0.8780652696674116
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V100_s8086 macro_f1=0.8696669918489323
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V101_s314 macro_f1=0.8923928003568016
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V101_s1618 macro_f1=0.8741405365394023
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V101_s2718 macro_f1=0.8804568404880815
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V101_s4242 macro_f1=0.88920990368714
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V101_s8086 macro_f1=0.8327275157555607
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V110_s314 macro_f1=0.9117663570236498
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V110_s1618 macro_f1=0.9004386753579011
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V110_s2718 macro_f1=0.899786129015748
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V110_s4242 macro_f1=0.9118408659351754
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V110_s8086 macro_f1=0.9059095759357907
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V111_s314 macro_f1=0.9260033149728666
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V111_s1618 macro_f1=0.9145317824488788
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V111_s2718 macro_f1=0.8980245777301388
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V111_s4242 macro_f1=0.9171689987896738
+D_DONE suite=geometric condition=scale_0.8 run=E16_mnv3s_V111_s8086 macro_f1=0.9103249221321514
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V000_s42 macro_f1=0.8383032737132651
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V000_s2026 macro_f1=0.8560674234622279
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V000_s3407 macro_f1=0.8500364134526868
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V000_s1337 macro_f1=0.8666086524087051
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V000_s9001 macro_f1=0.8700435273348753
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V001_s42 macro_f1=0.8404922837524521
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V001_s2026 macro_f1=0.8617633108558072
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V001_s3407 macro_f1=0.8590952016525304
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V001_s1337 macro_f1=0.843834197444127
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V001_s9001 macro_f1=0.8638631565454069
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V010_s42 macro_f1=0.9253614419502102
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V010_s2026 macro_f1=0.9313081639167308
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V010_s3407 macro_f1=0.9156405801611652
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V010_s1337 macro_f1=0.9122134406669677
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V010_s9001 macro_f1=0.9156222635732879
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V011_s42 macro_f1=0.9360356629486845
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V011_s2026 macro_f1=0.9260212851159938
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V011_s3407 macro_f1=0.9306022557957602
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V011_s1337 macro_f1=0.9029080123119001
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V011_s9001 macro_f1=0.937377863903
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V100_s42 macro_f1=0.938315800170951
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V100_s2026 macro_f1=0.9480900234837005
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V100_s3407 macro_f1=0.9467764350884181
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V100_s1337 macro_f1=0.9552516064575373
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V100_s9001 macro_f1=0.9369141912984122
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V101_s42 macro_f1=0.92417889068479
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V101_s2026 macro_f1=0.9455510900989451
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V101_s3407 macro_f1=0.9562637508539333
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V101_s1337 macro_f1=0.9307186941990248
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V101_s9001 macro_f1=0.9337181165012579
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V110_s42 macro_f1=0.9431923726908144
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V110_s2026 macro_f1=0.9617198848934878
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V110_s3407 macro_f1=0.9653253288986522
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V110_s1337 macro_f1=0.9658526811872763
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V110_s9001 macro_f1=0.9668675215273833
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V111_s42 macro_f1=0.9644210836114374
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V111_s2026 macro_f1=0.951318619217856
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V111_s3407 macro_f1=0.9677185497532985
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V111_s1337 macro_f1=0.9605187227405784
+D_DONE suite=geometric condition=scale_1.25 run=E2_mnv3s_V111_s9001 macro_f1=0.9608572991433061
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V100_s314 macro_f1=0.9369249616703674
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V100_s1618 macro_f1=0.9282690467882109
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V100_s2718 macro_f1=0.9478578187234027
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V100_s4242 macro_f1=0.9426191303632051
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V100_s8086 macro_f1=0.9494728122057474
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V101_s314 macro_f1=0.9158615319314108
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V101_s1618 macro_f1=0.9390053861957691
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V101_s2718 macro_f1=0.9359342933195202
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V101_s4242 macro_f1=0.9379676836768632
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V101_s8086 macro_f1=0.9231552967777639
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V110_s314 macro_f1=0.972872756575651
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V110_s1618 macro_f1=0.9631195480101765
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V110_s2718 macro_f1=0.9651750946696559
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V110_s4242 macro_f1=0.9418897401003322
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V110_s8086 macro_f1=0.9508610541245056
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V111_s314 macro_f1=0.9654271791129378
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V111_s1618 macro_f1=0.9613666134058723
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V111_s2718 macro_f1=0.9596672128144627
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V111_s4242 macro_f1=0.9653002748149221
+D_DONE suite=geometric condition=scale_1.25 run=E16_mnv3s_V111_s8086 macro_f1=0.9695517747804128
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V000_s42 macro_f1=0.8750614461615013
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V000_s2026 macro_f1=0.8788165365346718
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V000_s3407 macro_f1=0.8700922859522588
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V000_s1337 macro_f1=0.8705102093103771
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V000_s9001 macro_f1=0.8714792247781173
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V001_s42 macro_f1=0.8673440015620091
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V001_s2026 macro_f1=0.8876257890148472
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V001_s3407 macro_f1=0.878909526069236
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V001_s1337 macro_f1=0.8863115140638196
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V001_s9001 macro_f1=0.8890138842550239
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V010_s42 macro_f1=0.90646414576147
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V010_s2026 macro_f1=0.9010810866994073
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V010_s3407 macro_f1=0.8978369995505332
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V010_s1337 macro_f1=0.9050136755839311
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V010_s9001 macro_f1=0.8848912108629425
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V011_s42 macro_f1=0.9057928774579895
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V011_s2026 macro_f1=0.9128298654471033
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V011_s3407 macro_f1=0.9065297583507896
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V011_s1337 macro_f1=0.9064201657390262
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V011_s9001 macro_f1=0.9058467944136139
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V100_s42 macro_f1=0.8974737641944004
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V100_s2026 macro_f1=0.8866534348771892
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V100_s3407 macro_f1=0.9057623844262603
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V100_s1337 macro_f1=0.898080218288141
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V100_s9001 macro_f1=0.8862290368675761
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V101_s42 macro_f1=0.9045395078244765
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V101_s2026 macro_f1=0.9034424555838235
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V101_s3407 macro_f1=0.900368248215093
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V101_s1337 macro_f1=0.9052791135501508
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V101_s9001 macro_f1=0.8892883523808771
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V110_s42 macro_f1=0.9219989560715722
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V110_s2026 macro_f1=0.9101911203043463
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V110_s3407 macro_f1=0.9116113606133502
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V110_s1337 macro_f1=0.9123413626544572
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V110_s9001 macro_f1=0.8988090593431244
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V111_s42 macro_f1=0.9150492029888202
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V111_s2026 macro_f1=0.9036161350938455
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V111_s3407 macro_f1=0.9173739758576371
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V111_s1337 macro_f1=0.9246438217652876
+D_DONE suite=unseen condition=motion_5 run=E2_mnv3s_V111_s9001 macro_f1=0.9183382902109468
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V100_s314 macro_f1=0.9027140561004945
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V100_s1618 macro_f1=0.903235506643852
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V100_s2718 macro_f1=0.9001629404448738
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V100_s4242 macro_f1=0.8985326073597393
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V100_s8086 macro_f1=0.9086011192676543
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V101_s314 macro_f1=0.9040009158694114
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V101_s1618 macro_f1=0.8831118091113525
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V101_s2718 macro_f1=0.8887005422104881
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V101_s4242 macro_f1=0.8966118953670841
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V101_s8086 macro_f1=0.9013494125724845
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V110_s314 macro_f1=0.9154458119406716
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V110_s1618 macro_f1=0.911028781928959
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V110_s2718 macro_f1=0.9213818142990831
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V110_s4242 macro_f1=0.9005461343994825
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V110_s8086 macro_f1=0.9101281413247378
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V111_s314 macro_f1=0.9139534765990956
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V111_s1618 macro_f1=0.9116981266518913
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V111_s2718 macro_f1=0.9100167786603597
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V111_s4242 macro_f1=0.9135551587078317
+D_DONE suite=unseen condition=motion_5 run=E16_mnv3s_V111_s8086 macro_f1=0.9266079414496504
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V000_s42 macro_f1=0.6505620074675241
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V000_s2026 macro_f1=0.6478197334058958
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V000_s3407 macro_f1=0.6494767625639437
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V000_s1337 macro_f1=0.654439836111607
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V000_s9001 macro_f1=0.6677552948376868
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V001_s42 macro_f1=0.6609360260869108
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V001_s2026 macro_f1=0.6744710877069572
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V001_s3407 macro_f1=0.6758041128314543
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V001_s1337 macro_f1=0.6756879040888845
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V001_s9001 macro_f1=0.6804259189567381
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V010_s42 macro_f1=0.6911983065555756
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V010_s2026 macro_f1=0.6856416779779071
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V010_s3407 macro_f1=0.6981204870245067
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V010_s1337 macro_f1=0.7084966811213413
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V010_s9001 macro_f1=0.6769343414720256
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V011_s42 macro_f1=0.6908894686196091
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V011_s2026 macro_f1=0.6955050428239647
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V011_s3407 macro_f1=0.7000046392502839
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V011_s1337 macro_f1=0.7077452044091704
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V011_s9001 macro_f1=0.69749053251836
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V100_s42 macro_f1=0.6858912094038226
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V100_s2026 macro_f1=0.6563041773140882
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V100_s3407 macro_f1=0.6724338577322464
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V100_s1337 macro_f1=0.6808952598177677
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V100_s9001 macro_f1=0.6630101608516312
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V101_s42 macro_f1=0.6910676494516642
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V101_s2026 macro_f1=0.6767150195137963
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V101_s3407 macro_f1=0.6879208484183704
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V101_s1337 macro_f1=0.6844245190571783
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V101_s9001 macro_f1=0.6618563890643809
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V110_s42 macro_f1=0.698388186746291
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V110_s2026 macro_f1=0.6953827007674159
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V110_s3407 macro_f1=0.6952569890952104
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V110_s1337 macro_f1=0.7164109751577615
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V110_s9001 macro_f1=0.7016230288484451
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V111_s42 macro_f1=0.7106187069373602
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V111_s2026 macro_f1=0.7015534679593846
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V111_s3407 macro_f1=0.6991300966788851
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V111_s1337 macro_f1=0.7137715519898195
+D_DONE suite=unseen condition=motion_9 run=E2_mnv3s_V111_s9001 macro_f1=0.7104651578010956
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V100_s314 macro_f1=0.6855035650130966
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V100_s1618 macro_f1=0.6776911565873
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V100_s2718 macro_f1=0.6892801578437564
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V100_s4242 macro_f1=0.6732324477849244
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V100_s8086 macro_f1=0.687688195201567
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V101_s314 macro_f1=0.6964460756489127
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V101_s1618 macro_f1=0.66090810977245
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V101_s2718 macro_f1=0.6724242191247707
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V101_s4242 macro_f1=0.690285923266013
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V101_s8086 macro_f1=0.6819256689435282
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V110_s314 macro_f1=0.6993580386671778
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V110_s1618 macro_f1=0.6897974282347061
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V110_s2718 macro_f1=0.7031360498568204
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V110_s4242 macro_f1=0.6948763915014687
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V110_s8086 macro_f1=0.6784191088351539
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V111_s314 macro_f1=0.6930554441547648
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V111_s1618 macro_f1=0.7075159277651049
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V111_s2718 macro_f1=0.685955714994157
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V111_s4242 macro_f1=0.6928313248313458
+D_DONE suite=unseen condition=motion_9 run=E16_mnv3s_V111_s8086 macro_f1=0.7119692479629602
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V000_s42 macro_f1=0.8919733010923072
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V000_s2026 macro_f1=0.8989593765298398
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V000_s3407 macro_f1=0.8855799268512178
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V000_s1337 macro_f1=0.8940742337497876
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V000_s9001 macro_f1=0.8923196139656671
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V001_s42 macro_f1=0.8899363911546585
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V001_s2026 macro_f1=0.8947813288211249
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V001_s3407 macro_f1=0.8997415089112861
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V001_s1337 macro_f1=0.8948862354629098
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V001_s9001 macro_f1=0.8956185339258681
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V010_s42 macro_f1=0.9156595459845986
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V010_s2026 macro_f1=0.8905966994416797
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V010_s3407 macro_f1=0.9084076101129401
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V010_s1337 macro_f1=0.9129584470910426
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V010_s9001 macro_f1=0.8865895628525462
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V011_s42 macro_f1=0.9202836071426733
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V011_s2026 macro_f1=0.9058027587696041
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V011_s3407 macro_f1=0.907554988165343
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V011_s1337 macro_f1=0.9089482320206431
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V011_s9001 macro_f1=0.9090473132109544
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V100_s42 macro_f1=0.9135374790678708
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V100_s2026 macro_f1=0.9083855058986562
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V100_s3407 macro_f1=0.9195709777357568
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V100_s1337 macro_f1=0.9052178524303878
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V100_s9001 macro_f1=0.9052498955571633
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V101_s42 macro_f1=0.9085213999171446
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V101_s2026 macro_f1=0.9097979461667582
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V101_s3407 macro_f1=0.9116257053171888
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V101_s1337 macro_f1=0.9006721808996867
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V101_s9001 macro_f1=0.9013509426164944
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V110_s42 macro_f1=0.9129183347941465
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V110_s2026 macro_f1=0.9072078937954668
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V110_s3407 macro_f1=0.9213960287754802
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V110_s1337 macro_f1=0.9127837739518704
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V110_s9001 macro_f1=0.9187054225161065
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V111_s42 macro_f1=0.9207317539521243
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V111_s2026 macro_f1=0.905066411078884
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V111_s3407 macro_f1=0.9275956972765672
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V111_s1337 macro_f1=0.9161874252664256
+D_DONE suite=unseen condition=jpeg_30 run=E2_mnv3s_V111_s9001 macro_f1=0.9108740110095525
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V100_s314 macro_f1=0.9080095068986161
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V100_s1618 macro_f1=0.9060369778604024
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V100_s2718 macro_f1=0.9111376228427469
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V100_s4242 macro_f1=0.9109691894557268
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V100_s8086 macro_f1=0.9112763601870756
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V101_s314 macro_f1=0.9020263191365234
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V101_s1618 macro_f1=0.8992876625029051
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V101_s2718 macro_f1=0.8985732800494722
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V101_s4242 macro_f1=0.9100866278973229
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V101_s8086 macro_f1=0.901316049683637
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V110_s314 macro_f1=0.9146048206581807
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V110_s1618 macro_f1=0.9084176869169858
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V110_s2718 macro_f1=0.9150825524109832
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V110_s4242 macro_f1=0.8897849046565384
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V110_s8086 macro_f1=0.9039149756732949
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V111_s314 macro_f1=0.9209651183800887
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V111_s1618 macro_f1=0.9223170504891037
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V111_s2718 macro_f1=0.9184528266710683
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V111_s4242 macro_f1=0.9085303585995518
+D_DONE suite=unseen condition=jpeg_30 run=E16_mnv3s_V111_s8086 macro_f1=0.9192237375201785
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V000_s42 macro_f1=0.7388415614390238
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V000_s2026 macro_f1=0.7160114794069914
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V000_s3407 macro_f1=0.7325119359750488
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V000_s1337 macro_f1=0.7331175479122812
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V000_s9001 macro_f1=0.7338820766450468
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V001_s42 macro_f1=0.720134999074289
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V001_s2026 macro_f1=0.7176061168490482
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V001_s3407 macro_f1=0.735008185236743
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V001_s1337 macro_f1=0.7210000792518386
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V001_s9001 macro_f1=0.7419548515958064
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V010_s42 macro_f1=0.7375737187266485
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V010_s2026 macro_f1=0.729535918485256
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V010_s3407 macro_f1=0.7558433403749738
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V010_s1337 macro_f1=0.7397873540848076
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V010_s9001 macro_f1=0.7314442958265784
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V011_s42 macro_f1=0.7388374326782255
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V011_s2026 macro_f1=0.7426385023706877
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V011_s3407 macro_f1=0.7290017554098916
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V011_s1337 macro_f1=0.7313850277521499
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V011_s9001 macro_f1=0.7533582797247497
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V100_s42 macro_f1=0.7306371152869477
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V100_s2026 macro_f1=0.7334960896269496
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V100_s3407 macro_f1=0.7269708555611685
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V100_s1337 macro_f1=0.714263928863233
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V100_s9001 macro_f1=0.7183282719788152
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V101_s42 macro_f1=0.7218588364522064
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V101_s2026 macro_f1=0.7015083928710822
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V101_s3407 macro_f1=0.7261992800861016
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V101_s1337 macro_f1=0.7134028487020178
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V101_s9001 macro_f1=0.7099120790152595
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V110_s42 macro_f1=0.715396496985052
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V110_s2026 macro_f1=0.7235384342646763
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V110_s3407 macro_f1=0.7258257660978634
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V110_s1337 macro_f1=0.7279228055420565
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V110_s9001 macro_f1=0.7146609523895255
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V111_s42 macro_f1=0.7253217681683536
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V111_s2026 macro_f1=0.6986780090682277
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V111_s3407 macro_f1=0.7470204120862298
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V111_s1337 macro_f1=0.7076490110595152
+D_DONE suite=unseen condition=jpeg_10 run=E2_mnv3s_V111_s9001 macro_f1=0.706087280114771
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V100_s314 macro_f1=0.7200307050081312
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V100_s1618 macro_f1=0.7154248819361231
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V100_s2718 macro_f1=0.7174063501145461
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V100_s4242 macro_f1=0.7348498987276109
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V100_s8086 macro_f1=0.7015536836950444
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V101_s314 macro_f1=0.7135798671726964
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V101_s1618 macro_f1=0.7167276127593533
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V101_s2718 macro_f1=0.7194691648124435
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V101_s4242 macro_f1=0.7057685906660277
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V101_s8086 macro_f1=0.7125759920697481
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V110_s314 macro_f1=0.7231683668508555
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V110_s1618 macro_f1=0.7300504676966111
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V110_s2718 macro_f1=0.706101406106767
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V110_s4242 macro_f1=0.6946224487380586
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V110_s8086 macro_f1=0.6963612677356857
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V111_s314 macro_f1=0.7299187027826111
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V111_s1618 macro_f1=0.7225991520741057
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V111_s2718 macro_f1=0.72936752696453
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V111_s4242 macro_f1=0.7058519360395143
+D_DONE suite=unseen condition=jpeg_10 run=E16_mnv3s_V111_s8086 macro_f1=0.718455038386497
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V000_s42 macro_f1=0.8927275860361208
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V000_s2026 macro_f1=0.8859728428819575
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V000_s3407 macro_f1=0.8890408122957145
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V000_s1337 macro_f1=0.8808434837687595
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V000_s9001 macro_f1=0.8735400836799344
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V001_s42 macro_f1=0.8851332863418203
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V001_s2026 macro_f1=0.8953587810430689
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V001_s3407 macro_f1=0.9006548239661573
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V001_s1337 macro_f1=0.8937245704436693
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V001_s9001 macro_f1=0.9000953233408092
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V010_s42 macro_f1=0.9136682858410411
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V010_s2026 macro_f1=0.9088837902970552
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V010_s3407 macro_f1=0.9089948264498271
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V010_s1337 macro_f1=0.9121435729225379
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V010_s9001 macro_f1=0.8898320621505462
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V011_s42 macro_f1=0.9225521381090585
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V011_s2026 macro_f1=0.9189027714886661
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V011_s3407 macro_f1=0.917323538018676
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V011_s1337 macro_f1=0.9153603844017808
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V011_s9001 macro_f1=0.9164858209547286
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V100_s42 macro_f1=0.9104571937784333
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V100_s2026 macro_f1=0.8885531643841439
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V100_s3407 macro_f1=0.9165963138402771
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V100_s1337 macro_f1=0.9073049075121472
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V100_s9001 macro_f1=0.8890733677959286
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V101_s42 macro_f1=0.9034297892028822
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V101_s2026 macro_f1=0.9099811311065247
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V101_s3407 macro_f1=0.8941015757658736
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V101_s1337 macro_f1=0.9097483273844901
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V101_s9001 macro_f1=0.893167182225566
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V110_s42 macro_f1=0.9279156739096952
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V110_s2026 macro_f1=0.9134438165144718
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V110_s3407 macro_f1=0.9122109291105418
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V110_s1337 macro_f1=0.9131006316167423
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V110_s9001 macro_f1=0.9056284429983208
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V111_s42 macro_f1=0.9147834690467624
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V111_s2026 macro_f1=0.9073304171932063
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V111_s3407 macro_f1=0.9235545164184061
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V111_s1337 macro_f1=0.9316472907312203
+D_DONE suite=unseen condition=lowres_0.5 run=E2_mnv3s_V111_s9001 macro_f1=0.9239672073363581
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V100_s314 macro_f1=0.9114062231168633
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V100_s1618 macro_f1=0.9038291841331755
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V100_s2718 macro_f1=0.8976823104921104
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V100_s4242 macro_f1=0.9092511501520062
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V100_s8086 macro_f1=0.9155320866461885
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V101_s314 macro_f1=0.9083764505092397
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V101_s1618 macro_f1=0.8895357508859675
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V101_s2718 macro_f1=0.8985823404763789
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V101_s4242 macro_f1=0.9048113876018493
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V101_s8086 macro_f1=0.8983668301126979
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V110_s314 macro_f1=0.9135227605831779
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V110_s1618 macro_f1=0.9150456092871107
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V110_s2718 macro_f1=0.928929463094795
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V110_s4242 macro_f1=0.9055130829379742
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V110_s8086 macro_f1=0.909908380634753
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V111_s314 macro_f1=0.9145519041979202
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V111_s1618 macro_f1=0.908762088226247
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V111_s2718 macro_f1=0.9180323710055572
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V111_s4242 macro_f1=0.9278879348009172
+D_DONE suite=unseen condition=lowres_0.5 run=E16_mnv3s_V111_s8086 macro_f1=0.9241928265801209
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V000_s42 macro_f1=0.6572431223623784
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V000_s2026 macro_f1=0.5961611436738838
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V000_s3407 macro_f1=0.621701452012171
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V000_s1337 macro_f1=0.6312426596516105
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V000_s9001 macro_f1=0.6237180956627583
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V001_s42 macro_f1=0.6103731710224547
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V001_s2026 macro_f1=0.6305534554199643
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V001_s3407 macro_f1=0.6713286477531851
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V001_s1337 macro_f1=0.6431846411207705
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V001_s9001 macro_f1=0.6695019179237235
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V010_s42 macro_f1=0.6379701116869647
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V010_s2026 macro_f1=0.6374569905464795
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V010_s3407 macro_f1=0.669666135044637
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V010_s1337 macro_f1=0.6450158731568737
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V010_s9001 macro_f1=0.6266115153596143
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V011_s42 macro_f1=0.6449359161400076
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V011_s2026 macro_f1=0.6397045563597472
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V011_s3407 macro_f1=0.6650431981590376
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V011_s1337 macro_f1=0.6630531196548738
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V011_s9001 macro_f1=0.6766136931067072
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V100_s42 macro_f1=0.6414583849205566
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V100_s2026 macro_f1=0.5929439910785719
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V100_s3407 macro_f1=0.6079987555394731
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V100_s1337 macro_f1=0.6342694640075325
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V100_s9001 macro_f1=0.6018388977110702
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V101_s42 macro_f1=0.6258121778725496
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V101_s2026 macro_f1=0.6321853391428339
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V101_s3407 macro_f1=0.6060282041970865
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V101_s1337 macro_f1=0.6495574139586943
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V101_s9001 macro_f1=0.6089141995026845
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V110_s42 macro_f1=0.6507663327287512
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V110_s2026 macro_f1=0.6266197506057218
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V110_s3407 macro_f1=0.6304820016928162
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V110_s1337 macro_f1=0.6432337503488043
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V110_s9001 macro_f1=0.6222964953490283
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V111_s42 macro_f1=0.6426175740146579
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V111_s2026 macro_f1=0.6281290873877416
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V111_s3407 macro_f1=0.6261352636560481
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V111_s1337 macro_f1=0.6606338951450782
+D_DONE suite=unseen condition=lowres_0.25 run=E2_mnv3s_V111_s9001 macro_f1=0.6515880840060205
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V100_s314 macro_f1=0.6218207304776916
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V100_s1618 macro_f1=0.6118536129078705
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V100_s2718 macro_f1=0.6049836321408288
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V100_s4242 macro_f1=0.637749327516224
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V100_s8086 macro_f1=0.6299109033395504
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V101_s314 macro_f1=0.6506500110331647
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V101_s1618 macro_f1=0.6110594504107999
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V101_s2718 macro_f1=0.6263898199986788
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V101_s4242 macro_f1=0.6511714338231679
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V101_s8086 macro_f1=0.6230485471723146
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V110_s314 macro_f1=0.6159728196359069
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V110_s1618 macro_f1=0.6208082619588855
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V110_s2718 macro_f1=0.6405324338335179
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V110_s4242 macro_f1=0.606664200352738
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V110_s8086 macro_f1=0.6157013382577695
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V111_s314 macro_f1=0.6335766095365589
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V111_s1618 macro_f1=0.6390941562431858
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V111_s2718 macro_f1=0.6441429415199404
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V111_s4242 macro_f1=0.6414919424984997
+D_DONE suite=unseen condition=lowres_0.25 run=E16_mnv3s_V111_s8086 macro_f1=0.6369030383223911
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V000_s42 macro_f1=0.946646640086841
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V000_s2026 macro_f1=0.9610522904272671
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V000_s3407 macro_f1=0.9423979573094226
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V000_s1337 macro_f1=0.954143800086867
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V000_s9001 macro_f1=0.9487244571578037
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V001_s42 macro_f1=0.9472255609548017
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V001_s2026 macro_f1=0.9583320457603564
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V001_s3407 macro_f1=0.9534705074248792
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V001_s1337 macro_f1=0.9585021932918593
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V001_s9001 macro_f1=0.9451475997065368
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V010_s42 macro_f1=0.9725199323297578
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V010_s2026 macro_f1=0.9632132060776986
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V010_s3407 macro_f1=0.9647145767969736
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V010_s1337 macro_f1=0.9742627123427912
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V010_s9001 macro_f1=0.9504000110758027
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V011_s42 macro_f1=0.972365039982474
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V011_s2026 macro_f1=0.9693962455751979
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V011_s3407 macro_f1=0.9684028735220299
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V011_s1337 macro_f1=0.9694620335350126
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V011_s9001 macro_f1=0.9571702858847427
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V100_s42 macro_f1=0.9746126087236348
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V100_s2026 macro_f1=0.9796044432336164
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V100_s3407 macro_f1=0.9817108729281496
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V100_s1337 macro_f1=0.9782374344203002
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V100_s9001 macro_f1=0.9712912816879321
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V101_s42 macro_f1=0.9768213372606054
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V101_s2026 macro_f1=0.972844815148563
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V101_s3407 macro_f1=0.9746674498896416
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V101_s1337 macro_f1=0.9755266143893427
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V101_s9001 macro_f1=0.9645561822564506
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V110_s42 macro_f1=0.9829957090656303
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V110_s2026 macro_f1=0.9785994269578839
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V110_s3407 macro_f1=0.9845694650388889
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V110_s1337 macro_f1=0.9792345754228546
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V110_s9001 macro_f1=0.9801045797251335
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V111_s42 macro_f1=0.9859339155687684
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V111_s2026 macro_f1=0.9749023006965708
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V111_s3407 macro_f1=0.9819720762982721
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V111_s1337 macro_f1=0.9810344336888707
+D_DONE suite=input_space condition=in_blur_0.5 run=E2_mnv3s_V111_s9001 macro_f1=0.9850224061445065
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V100_s314 macro_f1=0.9738140414824357
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V100_s1618 macro_f1=0.9760467405464998
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V100_s2718 macro_f1=0.9771708826576961
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V100_s4242 macro_f1=0.9791984708622825
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V100_s8086 macro_f1=0.982278693410188
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V101_s314 macro_f1=0.9775721815821516
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V101_s1618 macro_f1=0.9673218269050277
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V101_s2718 macro_f1=0.9696584629337468
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V101_s4242 macro_f1=0.9784722990157274
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V101_s8086 macro_f1=0.9677566084056044
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V110_s314 macro_f1=0.9831739256029453
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V110_s1618 macro_f1=0.9830972516745471
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V110_s2718 macro_f1=0.9806727860389856
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V110_s4242 macro_f1=0.9784506493299436
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V110_s8086 macro_f1=0.9690918608569118
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V111_s314 macro_f1=0.9829742369872321
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V111_s1618 macro_f1=0.9836206835741887
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V111_s2718 macro_f1=0.9809440773849254
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V111_s4242 macro_f1=0.9860399821540086
+D_DONE suite=input_space condition=in_blur_0.5 run=E16_mnv3s_V111_s8086 macro_f1=0.9897336990683125
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V000_s42 macro_f1=0.9471778717096403
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V000_s2026 macro_f1=0.96205538659976
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V000_s3407 macro_f1=0.9424526156813088
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V000_s1337 macro_f1=0.9531822972965088
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V000_s9001 macro_f1=0.9459958121438288
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V001_s42 macro_f1=0.9479877749479884
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V001_s2026 macro_f1=0.9608767711225896
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V001_s3407 macro_f1=0.9538689417131809
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V001_s1337 macro_f1=0.9597207936055351
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V001_s9001 macro_f1=0.9441990283886779
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V010_s42 macro_f1=0.9725127300400435
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V010_s2026 macro_f1=0.9658738541913283
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V010_s3407 macro_f1=0.9645315280223049
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V010_s1337 macro_f1=0.9734760531729716
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V010_s9001 macro_f1=0.9507989069873655
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V011_s42 macro_f1=0.9730318663223958
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V011_s2026 macro_f1=0.9686945837877543
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V011_s3407 macro_f1=0.9660955108379798
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V011_s1337 macro_f1=0.9693763147305595
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V011_s9001 macro_f1=0.9557386354095636
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V100_s42 macro_f1=0.9749255695182247
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V100_s2026 macro_f1=0.9801787457035321
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V100_s3407 macro_f1=0.9832464792054236
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V100_s1337 macro_f1=0.9771431313631367
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V100_s9001 macro_f1=0.9727554024439398
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V101_s42 macro_f1=0.9777737985497873
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V101_s2026 macro_f1=0.9741273095804578
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V101_s3407 macro_f1=0.974598809603009
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V101_s1337 macro_f1=0.978434551728315
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V101_s9001 macro_f1=0.9664300927741657
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V110_s42 macro_f1=0.9825567083789619
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V110_s2026 macro_f1=0.9796380297129151
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V110_s3407 macro_f1=0.984970946839433
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V110_s1337 macro_f1=0.9783404831782092
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V110_s9001 macro_f1=0.9803895444264931
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V111_s42 macro_f1=0.9860321749050754
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V111_s2026 macro_f1=0.9768975754066092
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V111_s3407 macro_f1=0.9824322118031026
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V111_s1337 macro_f1=0.9823665489061318
+D_DONE suite=input_space condition=in_blur_1.0 run=E2_mnv3s_V111_s9001 macro_f1=0.9844774248929177
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V100_s314 macro_f1=0.9754211432469073
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V100_s1618 macro_f1=0.9752171937595071
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V100_s2718 macro_f1=0.9779102533192106
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V100_s4242 macro_f1=0.9790660413436819
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V100_s8086 macro_f1=0.9834148252968606
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V101_s314 macro_f1=0.9766178409592793
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V101_s1618 macro_f1=0.9712382597015573
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V101_s2718 macro_f1=0.969829638143587
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V101_s4242 macro_f1=0.9788181318588641
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V101_s8086 macro_f1=0.9704239927753214
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V110_s314 macro_f1=0.9836352216970543
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V110_s1618 macro_f1=0.9825055657811806
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V110_s2718 macro_f1=0.9818471679971702
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V110_s4242 macro_f1=0.9810160803375257
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V110_s8086 macro_f1=0.9697518385290242
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V111_s314 macro_f1=0.9819883222752184
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V111_s1618 macro_f1=0.9825549858993186
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V111_s2718 macro_f1=0.9813018599668214
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V111_s4242 macro_f1=0.9870279081107134
+D_DONE suite=input_space condition=in_blur_1.0 run=E16_mnv3s_V111_s8086 macro_f1=0.9907579139977731
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V000_s42 macro_f1=0.9483837753118926
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V000_s2026 macro_f1=0.9616625877191819
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V000_s3407 macro_f1=0.9412699175318039
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V000_s1337 macro_f1=0.9503547335023004
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V000_s9001 macro_f1=0.9467641400652783
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V001_s42 macro_f1=0.9465241476703844
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V001_s2026 macro_f1=0.9599246552079503
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V001_s3407 macro_f1=0.9518480520870995
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V001_s1337 macro_f1=0.959115676650346
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V001_s9001 macro_f1=0.9421458321515277
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V010_s42 macro_f1=0.9698843761159761
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V010_s2026 macro_f1=0.9656978418129524
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V010_s3407 macro_f1=0.9637945573376678
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V010_s1337 macro_f1=0.9729492486930171
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V010_s9001 macro_f1=0.9502980566577759
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V011_s42 macro_f1=0.9718676725912601
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V011_s2026 macro_f1=0.9676506100902641
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V011_s3407 macro_f1=0.9641377571185183
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V011_s1337 macro_f1=0.9677493417758065
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V011_s9001 macro_f1=0.9548462498343292
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V100_s42 macro_f1=0.9740695257748143
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V100_s2026 macro_f1=0.9784404580074805
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V100_s3407 macro_f1=0.9819299849489076
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V100_s1337 macro_f1=0.9757853186203472
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V100_s9001 macro_f1=0.9738513641698636
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V101_s42 macro_f1=0.9754358262790657
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V101_s2026 macro_f1=0.9764560806817784
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V101_s3407 macro_f1=0.9730986662276778
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V101_s1337 macro_f1=0.9786943019139184
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V101_s9001 macro_f1=0.9682891812889868
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V110_s42 macro_f1=0.9812693671657191
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V110_s2026 macro_f1=0.9797074079318159
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V110_s3407 macro_f1=0.9832367153288264
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V110_s1337 macro_f1=0.9764547994637116
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V110_s9001 macro_f1=0.9788571343904793
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V111_s42 macro_f1=0.9851350352478127
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V111_s2026 macro_f1=0.9741681476996994
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V111_s3407 macro_f1=0.9839106934174794
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V111_s1337 macro_f1=0.9827716986562002
+D_DONE suite=input_space condition=in_blur_1.5 run=E2_mnv3s_V111_s9001 macro_f1=0.9814953596555864
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V100_s314 macro_f1=0.9734525615969443
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V100_s1618 macro_f1=0.9728501558595252
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V100_s2718 macro_f1=0.9773263113654705
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V100_s4242 macro_f1=0.9789786594403304
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V100_s8086 macro_f1=0.9814415068635165
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V101_s314 macro_f1=0.9757581680859311
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V101_s1618 macro_f1=0.9683970157592181
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V101_s2718 macro_f1=0.9681454418861536
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V101_s4242 macro_f1=0.9766498793000995
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V101_s8086 macro_f1=0.9705592099630476
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V110_s314 macro_f1=0.9821466445905946
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V110_s1618 macro_f1=0.9793372034172608
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V110_s2718 macro_f1=0.9817969349481481
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V110_s4242 macro_f1=0.9833867167035865
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V110_s8086 macro_f1=0.971480581566495
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V111_s314 macro_f1=0.9801796144304536
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V111_s1618 macro_f1=0.9803429660963852
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V111_s2718 macro_f1=0.9808105204469235
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V111_s4242 macro_f1=0.9858465275381487
+D_DONE suite=input_space condition=in_blur_1.5 run=E16_mnv3s_V111_s8086 macro_f1=0.9881246657938483
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V000_s42 macro_f1=0.9450057081615783
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V000_s2026 macro_f1=0.9598090097004979
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V000_s3407 macro_f1=0.9420504664370192
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V000_s1337 macro_f1=0.9532786976221252
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V000_s9001 macro_f1=0.9465593695091236
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V001_s42 macro_f1=0.9480348097611606
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V001_s2026 macro_f1=0.9580464285501192
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V001_s3407 macro_f1=0.9538515595831839
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V001_s1337 macro_f1=0.9571424069699787
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V001_s9001 macro_f1=0.9456383841218579
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V010_s42 macro_f1=0.9716770040810719
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V010_s2026 macro_f1=0.9617420841342574
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V010_s3407 macro_f1=0.963787171565123
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V010_s1337 macro_f1=0.9748976101315326
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V010_s9001 macro_f1=0.9500699853805955
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V011_s42 macro_f1=0.9716088000542247
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V011_s2026 macro_f1=0.9681339139480318
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V011_s3407 macro_f1=0.9688294001940165
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V011_s1337 macro_f1=0.969598822906729
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V011_s9001 macro_f1=0.9571706588701383
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V100_s42 macro_f1=0.9750093840958268
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V100_s2026 macro_f1=0.9778901750467364
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V100_s3407 macro_f1=0.9822188898793454
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V100_s1337 macro_f1=0.9785772918985824
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V100_s9001 macro_f1=0.9712390188560446
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V101_s42 macro_f1=0.9750331965506109
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V101_s2026 macro_f1=0.9714210022438494
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V101_s3407 macro_f1=0.9722166629320701
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V101_s1337 macro_f1=0.973062111497944
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V101_s9001 macro_f1=0.9627419969848433
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V110_s42 macro_f1=0.9835676514826885
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V110_s2026 macro_f1=0.9762250013425368
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V110_s3407 macro_f1=0.9832846605456962
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V110_s1337 macro_f1=0.9783184352321478
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V110_s9001 macro_f1=0.9801268765325135
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V111_s42 macro_f1=0.9846446455336285
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V111_s2026 macro_f1=0.973913152226573
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V111_s3407 macro_f1=0.9816692266810264
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V111_s1337 macro_f1=0.978429997952503
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E2_mnv3s_V111_s9001 macro_f1=0.9815195853635871
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V100_s314 macro_f1=0.9739506089336001
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V100_s1618 macro_f1=0.9735990041338913
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V100_s2718 macro_f1=0.9773261905083491
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V100_s4242 macro_f1=0.9775328301733812
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V100_s8086 macro_f1=0.9805932138270029
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V101_s314 macro_f1=0.9752950674452936
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V101_s1618 macro_f1=0.9646677925570933
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V101_s2718 macro_f1=0.9666233256213207
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V101_s4242 macro_f1=0.9771938122153025
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V101_s8086 macro_f1=0.9640949102653904
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V110_s314 macro_f1=0.9827788716543675
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V110_s1618 macro_f1=0.9831441779265039
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V110_s2718 macro_f1=0.9798173201645489
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V110_s4242 macro_f1=0.9765695413397704
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V110_s8086 macro_f1=0.9690018962666668
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V111_s314 macro_f1=0.9831136172720264
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V111_s1618 macro_f1=0.9841890290673664
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V111_s2718 macro_f1=0.9796487235142528
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V111_s4242 macro_f1=0.9850685957535247
+D_DONE suite=input_space condition=in_noise_0.01_seed11 run=E16_mnv3s_V111_s8086 macro_f1=0.9889440313976605
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V000_s42 macro_f1=0.9382766425586406
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V000_s2026 macro_f1=0.9509788518442376
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V000_s3407 macro_f1=0.9358484229332681
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V000_s1337 macro_f1=0.9444759972248538
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V000_s9001 macro_f1=0.9411289823888827
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V001_s42 macro_f1=0.9439500844782597
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V001_s2026 macro_f1=0.9534506347110754
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V001_s3407 macro_f1=0.94737833981577
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V001_s1337 macro_f1=0.9468119253094027
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V001_s9001 macro_f1=0.9374721607331783
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V010_s42 macro_f1=0.9679528350987007
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V010_s2026 macro_f1=0.9478768355825404
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V010_s3407 macro_f1=0.9606073587950102
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V010_s1337 macro_f1=0.9709453088484944
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V010_s9001 macro_f1=0.9403464425443856
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V011_s42 macro_f1=0.9676670211281129
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V011_s2026 macro_f1=0.9592178814798928
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V011_s3407 macro_f1=0.9639366745399998
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V011_s1337 macro_f1=0.9624840552984367
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V011_s9001 macro_f1=0.9533312175170257
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V100_s42 macro_f1=0.9603998935017521
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V100_s2026 macro_f1=0.9608235195032592
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V100_s3407 macro_f1=0.9703806310234024
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V100_s1337 macro_f1=0.9589912741920693
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V100_s9001 macro_f1=0.954492641555758
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V101_s42 macro_f1=0.9604932825138441
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V101_s2026 macro_f1=0.9539418791768306
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V101_s3407 macro_f1=0.9554020171385825
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V101_s1337 macro_f1=0.964028522481397
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V101_s9001 macro_f1=0.9518728240632587
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V110_s42 macro_f1=0.9682213891265771
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V110_s2026 macro_f1=0.9565194811701934
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V110_s3407 macro_f1=0.969281056057519
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V110_s1337 macro_f1=0.9635276072060528
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V110_s9001 macro_f1=0.9531814306656109
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V111_s42 macro_f1=0.9667410607445055
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V111_s2026 macro_f1=0.9625998348361345
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V111_s3407 macro_f1=0.9745399064510419
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V111_s1337 macro_f1=0.9657229876835591
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E2_mnv3s_V111_s9001 macro_f1=0.9589819751511818
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V100_s314 macro_f1=0.9693880220413257
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V100_s1618 macro_f1=0.9666388890493178
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V100_s2718 macro_f1=0.9590158181657708
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V100_s4242 macro_f1=0.9667403581035486
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V100_s8086 macro_f1=0.974663294367043
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V101_s314 macro_f1=0.965927918099116
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V101_s1618 macro_f1=0.9528335246173015
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V101_s2718 macro_f1=0.9525164233545241
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V101_s4242 macro_f1=0.9644899362385
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V101_s8086 macro_f1=0.9401249338288721
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V110_s314 macro_f1=0.9713348277595093
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V110_s1618 macro_f1=0.9646835767692848
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V110_s2718 macro_f1=0.966519786579461
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V110_s4242 macro_f1=0.9727344820876548
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V110_s8086 macro_f1=0.9533222019665545
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V111_s314 macro_f1=0.9732966067075827
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V111_s1618 macro_f1=0.9720434584783336
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V111_s2718 macro_f1=0.9773525881390693
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V111_s4242 macro_f1=0.9684417064784437
+D_DONE suite=input_space condition=in_noise_0.03_seed11 run=E16_mnv3s_V111_s8086 macro_f1=0.9728458382966082
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V000_s42 macro_f1=0.9309263132817541
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V000_s2026 macro_f1=0.9341195011518094
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V000_s3407 macro_f1=0.9235239624174088
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V000_s1337 macro_f1=0.9246972653779778
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V000_s9001 macro_f1=0.9265484408431378
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V001_s42 macro_f1=0.9270026395899216
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V001_s2026 macro_f1=0.9374871282361135
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V001_s3407 macro_f1=0.9360097706547803
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V001_s1337 macro_f1=0.924409582154477
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V001_s9001 macro_f1=0.9203121073171466
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V010_s42 macro_f1=0.9465750494020344
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V010_s2026 macro_f1=0.9299452778379571
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V010_s3407 macro_f1=0.9472660541837614
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V010_s1337 macro_f1=0.9543872906925155
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V010_s9001 macro_f1=0.9188922488689019
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V011_s42 macro_f1=0.955280313001894
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V011_s2026 macro_f1=0.9422311146485078
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V011_s3407 macro_f1=0.9525084126568015
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V011_s1337 macro_f1=0.9530508161664681
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V011_s9001 macro_f1=0.9424295671916816
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V100_s42 macro_f1=0.9214541685933082
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V100_s2026 macro_f1=0.9167004080169374
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V100_s3407 macro_f1=0.9313907757149887
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V100_s1337 macro_f1=0.9168939716248886
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V100_s9001 macro_f1=0.9051406651705445
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V101_s42 macro_f1=0.9300372893306951
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V101_s2026 macro_f1=0.913533805528679
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V101_s3407 macro_f1=0.9200387854268116
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V101_s1337 macro_f1=0.925911530240064
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V101_s9001 macro_f1=0.9126551450516729
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V110_s42 macro_f1=0.9335957172484212
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V110_s2026 macro_f1=0.9158307324243626
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V110_s3407 macro_f1=0.9375423675008419
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V110_s1337 macro_f1=0.9374451862006704
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V110_s9001 macro_f1=0.8831517910549558
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V111_s42 macro_f1=0.9100261135779217
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V111_s2026 macro_f1=0.9326121449623781
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V111_s3407 macro_f1=0.94228658926148
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V111_s1337 macro_f1=0.9244344131907397
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E2_mnv3s_V111_s9001 macro_f1=0.9176305225032281
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V100_s314 macro_f1=0.9349714605088256
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V100_s1618 macro_f1=0.9403535961885159
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V100_s2718 macro_f1=0.9113080077518942
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V100_s4242 macro_f1=0.9376396892391743
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V100_s8086 macro_f1=0.9367016936909393
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V101_s314 macro_f1=0.9285035216000237
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V101_s1618 macro_f1=0.9099681406980297
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V101_s2718 macro_f1=0.9220877429225497
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V101_s4242 macro_f1=0.9249031304730932
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V101_s8086 macro_f1=0.893126762255809
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V110_s314 macro_f1=0.9186848864155038
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V110_s1618 macro_f1=0.9324496308936984
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V110_s2718 macro_f1=0.9301252352590076
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V110_s4242 macro_f1=0.9533329547535498
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V110_s8086 macro_f1=0.9324652871255209
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V111_s314 macro_f1=0.9224296691763471
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V111_s1618 macro_f1=0.9474179201899706
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V111_s2718 macro_f1=0.9490941762597335
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V111_s4242 macro_f1=0.9338518680071881
+D_DONE suite=input_space condition=in_noise_0.05_seed11 run=E16_mnv3s_V111_s8086 macro_f1=0.9328039833452129
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V000_s42 macro_f1=0.9284017187038367
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V000_s2026 macro_f1=0.9555853591812014
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V000_s3407 macro_f1=0.9369542086833788
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V000_s1337 macro_f1=0.9461898096697691
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V000_s9001 macro_f1=0.9400689407662863
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V001_s42 macro_f1=0.9361387475083768
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V001_s2026 macro_f1=0.9534501683404196
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V001_s3407 macro_f1=0.9462961278721472
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V001_s1337 macro_f1=0.9522077515399253
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V001_s9001 macro_f1=0.9402545996550746
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V010_s42 macro_f1=0.9644572108787006
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V010_s2026 macro_f1=0.9587043318946381
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V010_s3407 macro_f1=0.9546379164802979
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V010_s1337 macro_f1=0.9686935772226977
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V010_s9001 macro_f1=0.9426708482124108
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V011_s42 macro_f1=0.962220614021357
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V011_s2026 macro_f1=0.9639830211754382
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V011_s3407 macro_f1=0.9663657856947127
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V011_s1337 macro_f1=0.9697506214659065
+D_DONE suite=protocol condition=brightness_0.6 run=E2_mnv3s_V011_s9001 macro_f1=0.9531308433813711
+D_DONE suite=protocol condition=brightness_0.6 run=E11_resnet18_V100_s42 macro_f1=0.9710241614828319
+D_DONE suite=protocol condition=brightness_0.6 run=E11_resnet18_V100_s2026 macro_f1=0.9809229818539459
+D_DONE suite=protocol condition=brightness_0.6 run=E11_resnet18_V100_s3407 macro_f1=0.9749621783632613
+D_DONE suite=protocol condition=brightness_0.6 run=E11_resnet18_V100_s1337 macro_f1=0.9866510484616735
+D_DONE suite=protocol condition=brightness_0.6 run=E11_resnet18_V100_s9001 macro_f1=0.9722002030039761
+D_DONE suite=protocol condition=brightness_0.6 run=E11_mobilenet_v2_V100_s42 macro_f1=0.9791437093605658
+D_DONE suite=protocol condition=brightness_0.6 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.985184055261934
+D_DONE suite=protocol condition=brightness_0.6 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.9809398852161928
+D_DONE suite=protocol condition=brightness_0.6 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.9808203238111318
+D_DONE suite=protocol condition=brightness_0.6 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.9791920733140058
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V000_s42 macro_f1=0.9400027522744263
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V000_s2026 macro_f1=0.9608047495620721
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V000_s3407 macro_f1=0.9445903400961477
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V000_s1337 macro_f1=0.952524909870174
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V000_s9001 macro_f1=0.9476406258627934
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V001_s42 macro_f1=0.9439314684920607
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V001_s2026 macro_f1=0.9571620824003161
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V001_s3407 macro_f1=0.9532254026472095
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V001_s1337 macro_f1=0.9569445527444753
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V001_s9001 macro_f1=0.942728288509728
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V010_s42 macro_f1=0.9721036353508734
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V010_s2026 macro_f1=0.9638704392649511
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V010_s3407 macro_f1=0.9614743530382257
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V010_s1337 macro_f1=0.9750244479801405
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V010_s9001 macro_f1=0.9488691431291987
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V011_s42 macro_f1=0.9689711084118172
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V011_s2026 macro_f1=0.9672037145108792
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V011_s3407 macro_f1=0.9681903785170728
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V011_s1337 macro_f1=0.9703869450789141
+D_DONE suite=protocol condition=brightness_0.8 run=E2_mnv3s_V011_s9001 macro_f1=0.9585953078190759
+D_DONE suite=protocol condition=brightness_0.8 run=E11_resnet18_V100_s42 macro_f1=0.9712107130561929
+D_DONE suite=protocol condition=brightness_0.8 run=E11_resnet18_V100_s2026 macro_f1=0.9834115667538996
+D_DONE suite=protocol condition=brightness_0.8 run=E11_resnet18_V100_s3407 macro_f1=0.9755016379558146
+D_DONE suite=protocol condition=brightness_0.8 run=E11_resnet18_V100_s1337 macro_f1=0.9887408888428454
+D_DONE suite=protocol condition=brightness_0.8 run=E11_resnet18_V100_s9001 macro_f1=0.9768390509723993
+D_DONE suite=protocol condition=brightness_0.8 run=E11_mobilenet_v2_V100_s42 macro_f1=0.9797351430612422
+D_DONE suite=protocol condition=brightness_0.8 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.9859670666555097
+D_DONE suite=protocol condition=brightness_0.8 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.9824058781775932
+D_DONE suite=protocol condition=brightness_0.8 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.9824379012771651
+D_DONE suite=protocol condition=brightness_0.8 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.98296224021532
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V000_s42 macro_f1=0.943134440341698
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V000_s2026 macro_f1=0.9541628329245414
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V000_s3407 macro_f1=0.9400630115842171
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V000_s1337 macro_f1=0.9473069833157677
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V000_s9001 macro_f1=0.9445537174702603
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V001_s42 macro_f1=0.9462518089820828
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V001_s2026 macro_f1=0.9507258963844848
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V001_s3407 macro_f1=0.9491213004659379
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V001_s1337 macro_f1=0.9547084039953708
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V001_s9001 macro_f1=0.9380970100422961
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V010_s42 macro_f1=0.9681866508220547
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V010_s2026 macro_f1=0.9574274413375455
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V010_s3407 macro_f1=0.9600360040610184
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V010_s1337 macro_f1=0.969914174950984
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V010_s9001 macro_f1=0.9449417818648248
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V011_s42 macro_f1=0.9640392088257823
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V011_s2026 macro_f1=0.9659452382489486
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V011_s3407 macro_f1=0.967847516381053
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V011_s1337 macro_f1=0.9660321338916151
+D_DONE suite=protocol condition=brightness_1.2 run=E2_mnv3s_V011_s9001 macro_f1=0.9550460595381824
+D_DONE suite=protocol condition=brightness_1.2 run=E11_resnet18_V100_s42 macro_f1=0.9642743128197439
+D_DONE suite=protocol condition=brightness_1.2 run=E11_resnet18_V100_s2026 macro_f1=0.9800822531475444
+D_DONE suite=protocol condition=brightness_1.2 run=E11_resnet18_V100_s3407 macro_f1=0.974041580769851
+D_DONE suite=protocol condition=brightness_1.2 run=E11_resnet18_V100_s1337 macro_f1=0.9854498735087912
+D_DONE suite=protocol condition=brightness_1.2 run=E11_resnet18_V100_s9001 macro_f1=0.9760451878737498
+D_DONE suite=protocol condition=brightness_1.2 run=E11_mobilenet_v2_V100_s42 macro_f1=0.973968749755837
+D_DONE suite=protocol condition=brightness_1.2 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.9795912732184581
+D_DONE suite=protocol condition=brightness_1.2 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.981120383351372
+D_DONE suite=protocol condition=brightness_1.2 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.9745453571070031
+D_DONE suite=protocol condition=brightness_1.2 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.984748276760004
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V000_s42 macro_f1=0.9343219272940536
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V000_s2026 macro_f1=0.9385246815338928
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V000_s3407 macro_f1=0.9301497672289883
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V000_s1337 macro_f1=0.938308297686029
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V000_s9001 macro_f1=0.9350879359890866
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V001_s42 macro_f1=0.9372010277317333
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V001_s2026 macro_f1=0.939535167988789
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V001_s3407 macro_f1=0.9400777798366001
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V001_s1337 macro_f1=0.9450157906085762
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V001_s9001 macro_f1=0.9294648231426607
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V010_s42 macro_f1=0.9491010698930691
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V010_s2026 macro_f1=0.9470969291177135
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V010_s3407 macro_f1=0.9499902675161521
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V010_s1337 macro_f1=0.9553349036973802
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V010_s9001 macro_f1=0.9393565697162672
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V011_s42 macro_f1=0.9536167503718195
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V011_s2026 macro_f1=0.9600222165753437
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V011_s3407 macro_f1=0.9629417366472148
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V011_s1337 macro_f1=0.9549467408643447
+D_DONE suite=protocol condition=brightness_1.4 run=E2_mnv3s_V011_s9001 macro_f1=0.9478769687367073
+D_DONE suite=protocol condition=brightness_1.4 run=E11_resnet18_V100_s42 macro_f1=0.9559161179319512
+D_DONE suite=protocol condition=brightness_1.4 run=E11_resnet18_V100_s2026 macro_f1=0.9716170783081871
+D_DONE suite=protocol condition=brightness_1.4 run=E11_resnet18_V100_s3407 macro_f1=0.9671565996699282
+D_DONE suite=protocol condition=brightness_1.4 run=E11_resnet18_V100_s1337 macro_f1=0.9730997588266821
+D_DONE suite=protocol condition=brightness_1.4 run=E11_resnet18_V100_s9001 macro_f1=0.9667323764969469
+D_DONE suite=protocol condition=brightness_1.4 run=E11_mobilenet_v2_V100_s42 macro_f1=0.9588490448405416
+D_DONE suite=protocol condition=brightness_1.4 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.9690788394031702
+D_DONE suite=protocol condition=brightness_1.4 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.9724982641831348
+D_DONE suite=protocol condition=brightness_1.4 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.9612360355815501
+D_DONE suite=protocol condition=brightness_1.4 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.9759560062045363
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V000_s42 macro_f1=0.9334511031301038
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V000_s2026 macro_f1=0.9455214256565039
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V000_s3407 macro_f1=0.9352668372448337
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V000_s1337 macro_f1=0.9433144893106811
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V000_s9001 macro_f1=0.9334163162698387
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V001_s42 macro_f1=0.9284384673978096
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V001_s2026 macro_f1=0.9553443855560088
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V001_s3407 macro_f1=0.939635233974207
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V001_s1337 macro_f1=0.9470135518648589
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V001_s9001 macro_f1=0.9416647724398438
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V010_s42 macro_f1=0.9642109488948128
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V010_s2026 macro_f1=0.9649699861142855
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V010_s3407 macro_f1=0.9585543670220374
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V010_s1337 macro_f1=0.9674115701544279
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V010_s9001 macro_f1=0.9363986920198689
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V011_s42 macro_f1=0.9684089339793857
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V011_s2026 macro_f1=0.9601375199641119
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V011_s3407 macro_f1=0.9667354263272557
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V011_s1337 macro_f1=0.96983948301544
+D_DONE suite=protocol condition=contrast_0.6 run=E2_mnv3s_V011_s9001 macro_f1=0.956004606128627
+D_DONE suite=protocol condition=contrast_0.6 run=E11_resnet18_V100_s42 macro_f1=0.9696511830364909
+D_DONE suite=protocol condition=contrast_0.6 run=E11_resnet18_V100_s2026 macro_f1=0.9779247948032631
+D_DONE suite=protocol condition=contrast_0.6 run=E11_resnet18_V100_s3407 macro_f1=0.9665270775286441
+D_DONE suite=protocol condition=contrast_0.6 run=E11_resnet18_V100_s1337 macro_f1=0.9845705810313093
+D_DONE suite=protocol condition=contrast_0.6 run=E11_resnet18_V100_s9001 macro_f1=0.9735579095615702
+D_DONE suite=protocol condition=contrast_0.6 run=E11_mobilenet_v2_V100_s42 macro_f1=0.9797812166814225
+D_DONE suite=protocol condition=contrast_0.6 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.9822827401826086
+D_DONE suite=protocol condition=contrast_0.6 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.9816380340717263
+D_DONE suite=protocol condition=contrast_0.6 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.9794252268551875
+D_DONE suite=protocol condition=contrast_0.6 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.9784382273395753
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V000_s42 macro_f1=0.9443891714085461
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V000_s2026 macro_f1=0.9610472649214834
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V000_s3407 macro_f1=0.9439700486084566
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V000_s1337 macro_f1=0.9542334781658031
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V000_s9001 macro_f1=0.947804193541975
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V001_s42 macro_f1=0.9427449846191586
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V001_s2026 macro_f1=0.9612382800919284
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V001_s3407 macro_f1=0.949429709501404
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V001_s1337 macro_f1=0.9564057809896889
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V001_s9001 macro_f1=0.9446480936356848
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V010_s42 macro_f1=0.9732125813768058
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V010_s2026 macro_f1=0.9670614483006902
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V010_s3407 macro_f1=0.963151823685602
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V010_s1337 macro_f1=0.9743809574698296
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V010_s9001 macro_f1=0.945140730449703
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V011_s42 macro_f1=0.9723992450808591
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V011_s2026 macro_f1=0.9687568760383622
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V011_s3407 macro_f1=0.967308396535708
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V011_s1337 macro_f1=0.9705458787192499
+D_DONE suite=protocol condition=contrast_0.8 run=E2_mnv3s_V011_s9001 macro_f1=0.9591253464417814
+D_DONE suite=protocol condition=contrast_0.8 run=E11_resnet18_V100_s42 macro_f1=0.9708837193429101
+D_DONE suite=protocol condition=contrast_0.8 run=E11_resnet18_V100_s2026 macro_f1=0.982420428059266
+D_DONE suite=protocol condition=contrast_0.8 run=E11_resnet18_V100_s3407 macro_f1=0.9722262848365442
+D_DONE suite=protocol condition=contrast_0.8 run=E11_resnet18_V100_s1337 macro_f1=0.9888779053008009
+D_DONE suite=protocol condition=contrast_0.8 run=E11_resnet18_V100_s9001 macro_f1=0.9770404109895431
+D_DONE suite=protocol condition=contrast_0.8 run=E11_mobilenet_v2_V100_s42 macro_f1=0.980595838707038
+D_DONE suite=protocol condition=contrast_0.8 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.9841909569545801
+D_DONE suite=protocol condition=contrast_0.8 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.9837538800586605
+D_DONE suite=protocol condition=contrast_0.8 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.9809783516561393
+D_DONE suite=protocol condition=contrast_0.8 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.9831193605661966
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V000_s42 macro_f1=0.9391753103335214
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V000_s2026 macro_f1=0.9523586023223923
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V000_s3407 macro_f1=0.9386854999503383
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V000_s1337 macro_f1=0.9415627683998988
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V000_s9001 macro_f1=0.9412811371205625
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V001_s42 macro_f1=0.9453892137415231
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V001_s2026 macro_f1=0.9533922728971648
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V001_s3407 macro_f1=0.9518498001436893
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V001_s1337 macro_f1=0.9551524215563727
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V001_s9001 macro_f1=0.9409577279752515
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V010_s42 macro_f1=0.963783186566108
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V010_s2026 macro_f1=0.9570917452801005
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V010_s3407 macro_f1=0.9578159595411561
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V010_s1337 macro_f1=0.9668079020053838
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V010_s9001 macro_f1=0.9495958385501677
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V011_s42 macro_f1=0.9691062442558604
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V011_s2026 macro_f1=0.9679231373744808
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V011_s3407 macro_f1=0.9661049885047107
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V011_s1337 macro_f1=0.9650369542478798
+D_DONE suite=protocol condition=contrast_1.2 run=E2_mnv3s_V011_s9001 macro_f1=0.9544245893409223
+D_DONE suite=protocol condition=contrast_1.2 run=E11_resnet18_V100_s42 macro_f1=0.9664212304286497
+D_DONE suite=protocol condition=contrast_1.2 run=E11_resnet18_V100_s2026 macro_f1=0.9819221009363124
+D_DONE suite=protocol condition=contrast_1.2 run=E11_resnet18_V100_s3407 macro_f1=0.9750806199862994
+D_DONE suite=protocol condition=contrast_1.2 run=E11_resnet18_V100_s1337 macro_f1=0.9881453808392769
+D_DONE suite=protocol condition=contrast_1.2 run=E11_resnet18_V100_s9001 macro_f1=0.9753212253436238
+D_DONE suite=protocol condition=contrast_1.2 run=E11_mobilenet_v2_V100_s42 macro_f1=0.9721318423543224
+D_DONE suite=protocol condition=contrast_1.2 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.9826198007080591
+D_DONE suite=protocol condition=contrast_1.2 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.9830571049641539
+D_DONE suite=protocol condition=contrast_1.2 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.9794841382721124
+D_DONE suite=protocol condition=contrast_1.2 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.9820157136643736
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V000_s42 macro_f1=0.921980128394082
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V000_s2026 macro_f1=0.9373716544684028
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V000_s3407 macro_f1=0.9303566629449382
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V000_s1337 macro_f1=0.932706292457823
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V000_s9001 macro_f1=0.9306139113636654
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V001_s42 macro_f1=0.9379592142634464
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V001_s2026 macro_f1=0.9394943729211986
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V001_s3407 macro_f1=0.943121975949407
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V001_s1337 macro_f1=0.9476475715860005
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V001_s9001 macro_f1=0.9348743317973566
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V010_s42 macro_f1=0.9540367693353906
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V010_s2026 macro_f1=0.949009931046557
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V010_s3407 macro_f1=0.9504329542355529
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V010_s1337 macro_f1=0.9572711829627406
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V010_s9001 macro_f1=0.9428445416383454
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V011_s42 macro_f1=0.9551010990636617
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V011_s2026 macro_f1=0.9610206337752466
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V011_s3407 macro_f1=0.9576996998760331
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V011_s1337 macro_f1=0.9554970841993478
+D_DONE suite=protocol condition=contrast_1.4 run=E2_mnv3s_V011_s9001 macro_f1=0.9477870994891434
+D_DONE suite=protocol condition=contrast_1.4 run=E11_resnet18_V100_s42 macro_f1=0.9595022470877792
+D_DONE suite=protocol condition=contrast_1.4 run=E11_resnet18_V100_s2026 macro_f1=0.973675999020943
+D_DONE suite=protocol condition=contrast_1.4 run=E11_resnet18_V100_s3407 macro_f1=0.9657657605085438
+D_DONE suite=protocol condition=contrast_1.4 run=E11_resnet18_V100_s1337 macro_f1=0.9795455113306674
+D_DONE suite=protocol condition=contrast_1.4 run=E11_resnet18_V100_s9001 macro_f1=0.9653576639217646
+D_DONE suite=protocol condition=contrast_1.4 run=E11_mobilenet_v2_V100_s42 macro_f1=0.9614795031251219
+D_DONE suite=protocol condition=contrast_1.4 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.9749485084991334
+D_DONE suite=protocol condition=contrast_1.4 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.9753875651980475
+D_DONE suite=protocol condition=contrast_1.4 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.9731307414720947
+D_DONE suite=protocol condition=contrast_1.4 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.9760319192150285
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V000_s42 macro_f1=0.9474721258367941
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V000_s2026 macro_f1=0.9587708322622227
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V000_s3407 macro_f1=0.9403986547890674
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V000_s1337 macro_f1=0.9482031866000367
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V000_s9001 macro_f1=0.9470856458722261
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V001_s42 macro_f1=0.9442134103189858
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V001_s2026 macro_f1=0.9571668144741043
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V001_s3407 macro_f1=0.9503234642426157
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V001_s1337 macro_f1=0.9561992411188848
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V001_s9001 macro_f1=0.944270026426416
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V010_s42 macro_f1=0.9706500413496449
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V010_s2026 macro_f1=0.9618669036752521
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V010_s3407 macro_f1=0.9636069964575402
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V010_s1337 macro_f1=0.9721659031652848
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V010_s9001 macro_f1=0.9491062821430835
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V011_s42 macro_f1=0.9708503030258193
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V011_s2026 macro_f1=0.9683612697299182
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V011_s3407 macro_f1=0.9652255744554938
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V011_s1337 macro_f1=0.9667305920934349
+D_DONE suite=protocol condition=blur_0.5 run=E2_mnv3s_V011_s9001 macro_f1=0.9563085132965633
+D_DONE suite=protocol condition=blur_0.5 run=E11_resnet18_V100_s42 macro_f1=0.9668688802477289
+D_DONE suite=protocol condition=blur_0.5 run=E11_resnet18_V100_s2026 macro_f1=0.9807773058420726
+D_DONE suite=protocol condition=blur_0.5 run=E11_resnet18_V100_s3407 macro_f1=0.9731576629137905
+D_DONE suite=protocol condition=blur_0.5 run=E11_resnet18_V100_s1337 macro_f1=0.987311354453239
+D_DONE suite=protocol condition=blur_0.5 run=E11_resnet18_V100_s9001 macro_f1=0.9757284892961817
+D_DONE suite=protocol condition=blur_0.5 run=E11_mobilenet_v2_V100_s42 macro_f1=0.9762009465538456
+D_DONE suite=protocol condition=blur_0.5 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.9830523034362221
+D_DONE suite=protocol condition=blur_0.5 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.9835877020008506
+D_DONE suite=protocol condition=blur_0.5 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.9820670215890926
+D_DONE suite=protocol condition=blur_0.5 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.9847158819919414
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V000_s42 macro_f1=0.9233683474874393
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V000_s2026 macro_f1=0.9268466381198686
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V000_s3407 macro_f1=0.9133202063972626
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V000_s1337 macro_f1=0.9119313913920531
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V000_s9001 macro_f1=0.9085284996643929
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V001_s42 macro_f1=0.9120600480118868
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V001_s2026 macro_f1=0.9265900790065197
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V001_s3407 macro_f1=0.9261705903768508
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V001_s1337 macro_f1=0.9252628446610806
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V001_s9001 macro_f1=0.9265500869298195
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V010_s42 macro_f1=0.9454254388396126
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V010_s2026 macro_f1=0.9380739007912677
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V010_s3407 macro_f1=0.9378018496419386
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V010_s1337 macro_f1=0.9408385118675412
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V010_s9001 macro_f1=0.9240069997575461
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V011_s42 macro_f1=0.951857034242073
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V011_s2026 macro_f1=0.9460379501967761
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V011_s3407 macro_f1=0.9417730947251641
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V011_s1337 macro_f1=0.9425202691751865
+D_DONE suite=protocol condition=blur_1.0 run=E2_mnv3s_V011_s9001 macro_f1=0.9372157142211548
+D_DONE suite=protocol condition=blur_1.0 run=E11_resnet18_V100_s42 macro_f1=0.946722144139355
+D_DONE suite=protocol condition=blur_1.0 run=E11_resnet18_V100_s2026 macro_f1=0.9554550317583389
+D_DONE suite=protocol condition=blur_1.0 run=E11_resnet18_V100_s3407 macro_f1=0.9448407578313365
+D_DONE suite=protocol condition=blur_1.0 run=E11_resnet18_V100_s1337 macro_f1=0.9637248763361349
+D_DONE suite=protocol condition=blur_1.0 run=E11_resnet18_V100_s9001 macro_f1=0.9520008553229289
+D_DONE suite=protocol condition=blur_1.0 run=E11_mobilenet_v2_V100_s42 macro_f1=0.9500301593981205
+D_DONE suite=protocol condition=blur_1.0 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.949621612757963
+D_DONE suite=protocol condition=blur_1.0 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.9389538383431824
+D_DONE suite=protocol condition=blur_1.0 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.9587273652013226
+D_DONE suite=protocol condition=blur_1.0 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.9497951470732916
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V000_s42 macro_f1=0.8357989187862336
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V000_s2026 macro_f1=0.8077957325465746
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V000_s3407 macro_f1=0.8165650286632172
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V000_s1337 macro_f1=0.8118078402817365
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V000_s9001 macro_f1=0.8069481121508832
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V001_s42 macro_f1=0.8186205346856533
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V001_s2026 macro_f1=0.828968227048491
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V001_s3407 macro_f1=0.8440110210278008
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V001_s1337 macro_f1=0.8215070172285885
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V001_s9001 macro_f1=0.8407271331874118
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V010_s42 macro_f1=0.8419523620506333
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V010_s2026 macro_f1=0.8398611638250387
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V010_s3407 macro_f1=0.8464738820674138
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V010_s1337 macro_f1=0.8395606204503241
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V010_s9001 macro_f1=0.8148765982221793
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V011_s42 macro_f1=0.8585958470751743
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V011_s2026 macro_f1=0.8588511788445218
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V011_s3407 macro_f1=0.8537296689082196
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V011_s1337 macro_f1=0.847854689883513
+D_DONE suite=protocol condition=blur_1.5 run=E2_mnv3s_V011_s9001 macro_f1=0.8568199847966605
+D_DONE suite=protocol condition=blur_1.5 run=E11_resnet18_V100_s42 macro_f1=0.8468192141290449
+D_DONE suite=protocol condition=blur_1.5 run=E11_resnet18_V100_s2026 macro_f1=0.8632765073074568
+D_DONE suite=protocol condition=blur_1.5 run=E11_resnet18_V100_s3407 macro_f1=0.8393447542384874
+D_DONE suite=protocol condition=blur_1.5 run=E11_resnet18_V100_s1337 macro_f1=0.8731965201535365
+D_DONE suite=protocol condition=blur_1.5 run=E11_resnet18_V100_s9001 macro_f1=0.8412179601479461
+D_DONE suite=protocol condition=blur_1.5 run=E11_mobilenet_v2_V100_s42 macro_f1=0.8300259164028099
+D_DONE suite=protocol condition=blur_1.5 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.827574650510742
+D_DONE suite=protocol condition=blur_1.5 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.8145447650101006
+D_DONE suite=protocol condition=blur_1.5 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.8445275579778202
+D_DONE suite=protocol condition=blur_1.5 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.845307114227177
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V000_s42 macro_f1=0.9439964627823137
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V000_s2026 macro_f1=0.9595943306068795
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V000_s3407 macro_f1=0.9413027109379941
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V000_s1337 macro_f1=0.9527753395593214
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V000_s9001 macro_f1=0.9476938498783554
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V001_s42 macro_f1=0.9459872342575903
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V001_s2026 macro_f1=0.9571739091098079
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V001_s3407 macro_f1=0.9530435416382406
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V001_s1337 macro_f1=0.9565652335727652
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V001_s9001 macro_f1=0.9422819773108098
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V010_s42 macro_f1=0.9709965592829563
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V010_s2026 macro_f1=0.9587106682277059
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V010_s3407 macro_f1=0.9632874185929509
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V010_s1337 macro_f1=0.9737787364229729
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V010_s9001 macro_f1=0.9502806343748009
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V011_s42 macro_f1=0.9694867399980226
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V011_s2026 macro_f1=0.9661073843435396
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V011_s3407 macro_f1=0.9662804995743614
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V011_s1337 macro_f1=0.9692879584083447
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E2_mnv3s_V011_s9001 macro_f1=0.9574351893419107
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E11_resnet18_V100_s42 macro_f1=0.9692702445995213
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E11_resnet18_V100_s2026 macro_f1=0.9817870400928688
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E11_resnet18_V100_s3407 macro_f1=0.9751620021472146
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E11_resnet18_V100_s1337 macro_f1=0.9885711839572947
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E11_resnet18_V100_s9001 macro_f1=0.978698118118659
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E11_mobilenet_v2_V100_s42 macro_f1=0.9742240405881893
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.9825966984118524
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.9842994654100738
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.9796345583637236
+D_DONE suite=protocol condition=noise_0.01_seed11 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.9841492133749323
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V000_s42 macro_f1=0.9457524809040554
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V000_s2026 macro_f1=0.9591871420234425
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V000_s3407 macro_f1=0.9408406776665521
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V000_s1337 macro_f1=0.95161105065584
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V000_s9001 macro_f1=0.9471235826693918
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V001_s42 macro_f1=0.9482348009861936
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V001_s2026 macro_f1=0.9577536187660112
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V001_s3407 macro_f1=0.9513571358700532
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V001_s1337 macro_f1=0.9547119042529635
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V001_s9001 macro_f1=0.9438969129860681
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V010_s42 macro_f1=0.9710423368867146
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V010_s2026 macro_f1=0.9598333409874105
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V010_s3407 macro_f1=0.9636707649914059
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V010_s1337 macro_f1=0.9747653600006108
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V010_s9001 macro_f1=0.9500381454530451
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V011_s42 macro_f1=0.9698924738263055
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V011_s2026 macro_f1=0.9685247315540956
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V011_s3407 macro_f1=0.966975784676997
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V011_s1337 macro_f1=0.9682113228332521
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E2_mnv3s_V011_s9001 macro_f1=0.9568456723604404
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E11_resnet18_V100_s42 macro_f1=0.9692658483577546
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E11_resnet18_V100_s2026 macro_f1=0.9818638562032608
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E11_resnet18_V100_s3407 macro_f1=0.9745544258357579
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E11_resnet18_V100_s1337 macro_f1=0.9890700915899484
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E11_resnet18_V100_s9001 macro_f1=0.978197056539078
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E11_mobilenet_v2_V100_s42 macro_f1=0.9739707625829771
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.9810632008671631
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.9842503143177281
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.979117087251923
+D_DONE suite=protocol condition=noise_0.01_seed23 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.9830981582298456
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V000_s42 macro_f1=0.9307379186360657
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V000_s2026 macro_f1=0.9375225049189869
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V000_s3407 macro_f1=0.9257929779090377
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V000_s1337 macro_f1=0.9390870261374258
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V000_s9001 macro_f1=0.9333456899416983
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V001_s42 macro_f1=0.9284807345853876
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V001_s2026 macro_f1=0.9407612531434969
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V001_s3407 macro_f1=0.9363227489354092
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V001_s1337 macro_f1=0.941609828552999
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V001_s9001 macro_f1=0.9316075440927623
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V010_s42 macro_f1=0.9484174074276409
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V010_s2026 macro_f1=0.9388598979656022
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V010_s3407 macro_f1=0.9500539378658696
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V010_s1337 macro_f1=0.9564104469302595
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V010_s9001 macro_f1=0.9349541840781704
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V011_s42 macro_f1=0.9551178025479037
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V011_s2026 macro_f1=0.9503409621627601
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V011_s3407 macro_f1=0.9513894968116693
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V011_s1337 macro_f1=0.9546447404296576
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E2_mnv3s_V011_s9001 macro_f1=0.9456288885313959
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E11_resnet18_V100_s42 macro_f1=0.9578478056770706
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E11_resnet18_V100_s2026 macro_f1=0.9729883727110419
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E11_resnet18_V100_s3407 macro_f1=0.9655480076194187
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E11_resnet18_V100_s1337 macro_f1=0.9742258352015705
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E11_resnet18_V100_s9001 macro_f1=0.9646877211405719
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E11_mobilenet_v2_V100_s42 macro_f1=0.9133117046832074
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.919809620154719
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.9307443735673492
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.9274394705722968
+D_DONE suite=protocol condition=noise_0.03_seed11 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.9242168162887712
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V000_s42 macro_f1=0.9260730574517115
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V000_s2026 macro_f1=0.9379620990005008
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V000_s3407 macro_f1=0.9261836673444345
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V000_s1337 macro_f1=0.9379093689305356
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V000_s9001 macro_f1=0.9325652257933795
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V001_s42 macro_f1=0.9290021424304863
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V001_s2026 macro_f1=0.941955263722417
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V001_s3407 macro_f1=0.9364536932481438
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V001_s1337 macro_f1=0.9381666030180412
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V001_s9001 macro_f1=0.9342243921297637
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V010_s42 macro_f1=0.9566929608320066
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V010_s2026 macro_f1=0.93897293145542
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V010_s3407 macro_f1=0.9459529330828231
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V010_s1337 macro_f1=0.9563686913386619
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V010_s9001 macro_f1=0.9321398620010016
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V011_s42 macro_f1=0.9562501525981048
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V011_s2026 macro_f1=0.9513709899402061
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V011_s3407 macro_f1=0.9514419943148358
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V011_s1337 macro_f1=0.9575471575071798
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E2_mnv3s_V011_s9001 macro_f1=0.94380651014357
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E11_resnet18_V100_s42 macro_f1=0.9565229836404165
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E11_resnet18_V100_s2026 macro_f1=0.9730339339101453
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E11_resnet18_V100_s3407 macro_f1=0.9637237352800905
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E11_resnet18_V100_s1337 macro_f1=0.973357177579133
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E11_resnet18_V100_s9001 macro_f1=0.9647221043610283
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E11_mobilenet_v2_V100_s42 macro_f1=0.9103987285152036
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.9194665646387992
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.9262479634553592
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.9277774574965183
+D_DONE suite=protocol condition=noise_0.03_seed23 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.9216065301716946
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V000_s42 macro_f1=0.9004413220188381
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V000_s2026 macro_f1=0.8960411773115423
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V000_s3407 macro_f1=0.8940151977341622
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V000_s1337 macro_f1=0.9058288270786177
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V000_s9001 macro_f1=0.9041907589915857
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V001_s42 macro_f1=0.8939474801436263
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V001_s2026 macro_f1=0.9041280805580322
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V001_s3407 macro_f1=0.9076671738618814
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V001_s1337 macro_f1=0.9073634367495115
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V001_s9001 macro_f1=0.9080956251357769
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V010_s42 macro_f1=0.9186232836804319
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V010_s2026 macro_f1=0.897442643772855
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V010_s3407 macro_f1=0.9172507093493719
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V010_s1337 macro_f1=0.9189818800626317
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V010_s9001 macro_f1=0.8954501026763888
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V011_s42 macro_f1=0.922859438982283
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V011_s2026 macro_f1=0.9171823499572115
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V011_s3407 macro_f1=0.9154631894425356
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V011_s1337 macro_f1=0.9221286091328564
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E2_mnv3s_V011_s9001 macro_f1=0.9131786962370942
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E11_resnet18_V100_s42 macro_f1=0.923168207622411
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E11_resnet18_V100_s2026 macro_f1=0.9407240753922634
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E11_resnet18_V100_s3407 macro_f1=0.928186217816855
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E11_resnet18_V100_s1337 macro_f1=0.941846660105795
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E11_resnet18_V100_s9001 macro_f1=0.9253820326454805
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E11_mobilenet_v2_V100_s42 macro_f1=0.8250487436673453
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.8437222811737366
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.8478196333518948
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.8634775789653639
+D_DONE suite=protocol condition=noise_0.05_seed11 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.8189807880579173
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V000_s42 macro_f1=0.9000567378362532
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V000_s2026 macro_f1=0.8887145186829863
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V000_s3407 macro_f1=0.89357479173664
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V000_s1337 macro_f1=0.9004199203932791
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V000_s9001 macro_f1=0.9013069091061775
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V001_s42 macro_f1=0.8917687935682096
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V001_s2026 macro_f1=0.9060528624682697
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V001_s3407 macro_f1=0.9065901141314318
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V001_s1337 macro_f1=0.9009046883439658
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V001_s9001 macro_f1=0.9029183275184961
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V010_s42 macro_f1=0.9186720602954799
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V010_s2026 macro_f1=0.8958502494323338
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V010_s3407 macro_f1=0.9139466294318735
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V010_s1337 macro_f1=0.9150364573291204
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V010_s9001 macro_f1=0.8956758858082848
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V011_s42 macro_f1=0.9175016775383882
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V011_s2026 macro_f1=0.9125751274040769
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V011_s3407 macro_f1=0.917478563970219
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V011_s1337 macro_f1=0.9245929018015463
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E2_mnv3s_V011_s9001 macro_f1=0.9105563065449981
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E11_resnet18_V100_s42 macro_f1=0.9211396001906531
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E11_resnet18_V100_s2026 macro_f1=0.9412829232552942
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E11_resnet18_V100_s3407 macro_f1=0.927459928625872
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E11_resnet18_V100_s1337 macro_f1=0.9394043461263358
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E11_resnet18_V100_s9001 macro_f1=0.9244949465873734
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E11_mobilenet_v2_V100_s42 macro_f1=0.8253108843724434
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E11_mobilenet_v2_V100_s2026 macro_f1=0.8455763111745587
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E11_mobilenet_v2_V100_s3407 macro_f1=0.8448759124178202
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E11_mobilenet_v2_V100_s1337 macro_f1=0.8627430988423211
+D_DONE suite=protocol condition=noise_0.05_seed23 run=E11_mobilenet_v2_V100_s9001 macro_f1=0.8171458670841438
+D_PHASE_COMPLETE

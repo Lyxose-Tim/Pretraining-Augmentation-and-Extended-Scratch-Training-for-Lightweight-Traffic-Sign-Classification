@@ -15,7 +15,7 @@ from .revision2_analysis import ALL, FORMAL, LABELS, OUTPUT, REPO, predictions, 
 from . import aggregate, common, data, evaluate, robust
 
 
-NATIVE_ROOT = PurePosixPath("/root/rivermind-data")
+DATASET_DIRECTORIES = {"gtsrb", "tsrd", "btsc"}
 MANIFESTS = REPO / "data/manifests_v2"
 
 
@@ -23,8 +23,16 @@ def manifest(name):
     return common.read_csv(MANIFESTS / (name + ".csv"))
 
 
+def archive_member_name(manifest_path):
+    parts = PurePosixPath(manifest_path.replace("\\", "/")).parts
+    for index, part in enumerate(parts):
+        if part in DATASET_DIRECTORIES and ".." not in parts[index:]:
+            return PurePosixPath(*parts[index:]).as_posix()
+    raise ValueError(f"Manifest path has no supported dataset directory: {manifest_path}")
+
+
 def image_at(archive, row):
-    name = PurePosixPath(row["path"]).relative_to(NATIVE_ROOT).as_posix()
+    name = archive_member_name(row["path"])
     with archive.extractfile(name) as stream:
         payload = stream.read()
     if hashlib.sha256(payload).hexdigest() != row["sha256"]:
@@ -51,7 +59,7 @@ def image_sizes(archive, rows):
         raise RuntimeError("Unexpected revision 2 metadata access history")
     records = []
     for row in rows:
-        name = PurePosixPath(row["path"]).relative_to(NATIVE_ROOT).as_posix()
+        name = archive_member_name(row["path"])
         with archive.extractfile(name) as stream, Image.open(stream) as image:
             width, height = image.size
         records.append(dict(sample_id=row["sample_id"], width=width, height=height, short_edge=min(width, height),

@@ -1,0 +1,136 @@
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=eager_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=eager_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=eager_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=eager_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=eager_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=eager_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=eager_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=eager_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=eager_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=compile_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=compile_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=compile_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=compile_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=compile_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=compile_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=compile_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=compile_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=compile_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=ort_cuda_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=ort_cuda_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=ort_cuda_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=ort_cuda_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=ort_cuda_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=ort_cuda_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=ort_cuda_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=ort_cuda_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v3_small variant=ort_cuda_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=eager_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=eager_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=eager_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=eager_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=eager_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=eager_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=eager_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=eager_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=eager_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=compile_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=compile_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=compile_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=compile_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=compile_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=compile_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=compile_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=compile_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=compile_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=ort_cuda_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=ort_cuda_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=ort_cuda_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=ort_cuda_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=ort_cuda_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=ort_cuda_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=ort_cuda_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=ort_cuda_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=shufflenet_v2_x1_0 variant=ort_cuda_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=eager_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=eager_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=eager_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=eager_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=eager_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=eager_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=eager_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=eager_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=eager_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=compile_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=compile_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=compile_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=compile_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=compile_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=compile_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=compile_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=compile_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=compile_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=ort_cuda_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=ort_cuda_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=ort_cuda_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=ort_cuda_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=ort_cuda_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=ort_cuda_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=ort_cuda_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=ort_cuda_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=mobilenet_v2 variant=ort_cuda_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=eager_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=eager_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=eager_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=eager_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=eager_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=eager_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=eager_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=eager_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=eager_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=compile_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=compile_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=compile_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=compile_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=compile_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=compile_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=compile_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=compile_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=compile_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=ort_cuda_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=ort_cuda_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=ort_cuda_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=ort_cuda_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=ort_cuda_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=ort_cuda_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=ort_cuda_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=ort_cuda_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=efficientnet_b0 variant=ort_cuda_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=eager_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=eager_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=eager_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=eager_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=eager_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=eager_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=eager_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=eager_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=eager_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=compile_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=compile_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=compile_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=compile_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=compile_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=compile_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=compile_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=compile_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=compile_fp32 batch=256
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=ort_cuda_fp32 batch=1
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=ort_cuda_fp32 batch=2
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=ort_cuda_fp32 batch=4
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=ort_cuda_fp32 batch=8
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=ort_cuda_fp32 batch=16
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=ort_cuda_fp32 batch=32
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=ort_cuda_fp32 batch=64
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=ort_cuda_fp32 batch=128
+RUNTIME_DONE runtime_batch_sweep.csv arch=resnet18 variant=ort_cuda_fp32 batch=256
+REV2_JOB_COMPLETE

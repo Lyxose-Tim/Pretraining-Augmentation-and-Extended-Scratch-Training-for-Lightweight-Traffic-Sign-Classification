@@ -1,0 +1,22 @@
+RUNTIME_DONE runtime_end2end.csv arch=mobilenet_v3_small variant=eager_fp32 sample_id=00103
+RUNTIME_DONE runtime_end2end.csv arch=mobilenet_v3_small variant=compile_fp32 sample_id=00103
+RUNTIME_DONE runtime_end2end.csv arch=resnet18 variant=eager_fp32 sample_id=00103
+RUNTIME_DONE runtime_end2end.csv arch=resnet18 variant=compile_fp32 sample_id=00103
+RUNTIME_DONE runtime_fidelity.csv run_id=E2_mnv3s_V111_s42 variant=eager_fp16 batch=64
+RUNTIME_DONE runtime_fidelity.csv run_id=E2_mnv3s_V111_s42 variant=compile_fp32 batch=64
+RUNTIME_DONE runtime_fidelity.csv run_id=E2_mnv3s_V111_s42 variant=compile_fp32_default batch=64
+RUNTIME_DONE runtime_fidelity.csv run_id=E2_mnv3s_V111_s42 variant=ort_cuda_fp32 batch=64
+RUNTIME_DONE runtime_fidelity.csv run_id=E2_mnv3s_V111_s42 variant=ort_cpu_fp32 batch=64
+RUNTIME_DONE runtime_resolution.csv size=96 variant=eager_fp32
+RUNTIME_DONE runtime_resolution.csv size=96 variant=compile_fp32
+RUNTIME_DONE runtime_resolution.csv size=96 variant=ort_cpu_fp32
+RUNTIME_DONE runtime_resolution.csv size=128 variant=eager_fp32
+RUNTIME_DONE runtime_resolution.csv size=128 variant=compile_fp32
+RUNTIME_DONE runtime_resolution.csv size=128 variant=ort_cpu_fp32
+RUNTIME_DONE runtime_resolution.csv size=160 variant=eager_fp32
+RUNTIME_DONE runtime_resolution.csv size=160 variant=compile_fp32
+RUNTIME_DONE runtime_resolution.csv size=160 variant=ort_cpu_fp32
+RUNTIME_DONE runtime_resolution.csv size=224 variant=eager_fp32
+RUNTIME_DONE runtime_resolution.csv size=224 variant=compile_fp32
+RUNTIME_DONE runtime_resolution.csv size=224 variant=ort_cpu_fp32
+REV2_JOB_COMPLETE

@@ -6,13 +6,29 @@
 - 阶段 A：本机完成原预测统计和图像审计；归档产物 100 个。
 - 阶段 D：两项 D0 检查通过，核验 70 个模型的登记扰动输出。
 - 阶段 E：独立会话起点（UTC）：2026-12-09T04:51:35.623091+00:00、2026-12-09T06:51:54.292505+00:00、2026-12-09T10:09:15.622158+00:00。
-- 阶段 B：未启动；当前只交付 P0。
-- 阶段 C/F：尚未执行。
+- 阶段 B：全部训练及校验完毕。
+- 阶段 C/F：评估及汇总完毕。
 
 ## 偏离与实施说明
 
-- E1 was restarted after excluding Kineto's duplicate GPU projections from the host wall-time annotations. The failed attempt produced no measurements; the registered 50-forward profiling protocol was unchanged.
-- E6 logs one separate eager FP32 pass for the logits reference because the archived NPZ does not contain logits.
-- E7 uses the common five formal seeds across resolutions.
-- Stage A image decoding and image analyses used the verified assets copied to the local controller.
-- A10 example sampling uses sensitivity-threshold pairs to reach 20 examples where the primary pool is smaller than 20.
+- E1 去除 Kineto 在主机墙钟标记中生成的重复 GPU 投影后重新运行。首次运行未产生测量结果，登记的 50 次前向分析规程未改变。
+- E6 的存档 NPZ 不含 logits，因此另做一次 eager FP32 推理，记录 logits 参照。
+- E7 在各输入分辨率间使用共同的 5 个正式种子。
+- A 阶段使用核验后的图像副本在本机解码和分析。
+- A10 主阈值下可用示例不足 20 个时，以敏感性阈值下的样本补足。
+- B3 的 pilot 种子只用于验证集选择，未纳入 C 阶段测试。
+- B5/B6 的增强仅注入训练变换，未修改 v2/data.py。
+- 冻结的 C 阶段计划对 B5 只规定 D4，故无 B5 的未见扰动评估结果。
+
+## RV 检验
+
+| 编号 | n | 均值差 | 95% CI | Holm p |
+| --- | ---: | ---: | --- | ---: |
+| RV1 | 10 | 0.012153278315467485 | 0.0021884258524642528, 0.022118130778470718 | 0.08859925593816223 |
+| RV2 | 10 | -0.003703156525867424 | -0.010236564263254906, 0.0028302512115200578 | 0.46362735282495504 |
+| RV3 | 5 | 0.013629047876141854 | 0.01007462116033687, 0.017183474591946836 | 0.0026450788234417804 |
+| RV4 | 5 | 0.01227109843071752 | 0.005772703933666688, 0.018769492927768354 | 0.031640019790121966 |
+| RV5 | 10 | -0.0076027112306073065 | -0.01385607573816161, -0.0013493467230530016 | 0.08859925593816223 |
+| RV6 | 10 | 0.0024185208742551144 | -0.0028405602845379603, 0.00767760203304819 | 0.46362735282495504 |
+
+数值来源：`contrasts_revision2.csv`。

@@ -1,0 +1,11 @@
+RUNTIME_DONE runtime_profile.csv arch=mobilenet_v3_small variant=eager_fp32
+RUNTIME_DONE runtime_profile.csv arch=mobilenet_v3_small variant=compile_fp32
+RUNTIME_DONE runtime_profile.csv arch=shufflenet_v2_x1_0 variant=eager_fp32
+RUNTIME_DONE runtime_profile.csv arch=shufflenet_v2_x1_0 variant=compile_fp32
+RUNTIME_DONE runtime_profile.csv arch=mobilenet_v2 variant=eager_fp32
+RUNTIME_DONE runtime_profile.csv arch=mobilenet_v2 variant=compile_fp32
+RUNTIME_DONE runtime_profile.csv arch=efficientnet_b0 variant=eager_fp32
+RUNTIME_DONE runtime_profile.csv arch=efficientnet_b0 variant=compile_fp32
+RUNTIME_DONE runtime_profile.csv arch=resnet18 variant=eager_fp32
+RUNTIME_DONE runtime_profile.csv arch=resnet18 variant=compile_fp32
+REV2_JOB_COMPLETE

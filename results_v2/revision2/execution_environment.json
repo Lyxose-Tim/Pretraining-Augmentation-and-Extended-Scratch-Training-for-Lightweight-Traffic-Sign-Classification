@@ -1,87 +1,85 @@
-﻿{
-    "verified_at_utc":  "2026-12-08T18:02:07.1840769Z",
-    "host":  "<cloud-host>",
-    "cloud_git_commit":  "16a45426aa4ffbf532bd967887bb916825696536",
-    "hardware":  {
-                     "gpu":  "NVIDIA GeForce RTX 3090",
-                     "cpu":  "AMD EPYC 7742 64-Core Processor",
-                     "driver":  "580.119.02",
-                     "cpu_governor":  "performance"
-                 },
-    "versions":  {
-                     "python":  "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]",
-                     "python_path":  "/opt/conda/bin/python",
-                     "cpu":  "x86_64",
-                     "torch":  "2.12.1+cu130",
-                     "torchvision":  "0.27.1+cu130",
-                     "cuda":  "13.0",
-                     "cudnn":  92000,
-                     "onnx":  "1.19.1",
-                     "ort_gpu":  "1.32.0",
-                     "ort_cpu":  null,
-                     "scipy":  "1.18.1",
-                     "numpy":  "2.4.4",
-                     "pillow":  "12.2.0",
-                     "ort_providers":  [
-                                           "TensorrtExecutionProvider",
-                                           "CUDAExecutionProvider",
-                                           "CPUExecutionProvider"
-                                       ]
-                 },
-    "manifest_checks":  [
-                            {
-                                "split":  "train_v2",
-                                "n":  32579,
-                                "missing":  0,
-                                "manifest_sha256":  "3d5735c61445d106516830c03e9fe2dec154b5506a24b8561aa73aa12f7af4ab"
-                            },
-                            {
-                                "split":  "val",
-                                "n":  6600,
-                                "missing":  0,
-                                "manifest_sha256":  "a89d185f06eb6160cc8a049c916414509f57a709d5a7e823958772e6cd251dea"
-                            },
-                            {
-                                "split":  "test",
-                                "n":  12630,
-                                "missing":  0,
-                                "manifest_sha256":  "54491bfcf664678091a087da25539737907bad2367ceb277d9b2cd66ea4186e8"
-                            },
-                            {
-                                "split":  "tsrd_train",
-                                "n":  4170,
-                                "missing":  0,
-                                "manifest_sha256":  "2049b672032fc4f2cb28f16ab0d4072ed11f5fa8d19b38dc80d3a3700ae8a256"
-                            },
-                            {
-                                "split":  "tsrd_test",
-                                "n":  1994,
-                                "missing":  0,
-                                "manifest_sha256":  "c0467a5ddb3af825d153da7832fb09929ff77e5d03f28d9f64b48897eb888cfa"
-                            },
-                            {
-                                "split":  "btsc_train",
-                                "n":  4575,
-                                "missing":  0,
-                                "manifest_sha256":  "d824619e2ca638967e108ad886890cdf05d2e0fe852399542865964d82997ab3"
-                            },
-                            {
-                                "split":  "btsc_test",
-                                "n":  2520,
-                                "missing":  0,
-                                "manifest_sha256":  "f851b7ffd0ab647268472dfea1c2ae1cf97357bda67d47ebcfb05555bceb136c"
-                            }
-                        ],
-    "protocol_and_code_sha256":  {
-                                     "configs/v2/protocol_v2.yaml":  "737358a52ae997c2a7a1231369109f6426dfa0b36bdf9b580f693d0351a86341",
-                                     "v2/efficiency.py":  "6f3cc79e9b70b791522f02e6f4675e2bae5f00924d79ddd63d10cdd91ce22457",
-                                     "v2/common.py":  "706eb1f4c9420380c847722ec4c2338a3ac07d86fba139f6093f5f98f3852d24",
-                                     "v2/followup.py":  "bd5a34592bf7b7f493a29e8f5b7187002d7071fe3bb7a1187a09619f20010812",
-                                     "v2/robust.py":  "4d83951a3d9c828c7c60da555b940f87aded6afc5476f2d69e8a0eb400ebe996",
-                                     "v2/evaluate.py":  "271d0bd88f7ab478f486ab454c93d36bc716e9e7fce90e1e5de19314ca22a13e",
-                                     "v2/data.py":  "b982b833a406f1f2b01e08a357e3f5fe672a45aef536bd629b326d1a07642ef5",
-                                     "v2/train.py":  "bd0572f5f81be48e3823cc48efee06c0c86c671c4bafea3749d24dbe73c5f2bf",
-                                     "v2/models.py":  "e1c682f403748ff0d4cd26db4bc617b58dcae581dfd60619f22cbe5ca5eff331",
-                                     "v2/matrix.py":  "5ecfc36fb23db9092cd96fea70f2a3edea9273746a2626889d77155d9895d581"
-                                 }
+{
+  "verified_at_utc": "2026-12-08T18:02:07.1840769Z",
+  "cloud_git_commit": "16a45426aa4ffbf532bd967887bb916825696536",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "cpu": "AMD EPYC 7742 64-Core Processor",
+    "driver": "580.119.02",
+    "cpu_governor": "performance"
+  },
+  "versions": {
+    "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]",
+    "cpu": "x86_64",
+    "torch": "2.12.1+cu130",
+    "torchvision": "0.27.1+cu130",
+    "cuda": "13.0",
+    "cudnn": 92000,
+    "onnx": "1.19.1",
+    "ort_gpu": "1.32.0",
+    "ort_cpu": null,
+    "scipy": "1.18.1",
+    "numpy": "2.4.4",
+    "pillow": "12.2.0",
+    "ort_providers": [
+      "TensorrtExecutionProvider",
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ]
+  },
+  "manifest_checks": [
+    {
+      "split": "train_v2",
+      "n": 32579,
+      "missing": 0,
+      "manifest_sha256": "3d5735c61445d106516830c03e9fe2dec154b5506a24b8561aa73aa12f7af4ab"
+    },
+    {
+      "split": "val",
+      "n": 6600,
+      "missing": 0,
+      "manifest_sha256": "a89d185f06eb6160cc8a049c916414509f57a709d5a7e823958772e6cd251dea"
+    },
+    {
+      "split": "test",
+      "n": 12630,
+      "missing": 0,
+      "manifest_sha256": "54491bfcf664678091a087da25539737907bad2367ceb277d9b2cd66ea4186e8"
+    },
+    {
+      "split": "tsrd_train",
+      "n": 4170,
+      "missing": 0,
+      "manifest_sha256": "2049b672032fc4f2cb28f16ab0d4072ed11f5fa8d19b38dc80d3a3700ae8a256"
+    },
+    {
+      "split": "tsrd_test",
+      "n": 1994,
+      "missing": 0,
+      "manifest_sha256": "c0467a5ddb3af825d153da7832fb09929ff77e5d03f28d9f64b48897eb888cfa"
+    },
+    {
+      "split": "btsc_train",
+      "n": 4575,
+      "missing": 0,
+      "manifest_sha256": "d824619e2ca638967e108ad886890cdf05d2e0fe852399542865964d82997ab3"
+    },
+    {
+      "split": "btsc_test",
+      "n": 2520,
+      "missing": 0,
+      "manifest_sha256": "f851b7ffd0ab647268472dfea1c2ae1cf97357bda67d47ebcfb05555bceb136c"
+    }
+  ],
+  "protocol_and_code_sha256": {
+    "configs/v2/protocol_v2.yaml": "737358a52ae997c2a7a1231369109f6426dfa0b36bdf9b580f693d0351a86341",
+    "v2/efficiency.py": "6f3cc79e9b70b791522f02e6f4675e2bae5f00924d79ddd63d10cdd91ce22457",
+    "v2/common.py": "706eb1f4c9420380c847722ec4c2338a3ac07d86fba139f6093f5f98f3852d24",
+    "v2/followup.py": "bd5a34592bf7b7f493a29e8f5b7187002d7071fe3bb7a1187a09619f20010812",
+    "v2/robust.py": "4d83951a3d9c828c7c60da555b940f87aded6afc5476f2d69e8a0eb400ebe996",
+    "v2/evaluate.py": "271d0bd88f7ab478f486ab454c93d36bc716e9e7fce90e1e5de19314ca22a13e",
+    "v2/data.py": "b982b833a406f1f2b01e08a357e3f5fe672a45aef536bd629b326d1a07642ef5",
+    "v2/train.py": "bd0572f5f81be48e3823cc48efee06c0c86c671c4bafea3749d24dbe73c5f2bf",
+    "v2/models.py": "e1c682f403748ff0d4cd26db4bc617b58dcae581dfd60619f22cbe5ca5eff331",
+    "v2/matrix.py": "5ecfc36fb23db9092cd96fea70f2a3edea9273746a2626889d77155d9895d581"
+  }
 }

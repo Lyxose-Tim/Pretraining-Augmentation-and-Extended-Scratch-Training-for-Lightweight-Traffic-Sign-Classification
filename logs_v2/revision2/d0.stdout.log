@@ -1,0 +1,2 @@
+D0_SELFCHECK E2_mnv3s_V111_s42 blur_1.0 actual=0.9459795422529701 expected=0.9459795422529701 abs_delta=0.0
+D0_SELFCHECK E2_mnv3s_V111_s42 noise_0.03_seed11 actual=0.9483130186142857 expected=0.9483130186142857 abs_delta=0.0

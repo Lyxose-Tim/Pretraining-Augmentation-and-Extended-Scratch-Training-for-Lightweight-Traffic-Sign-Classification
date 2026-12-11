@@ -1246,4 +1246,4 @@ utc,run_id,git_commit,command,mode
 2026-12-05T17:38:27.984484+00:00,E20_mnv3s_V011x3_s2718,9b45ccf69d0d4294212e210818db6caa0eac8b4d,/root/experiments/traffic_signs/v2/followup.py --evaluate,followup_eval
 2026-12-05T17:38:32.251431+00:00,E20_mnv3s_V011x3_s4242,9b45ccf69d0d4294212e210818db6caa0eac8b4d,/root/experiments/traffic_signs/v2/followup.py --evaluate,followup_eval
 2026-12-05T17:38:36.028824+00:00,E20_mnv3s_V011x3_s8086,9b45ccf69d0d4294212e210818db6caa0eac8b4d,/root/experiments/traffic_signs/v2/followup.py --evaluate,followup_eval
-2026-12-08T18:17:15.074961+00:00,ALL,a0188e4dcb25cfe16b2dd6ccd317ab36a1125760e96b78ddb7ea519bd1beecf4,E:\Lyxose\Documents\traffic_signs_20261124\traffic_signs\v2\revision2_images.py C:/Users/Lyxose/AppData/Local/Temp/vscode-agent-codex-sandbox-r8xGeG/rev2_registered_images.tar size-and-example,revision2_metadata
+2026-12-08T18:17:15.074961+00:00,ALL,a0188e4dcb25cfe16b2dd6ccd317ab36a1125760e96b78ddb7ea519bd1beecf4,python -m v2.revision2_images,revision2_metadata

@@ -106,12 +106,12 @@ def p0_summary():
     session_times = runtime_sessions(e_rows["runtime_sessions.csv"])
     e_files += stage_files(["runtime_session_summary.csv"])
     deviations = [
-        "E1 was restarted after excluding Kineto's duplicate GPU projections from the host wall-time annotations. "
-        "The failed attempt produced no measurements; the registered 50-forward profiling protocol was unchanged.",
-        "E6 logs one separate eager FP32 pass for the logits reference because the archived NPZ does not contain logits.",
-        "E7 uses the common five formal seeds across resolutions.",
-        "Stage A image decoding and image analyses used the verified assets copied to the local controller.",
-        "A10 example sampling uses sensitivity-threshold pairs to reach 20 examples where the primary pool is smaller than 20.",
+        "E1 去除 Kineto 在主机墙钟标记中生成的重复 GPU 投影后重新运行。首次运行未产生测量结果，"
+        "登记的 50 次前向分析规程未改变。",
+        "E6 的存档 NPZ 不含 logits，因此另做一次 eager FP32 推理，记录 logits 参照。",
+        "E7 在各输入分辨率间使用共同的 5 个正式种子。",
+        "A 阶段使用核验后的图像副本在本机解码和分析。",
+        "A10 主阈值下可用示例不足 20 个时，以敏感性阈值下的样本补足。",
     ]
     meta = freeze | {"hardware": execution["hardware"], "versions": execution["versions"],
                      "cloud_git_commit": execution["cloud_git_commit"], "finished_at_utc": None}
@@ -124,7 +124,7 @@ def p0_summary():
         "stage_E": {"files": e_files, "session_times_utc": session_times, "drift_explained": "unknown"},
         "stage_B": {"runs": [], "scratch_recipe_selected": {}, "skipped": []},
         "stage_C": {"files": []}, "RV_family": [], "deviations": deviations,
-        "logs": {"local_path": "logs_v2/revision2", "remote_path": "logs_v2/revision2"},
+        "logs": {"local_path": "logs_v2/revision2"},
     }
 
 
@@ -139,7 +139,7 @@ def contrast_output(summary):
     def add_row(name, definition, diffs, sources, seeds, family, metric):
         row = dict(contrast_id=name, family=family, is_primary=0, claim="REVISION2", definition=definition,
                    metric=metric, dataset="gtsrb", view="official_full",
-                   **stats.seed_test(diffs), n_positive=sum(value > 0 for value in diffs),
+                   **stats.seed_test(diffs), n_positive=sum(int(value > 0) for value in diffs),
                    seed_basis="formal5+extension5" if seeds == ALL else "formal5",
                    source=";".join(dict.fromkeys(sources)), p_holm="")
         report.append(row)
@@ -226,7 +226,7 @@ def contrast_output(summary):
             report.append(dict(contrast_id="RV5" if row["family"] == "blur" else "RV6", family="RV",
                                is_primary=0, claim="REVISION2", definition=f'{row["family"]} RD: V111-V100',
                                metric="rd", dataset="gtsrb", view="official_full", **stats.seed_test(diffs),
-                               n_positive=sum(value > 0 for value in diffs), seed_basis="formal5+extension5",
+                               n_positive=sum(int(value > 0) for value in diffs), seed_basis="formal5+extension5",
                                source=f"results_v2/revision2/robust_by_family.csv:{line}", p_holm=""))
     family = [row for row in report if row["family"] == "RV"]
     if {row["contrast_id"] for row in family} != {f"RV{i}" for i in range(1, 7)}:
@@ -295,9 +295,9 @@ def main():
                               "scratch_recipe_selected": read_json("scratch_recipe_selection.json")["selected"],
                               "skipped": []}
         summary["stage_C"] = {"files": stage_files(["test_results_revision2.csv", "robustness_revision2.csv"])}
-        summary["deviations"].extend(["B3 pilot seeds remained validation-only and were not included in C.",
-                                      "B5/B6 augmentations were injected into the training-only transform without changing v2/data.py.",
-                                      "Unseen perturbations are not available for B5: the frozen C schedule specifies D4 only."])
+        summary["deviations"].extend(["B3 的 pilot 种子只用于验证集选择，未纳入 C 阶段测试。",
+                                      "B5/B6 的增强仅注入训练变换，未修改 v2/data.py。",
+                                      "冻结的 C 阶段计划对 B5 只规定 D4，故无 B5 的未见扰动评估结果。"])
         contrast_output(summary)
         summary["meta"]["finished_at_utc"] = common.utc()
     write_report(summary, args.stage == "final")
